@@ -3,6 +3,14 @@ import { load } from "cheerio";
 
 const BASE_URL = "https://www.ada.edu.az/en";
 
+// Helper function to fix URLs
+function fixUrl(url) {
+    if (!url) return "";
+    if (url.startsWith("/media/") || url.startsWith("/assets/")) return `https://www.ada.edu.az${url}`;
+    if (url.startsWith("/")) return `${BASE_URL}${url}`;
+    return url;
+}
+
 export async function scrapeHome() {
     try {
         console.log("Scraping Home page...");
@@ -20,8 +28,8 @@ export async function scrapeHome() {
             swiperItems.push({
                 title,
                 category,
-                link: link.startsWith("/") ? `${BASE_URL}${link}` : link,
-                image: img.startsWith("/") ? `${BASE_URL}${img}` : img,
+                link: fixUrl(link),
+                image: fixUrl(img),
             });
         });
 
@@ -36,7 +44,7 @@ export async function scrapeHome() {
                 const btnLink = $(a).attr("href");
                 buttons.push({
                     text: btnText,
-                    link: btnLink.startsWith("/") ? `${BASE_URL}${btnLink}` : btnLink,
+                    link: fixUrl(btnLink),
                 });
             });
 
@@ -58,8 +66,8 @@ export async function scrapeHome() {
             campuses.push({
                 title,
                 description,
-                link: link.startsWith("/") ? `${BASE_URL}${link}` : link,
-                image: img.startsWith("/") ? `${BASE_URL}${img}` : img,
+                link: fixUrl(link),
+                image: fixUrl(img),
             });
         });
 
@@ -80,10 +88,20 @@ export async function scrapeHome() {
             const img = $(el).find("img").attr("src");
             if (img) {
                 ada4all.push({
-                    image: img.startsWith("/") ? `${BASE_URL}${img}` : img,
+                    image: fixUrl(img),
                 });
             }
         });
+
+        // 6️ Background Video
+        let video = null;
+        const videoEl = $(".cs-slide-paralax-bg video source").first();
+        if (videoEl.length) {
+            const videoSrc = videoEl.attr("src");
+            video = {
+                video: fixUrl(videoSrc),
+            };
+        }
 
         // Return all data
         return {
@@ -92,6 +110,7 @@ export async function scrapeHome() {
             campuses,
             counters,
             ada4all,
+            video,
         };
     } catch (error) {
         console.error("Error scraping Home page:", error);
