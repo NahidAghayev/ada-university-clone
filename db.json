@@ -206,5 +206,230 @@
     "video": {
       "video": "https://www.ada.edu.az/media/2024/11/05/ada_website_looped_video_final_11_04_2024-2.mp4"
     }
+  },
+  "aboutAdaUniversity": {
+    "video": {
+      "video": "https://www.ada.edu.az/file_upload/about/about_index_header_video.mov"
+    },
+    "ourStory": {
+      "paragraphs": [
+        "ADA University was established on January 13th, 2014, by the decree of President of the Republic of Azerbaijan. The University is a state higher education institution engaged in the delivery of undergraduate and graduate degree programs in addition to the advancement of research.",
+        "The University is the legal heir of the Azerbaijan Diplomatic Academy (ADA) and Information Technologies University. They were merged in January 2014 to establish ADA University.",
+        "Founded on March 6, 2006, the Azerbaijan Diplomatic Academy began offering an Advanced Foreign Service Program to diplomats of the Ministry of Foreign Affairs and civil servants in the government, as of January 2007. The Academy launched its first master degree in September 2009, followed by bachelor degrees in September 2011.",
+        "In 2022, ADA University further expanded its operations through Italy-Azerbaijan University project. Established by a decree signed by President Ilham Aliyev, this new institution aims to strengthen knowledge exchange between Azerbaijan and Italy, promote innovation, and contribute to the economic development of our country.",
+        "Click here to learn more about Italy-Azerbaijan University",
+        "ADA University is a vision of the future brought to life. Ours is a community of academic excellence, accountability, shared governance, honor, integrity, transparency, diversity, collaboration, communication and social responsibility that empowers individuals to challenge conventional thinking in pursuit of new ideas. Rallying around the ADA Flag, we uphold its symbols.",
+        "Blue in the ADA Flag stands for loyalty and communication. Our loyalty to core values has been rock solid. We communicate our story well and transmit our values among ourselves through the years. White means purity of honor, integrity and transparency. We pledge to honor and live by honor. White also stands for the purity of mind, clean of prejudices, in search of knowledge and enlightenment. Red symbolizes vibrancy, change, and innovation. ADA is a thriving locale. In this volcano of ideas and initiatives, we encourage minds to erupt. We challenge static thoughts. We conquer heights through continuous learning and restless innovation of selves."
+      ]
+    },
+    "missionVision": [
+      {
+        "title": "Mission",
+        "description": "Our mission is to cultivate highly intellectual solution providers who are closely collaborating, efficiently communicating members of the global community, possessing ethics and a sense of citizenship."
+      },
+      {
+        "title": "Vision",
+        "description": "We continually strive to be a world-class university in Azerbaijan with the excellence of “müəllim and alim” embedded into an innovative learning culture."
+      }
+    ],
+    "checkingLists": [
+      {
+        "title": "Core Values",
+        "items": [
+          "Academic excellence",
+          "Accountability and shared governance",
+          "Honor, integrity and transparency",
+          "Diversity, collaboration and communication",
+          "Social responsibility"
+        ]
+      },
+      {
+        "title": "Schools",
+        "items": [
+          "School of Public and International Affairs",
+          "School of Business",
+          "School of IT and Engineering",
+          "School of Education",
+          "School of Law",
+          "School of Agricultural and Food Sciences",
+          "School of Design and Architecture"
+        ]
+      },
+      {
+        "title": "Students",
+        "items": [
+          "4340 students",
+          "84% undergraduate",
+          "16% graduate",
+          "52% female",
+          "48% male"
+        ]
+      },
+      {
+        "title": "Alumni",
+        "items": [
+          "2500 alumni in 48 countries",
+          "4442 alumni of                     ADA University Executive Education"
+        ]
+      }
+    ],
+    "diversity": [
+      "With students, faculty, and staff from 53 countries around the world, diversity illustrates one of our core values. International representation creates a stimulating environment and learning happens everywhere around us."
+    ],
+    "ourBrand": {
+      "paragraphs": [
+        "ADA University is a vision of the future brought to life. Ours is a community of academic excellence, accountability, shared governance, honor, integrity, transparency, diversity, collaboration, communication and social responsibility that empowers individuals to challenge conventional thinking in pursuit of new ideas. Rallying around the ADA Flag, we uphold its symbols.",
+        "Blue in the ADA Flag stands for loyalty and communication. Our loyalty to core values has been rock solid. We communicate our story well and transmit our values among ourselves through the years. White means purity of honor, integrity and transparency. We pledge to honor and live by honor. White also stands for the purity of mind, clean of prejudices, in search of knowledge and enlightenment. Red symbolizes vibrancy, change, and innovation. ADA is a thriving locale. In this volcano of ideas and initiatives, we encourage minds to erupt. We challenge static thoughts. We conquer heights through continuous learning and restless innovation of selves."
+      ]
+    },
+    "brandAssets": [
+      {
+        "title": "ADA University Logo",
+        "download": "https://www.ada.edu.az/file_upload/about/ADA-University-Logo.pdf",
+        "image": "https://www.ada.edu.az/assets/img/brand-ada-logo-frame.svg",
+        "description": "Our logo is our brand's shining star, the asset that everyone remembers."
+      },
+      {
+        "title": "Logo Partnership Lockup",
+        "download": "https://www.ada.edu.az/file_upload/about/ADA-University-Logo-partnership-lockups.pdf",
+        "image": "https://www.ada.edu.az/assets/img/ada-example-partner-logo.svg",
+        "description": "Leverage these tools to proudly demonstrate your collaborative alliance with ADA."
+      },
+      {
+        "title": "Primary Colors",
+        "download": null,
+        "image": null,
+        "description": null
+      }
+    ],
+    "brandColors": [
+      {
+        "name": "Caspian Blue",
+        "hex": "#336178"
+      },
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      },
+      {
+        "name": "Pomegranate",
+        "hex": "#ae485e"
+      }
+    ]
+  },
+  "aboutItalyAzerbaijanUniversity": {
+    "heroImage": {
+      "image": "https://www.ada.edu.az/media/2024/10/25/website_slider_italy_azerbaijan.jpg"
+    },
+    "aboutUs": [
+      "In 2022, ADA University further expanded its operations through Italy-Azerbaijan University project. Established by a decree signed by President Ilham Aliyev, this new institution aims to strengthen knowledge exchange between Azerbaijan and Italy, promote innovation, and contribute to the economic development of our country.",
+      "The University was established in partnership with five leading Italian Universities, namely Luiss University, Bologna University, Politecnico di Milano, Politecnico di Torino and Sapienza University of Rome.",
+      "The Italy-Azerbaijan University focuses on disciplines such as design and architecture, agriculture and food sciences, business and engineering, providing a platform for collaborative research, student exchanges, and joint degree programs."
+    ],
+    "campusSchools": [
+      {
+        "title": "Campus",
+        "description": "Italy-Azerbaijan University is currently located on ADA University's modern Baku campus. Two new buildings are being built and will be ready by September 2025."
+      },
+      {
+        "title": "Schools",
+        "description": "We offer two Schools within Italy-Azerbaijan University: Agricultural and Food Sciences, Design and Architecture. In addition to the Schools, separate programs are offered within the School of Business and School of IT and Engineering of ADA University."
+      }
+    ],
+    "lists": [
+      {
+        "title": "Partners",
+        "items": [
+          {
+            "text": "Luiss University",
+            "link": "https://www.luiss.edu"
+          },
+          {
+            "text": "Bologna University",
+            "link": "https://www.unibo.it/en"
+          },
+          {
+            "text": "Politecnico di Milano",
+            "link": "https://www.polimi.it"
+          },
+          {
+            "text": "Politecnico di Torino",
+            "link": "https://www.polito.it"
+          },
+          {
+            "text": "Sapienza University of Rome",
+            "link": "https://www.uniroma1.it/en/pagina-strutturale/home"
+          }
+        ]
+      },
+      {
+        "title": "Degrees",
+        "items": [
+          {
+            "text": "Agricultural and Food Systems Management",
+            "link": "https://www.ada.edu.az/en/schools/safs/programs/agricultural-and-food-system-management"
+          },
+          {
+            "text": "Agricultural Technologies",
+            "link": "https://www.ada.edu.az/en/schools/safs/programs/agricultural-technologies"
+          },
+          {
+            "text": "Animal Science",
+            "link": "https://www.ada.edu.az/en/schools/safs/programs/animal-science"
+          },
+          {
+            "text": "Architecture",
+            "link": "https://www.ada.edu.az/en/schools/sda/programs/architecture"
+          },
+          {
+            "text": "Communication Design",
+            "link": "https://www.ada.edu.az/en/schools/sda/programs/bcd"
+          },
+          {
+            "text": "Electrical and Electronic Engineering",
+            "link": "https://www.ada.edu.az/en/schools/site/programs/electrical-and-electronics-engineering"
+          },
+          {
+            "text": "Food Technologies",
+            "link": "https://www.ada.edu.az/en/schools/safs/programs/food-technologies"
+          },
+          {
+            "text": "Global Management and Politics",
+            "link": "https://www.ada.edu.az/en/schools/sb/programs/global-management-and-politics-gmap"
+          },
+          {
+            "text": "Interior Design",
+            "link": "https://www.ada.edu.az/en/schools/sda/programs/interior-design"
+          },
+          {
+            "text": "Urban Planning",
+            "link": "https://www.ada.edu.az/en/schools/sda/programs/bup"
+          }
+        ]
+      },
+      {
+        "title": "Certificate Programs",
+        "items": [
+          {
+            "text": "Agricultural and Food Sciences",
+            "link": "https://www.ada.edu.az/en/schools/safs/programs/certificate-csaps"
+          },
+          {
+            "text": "Design and Architecture",
+            "link": "https://www.ada.edu.az/en/schools/sda/programs/executive-program"
+          }
+        ]
+      },
+      {
+        "title": "Students",
+        "items": [
+          "286 students",
+          "70% undergraduate",
+          "30% graduate",
+          "60% female",
+          "40% male"
+        ]
+      }
+    ]
   }
 }
