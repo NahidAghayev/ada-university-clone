@@ -2,6 +2,8 @@ import fs from "fs";
 import { scrapeHome } from "./scrapeHome.js";
 import { scrapeAboutADA } from "./scrapeAboutADA.js";
 import { scrapeAboutIAU } from "./scrapeAboutIAU.js";
+import { scrapeNews } from "./scrapeNews.js";
+import { scrapeEvents } from "./scrapeEvents.js";
 
 async function main() {
     try {
@@ -14,6 +16,12 @@ async function main() {
         // Scrape Italy-Azerbaijan University page
         const iauData = await scrapeAboutIAU();
 
+        // Scrape News
+        const newsData = await scrapeNews();
+
+        // Scrape Events
+        const eventsData = await scrapeEvents();
+
         // Read existing db.json
         const dbPath = "db.json";
         const db = fs.existsSync(dbPath) ? JSON.parse(fs.readFileSync(dbPath)) : {};
@@ -22,6 +30,8 @@ async function main() {
         db.home = homeData;
         db.aboutAdaUniversity = aboutData;
         db.aboutItalyAzerbaijanUniversity = iauData;
+        db.news = newsData;
+        db.events = eventsData;
 
         // Write back to db.json
         fs.writeFileSync(dbPath, JSON.stringify(db, null, 2));
