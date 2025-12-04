@@ -74,3 +74,33 @@ The objective is to recreate major sections of the ADA website using React for t
 - JSON-Server and db.json added to root
 - Scraper directory prepared with scrape.js
 - All core dependencies installed and configured
+
+## Running the Frontend and JSON-Server
+
+### 1\. Install Dependencies
+
+Make sure you have **Node.js** installed on your system.Open a terminal in the root directory of the project and run npm install.This will install all the necessary dependencies for both the frontend and the backend.
+
+### 2\. Start JSON-Server (Mock Backend)
+
+Run npm run server to start the mock backend.JSON-Server will serve data from the db.json file at http://localhost:3001.It automatically watches for changes in the JSON file, so any updates are reflected immediately.
+
+### 3\. Start the Frontend (React)
+
+Open a separate terminal and run npm run dev to start the React frontend using Vite.The frontend will be available at http://localhost:5173. All pages on the website fetch their data dynamically from JSON-Server.
+
+### 4\. Access the Website
+
+Open your browser and navigate to http://localhost:5173.You can browse all the pages, including Home, About, News, Events, Programs, Schools, and Admissions. All content is dynamically loaded from the backend.
+
+### 5\. Optional Commands
+
+- To build the project for production, run npm run build.
+- To preview the production build locally, run npm run preview.
+- To run the scraper scripts and update the JSON data, run npm run scrape.
+
+### 6\. Notes
+
+- Ensure both JSON-Server and the frontend are running simultaneously so the frontend can fetch data correctly.
+- If you change the backend port, update the API URLs in the frontend accordingly.
+- The frontend uses React Router for navigation, so all URLs correspond to the project’s page structure.
