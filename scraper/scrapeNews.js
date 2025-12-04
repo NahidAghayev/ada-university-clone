@@ -27,7 +27,6 @@ export async function scrapeNews() {
         const totalPages = Math.max(...pageLinks);
 
         const newsItems = [];
-        let currentId = 1;
 
         for (let page = 1; page <= totalPages; page++) {
             console.log(`Scraping News page ${page}/${totalPages}...`);
@@ -38,11 +37,15 @@ export async function scrapeNews() {
                 const anchor = $page(el).find("a.grid-url");
                 const link = anchor.attr("href");
                 const title = anchor.find(".grid-title").text().trim();
-                const category = anchor.find(".date-and-time .date").text().replace(/^\s*|\s*$/g, "").replace(/\s*\n\s*/g, " ");
+                const category = anchor.find(".date-and-time .date").text().replace(/\s+/g, " ").trim();
                 const image = anchor.find(".image img").attr("src");
 
+                // Use news slug as ID
+                const idMatch = link.match(/\/en\/news\/(.+)$/);
+                const id = idMatch ? idMatch[1] : title.toLowerCase().replace(/\s+/g, "-");
+
                 newsItems.push({
-                    id: currentId++,
+                    id,
                     title,
                     category,
                     link: fixUrl(link),
@@ -51,7 +54,34 @@ export async function scrapeNews() {
             });
         }
 
+        // Scrape detail pages for each news
+        for (let item of newsItems) {
+            try {
+                console.log("Scraping news detail:", item.link);
+                const { data: detailHtml } = await axios.get(item.link);
+                const $detail = load(detailHtml);
+
+                // Extract article body text
+                const detailText = $detail(".body-content")
+                    .text()
+                    .trim()
+                    .replace(/\s+/g, " ");
+                item.detail = detailText;
+
+                // Extract gallery images
+                const galleryImages = [];
+                $detail(".post-gallery img").each((i, el) => {
+                    const src = $detail(el).attr("src");
+                    if (src) galleryImages.push(fixUrl(src));
+                });
+                item.gallery = galleryImages;
+            } catch (detailError) {
+                console.error("Error scraping detail page:", item.link, detailError);
+            }
+        }
+
         return newsItems;
+
     } catch (error) {
         console.error("Error scraping News:", error);
         return [];
