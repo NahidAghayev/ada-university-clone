@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: 0 auto;
+    /* position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000; */
+}
+
+.navbar img {
+    height: 60px;
+    width: auto;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.navbar-list {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+}
+
+.navbar-list>li {
+    position: relative;
+}
+
+.about-span,
+.schools-span,
+.programs-span {
+    color: #333;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.about-span:hover,
+.schools-span:hover,
+.programs-span:hover {
+    color: #8B1538;
+}
+
+.navbar-list>li>i {
+    font-size: 12px;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+    color: #333;
+}
+
+.navbar-list>li:hover>i {
+    transform: rotate(180deg);
+}
+
+.navbar-list>li>a {
+    color: #333;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.navbar-list>li>a:hover {
+    color: #8B1538;
+}
+
+.navbar-list>li>a.active {
+    color: #8B1538;
+}
+
+/* Dropdown menus */
+.about-list,
+.schools-list,
+.programs-list {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    min-width: 280px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    margin-top: 15px;
+    padding: 25px 0;
+}
+
+.navbar-list>li:hover .about-list,
+.navbar-list>li:hover .schools-list,
+.navbar-list>li:hover .programs-list {
+    opacity: 1;
+    visibility: visible;
+}
+
+.about-list li,
+.schools-list li,
+.programs-list li {
+    padding: 0;
+}
+
+.about-list a,
+.schools-list a,
+.programs-list a {
+    display: block;
+    padding: 12px 30px;
+    color: #333;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.about-list a:hover,
+.schools-list a:hover,
+.programs-list a:hover {
+    background-color: #f5f5f5;
+    color: #8B1538;
+}
+
+.about-list a.active,
+.schools-list a.active,
+.programs-list a.active {
+    color: #8B1538;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .navbar-list {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    .navbar-list {
+        gap: 25px;
+    }
+
+    .about-list,
+    .schools-list,
+    .programs-list {
+        min-width: 240px;
+    }
+}

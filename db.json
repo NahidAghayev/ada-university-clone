@@ -13458,5 +13458,295 @@
         "image": "https://www.ada.edu.az/media/2025/07/11/1to1_medium/lala_suleymanova-1.jpg"
       }
     ]
-  }
+  },
+  "undergraduate": [
+    {
+      "sectionId": "undergraduate-admissions",
+      "title": "Undergraduate Admissions",
+      "content": "ADA University welcomes applicants with academic curiosity and potential for growth from all over the world. Undergraduate application process is different for the citizens of Azerbaijan and international students. Candidates who have Permanent Living Permit in Azerbaijan must follow the same application process as citizens of Azerbaijan. Candidates who have double citizenship that includes Azerbaijani citizenship, must follow the same application process as citizens of Azerbaijan.Explore this page to learn about our programs and application process for all applicant types. ADA University offers the following programs at undergraduate level:",
+      "programs": [
+        {
+          "school": "Public and International Affairs",
+          "program": "International Studies",
+          "link": "https://www.ada.edu.az/en/schools/spia/programs/international-studies"
+        },
+        {
+          "school": "Business",
+          "program": "Business Administration",
+          "link": "https://www.ada.edu.az/en/schools/sb/programs/business-administration"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Computer Science",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/computer-science"
+        },
+        {
+          "school": "Law",
+          "program": "Laws (Legum Baccalaureus)",
+          "link": "https://www.ada.edu.az/en/schools/law/programs/laws-legum-baccalaureus"
+        },
+        {
+          "school": "Agricultural and Food Sciences",
+          "program": "Agricultural Technologies",
+          "link": "https://www.ada.edu.az/en/schools/safs/programs/agricultural-technologies"
+        },
+        {
+          "school": "Design and Architecture",
+          "program": "Architecture",
+          "link": "https://www.ada.edu.az/en/schools/sda/programs/architecture"
+        },
+        {
+          "school": "Public and International Affairs",
+          "program": "Communication and Digital Media",
+          "link": "https://www.ada.edu.az/en/schools/spia/programs/communication-and-digital-media"
+        },
+        {
+          "school": "Business",
+          "program": "Economics",
+          "link": "https://www.ada.edu.az/en/schools/sb/programs/economics"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Computer Engineering",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/computer-engineering"
+        },
+        {
+          "school": "Agricultural and Food Sciences",
+          "program": "Food Technologies",
+          "link": "https://www.ada.edu.az/en/schools/safs/programs/food-technologies"
+        },
+        {
+          "school": "Design and Architecture",
+          "program": "Interior Design",
+          "link": "https://www.ada.edu.az/en/schools/sda/programs/interior-design"
+        },
+        {
+          "school": "Public and International Affairs",
+          "program": "Public Affairs",
+          "link": "https://www.ada.edu.az/en/schools/spia/programs/public-affairs"
+        },
+        {
+          "school": "Business",
+          "program": "Finance",
+          "link": "https://www.ada.edu.az/en/schools/sb/programs/finance"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Information Technology",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/information-technology"
+        },
+        {
+          "school": "Agricultural and Food Sciences",
+          "program": "Animal Science",
+          "link": "https://www.ada.edu.az/en/schools/safs/programs/animal-science"
+        },
+        {
+          "school": "Design and Architecture",
+          "program": "Urban Planning",
+          "link": "https://www.ada.edu.az/en/schools/sda/programs/bup"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Mathematics",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/mathematics"
+        },
+        {
+          "school": "Design and Architecture",
+          "program": "Communication Design",
+          "link": "https://www.ada.edu.az/en/schools/sda/programs/bcd"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Electrical and Electronics Engineering",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/electrical-and-electronics-engineering"
+        }
+      ],
+      "video": "https://www.youtube.com/embed/ViiSLZAnnJU?controls=0&rel=0"
+    },
+    {
+      "sectionId": "application-process-for-international-student",
+      "title": "International Applicants",
+      "content": "International applicants must follow three-step application process:Step 1: submit ADA University online application and its attachmentsStep 2: submit Study in Azerbaijan CAS online applicationStep 3: attend an online interview (only shortlisted candidates are interviewed)ADA University online application form requires the following supporting documents:High School diploma/a reference from school with expected graduation date (with a notarized English translation)Official High School transcript (with a notarized English translation)CV (no more than 2 pages)Statement of Purpose describing motivation for applying to this program, future goals and career aspirations (minimum 300, maximum 500 words)PassportRecent photoEnglish proficiency results (if available)Applicants who submit minimum test scores in one of the accepted exams (IELTS Academic 6.0 / TOEFL IBT 75 / PTE 50 / Duolingo 105) will be exempted from English for Academic and Professional Purposes Program.All attachments must be submitted either in English or with the notary-certified translation into English. Once you have completed your online application and uploaded all documents, submit your application by paying a non-refundable application fee of 100 AZN. First round deadline: April 1, 2026Interviews for shortlisted candidates: May, June 2026 Late application deadline: July 1, 2026Interviews for shortlisted candidates: July, August 2026 ADA University has an admission policy based on a holistic review. Shortlisted applicants are invited for an evaluative interview which is held in English. Admission Committee reviews applicant's prior academic records, intellectual capacity, potential for growth, career focus, and ability to succeed at ADA University. Interview serves as a final step of admission process, and final decisions are made based on the applicant’s interview results. ADA University offers Alimardan bay Topchubashov fellowship for international students as a financial aid. There is no separate application process for the scholarship. To apply for the scholarship, you must submit ADA University admission application form by early deadline of April 1. Find more information here.",
+      "elementToProof": [
+        "First round deadline: April 1, 2026",
+        "Interviews for shortlisted candidates: May, June 2026",
+        "Late application deadline: July 1, 2026",
+        "Interviews for shortlisted candidates: July, August 2026"
+      ]
+    },
+    {
+      "sectionId": "admission-routes-for-citizens-of-azerbaijan",
+      "title": "Citizens of Azerbaijan",
+      "content": "Citizens of Azerbaijan can apply to ADA University's undergraduate programs through one of the below shown admission routes. Candidates applying through any of the available routes are required to submit ADA University Online Application Form. Click on each route to find out the details of the relevant application process.Application deadline for SAT and ADA School students: June 30, 2026Application deadline for IB, A Level, and AP students: June 30, 2026Application deadline for the State Examination Centre students: September 10, 2026 State Examination Center (SEC)SATIB/A LEVEL/APADA SchoolOlympiad winners",
+      "elementToProof": [
+        "Application deadline for SAT and ADA School students: June 30, 2026",
+        "Application deadline for IB, A Level, and AP students: June 30, 2026",
+        "Application deadline for the State Examination Centre students: September 10, 2026"
+      ]
+    },
+    {
+      "sectionId": "application-process-for-the-state-examination-center",
+      "title": "State Examination Center (SEC) Route",
+      "content": "If you are applying with State Examination Center (SEC) test results, you must complete ADA University and SEC application process. Eligibility requirementsMinimum 300 in Group I for Animal Science programMinimum 400 in Group I, II, and IIIMin. 400 in Group V for Interior Design and Communication Design programs. Applicants must take the second round of exam from any group (I, II, III, and IV).ADA University application process Submit ADA University Online Application and its attachments:Recent photoNational Identification CardOfficial high school diploma/a reference from school (if still a student)English Language Proficiency test result (if available)Azerbaijani citizens applying through SEC are encouraged to submit one of the English proficiency exams results (IELTS 6.0/ TOEFL 75/ PTE 50/ Duolingo 105) to be exempt from the English for Academic and Professional Purposes Program (EAPP) upon admission to ADA University. In cases when a student admitted through SEC route does not have one of the required English test results, he/she is invited to internal English Proficiency Exam (EPE) at ADA University. EPE exam is available only to students admitted through SEC route.State Examination Center application process Submit SEC online application form “Abituriyentin elektron ərizə forması”. Please follow SEC website for the details of SEC application process, dates, and deadlines.State-funded programs for State Examination Center (SEC) applicantsADA University offers state-funded seats for the following undergraduate programs. Each of the below-mentioned undergraduate program has ben allocated 30 seats.Group IComputer ScienceInformation TechnologyComputer EngineeringMathematicsGroup IIEconomicsFinanceThe students of state-funded programs are exempt from both tuition and student fees for the whole duration of their studies."
+    },
+    {
+      "sectionId": "sat-route",
+      "title": "SAT Route",
+      "content": "To apply with SAT test results, you must complete the application process of ADA University and State Examination Center (SEC) before June 30, 2026, 23:59 Baku time.ADA University does not admit students with SAT scores to the School of Law. Eligibility requirements Minimum 1200 overall score in SATMinimum 600 in Math for Computer Science, Computer Engineering, Information Technology, Mathematics, Electrical and Electronics Engineering, Business Administration, Economics, and Finance programsEnglish Language Proficiency* (IELTS 6.0/ TOEFL 75/ PTE 50/ Duolingo 105) test result. Azerbaijani language exam result (min. 50 points out of 100 is required for a pass), Mathematics exam result (min. 40 points out of 100 is required for a pass): this exam is conducted by State Examination Center as part of the school-leaving examinations.Note: ADA University accepts the IELTS “One Skill Retake” score as well.ADA University application processStep 1: Submit ADA University Online Application and its attachments:Recent photoNational Identification CardOfficial high school diploma/a reference from school (if still a student)English Language Proficiency test resultStep 2: Send SAT** scores to ADA electronically through College Board (Code: 7799)Step 3: Send English Language Proficiency test scores. Official scores must be sent to ADA University by relevant testing center. Unofficial scores are not accepted.* PTE and TOEFL (IBT) results are accepted only if they are taken at a registered testing center and the certificates are sent directly by Pearson and ETS (TOEFL Code: 2093) to ADA University. ** SAT super score is not accepted.State Examination Center application processStep 1: Submit SEC online application form (Abituriyentin elektron ərizə forması). Please follow SEC website for dates and deadlines.Step 2: Send SAT scores to SEC electronically through College Board (Code: 7876)Step 3: Submit SAT and English scores on SEC website (details will be announced by SEC).Final admission decisions will be made based on your SAT scores.Please follow updates in State Examination Center webpage for changes in their application process."
+    },
+    {
+      "sectionId": "ib-a-level-ap-test-result-route",
+      "title": "IB, A level, AP Test Result Route",
+      "content": "Eligibility requirementsIB Diploma Programme: 25 for all programs except Law (minimum 30 required)A Level: Minimum grade C for all programsAP: Minimum 3 for all programsAzerbaijani language exam result (min. 50% is required for a pass): this exam is conducted by State Examination Center as part of the school-leaving examinations.Additionally, specific A Level and AP subjects are required for certain programs within groups defined by SEC:Group I, Math/Chemistry subcategory: Math, Physics, ChemistryGroup I, Math/Informatics subcategory: Math, Physics, InformaticsGroup II: Math, Geography, HistoryGroup III, History/Geography subcategory: English, History, GeographyGroup III, Language/History subcategory: English, History, LiteratureAdmission processTo apply with IB, A level, AP test results, you must complete the application process of ADA University and State Examination Center (SEC) before the deadline announced by SEC. Expected deadline for Fall 2026 admission is mid-July, 2026. Please check this and SEC webpage for further updates.ADA University application processStep 1: Submit ADA University Online Application and its attachments:Recent photoNational Identification CardOfficial high school diploma/a reference from school (if still a student)English Language Proficiency test result (if available). Official scores must be sent to ADA University by relevant testing center. Unofficial scores are not accepted.Step 2: Send IB/A Level/AP results to ADA University through official test centersState Examination Center application processStep 1: Submit SEC online application form (Abituriyentin elektron ərizə forması). Please follow SEC website for dates and deadlines.Step 2: Send IB/A Level/AP results to SEC through official test centersStep 3: Submit copy of SEC online application form (Abituriyentin elektron ərizə forması) and international test results to SEC by their announced deadline (expected mid-July, 2026).Note: IB/A Level/AP applicants are not required to submit language proficiency test results such as IELTS/TOEFL/Duolingo/PTE.Note: ADA University accepts the IELTS “One Skill Retake” score as well."
+    },
+    {
+      "sectionId": "ada-school-route",
+      "title": "ADA School Route",
+      "content": "Graduates of ADA School are required to meet all 3 criteria listed below in order to be eligible to apply for ADA University undergraduate programs. Eligible candidates must complete ADA University application process before June 30, 2026, 23:59 Baku time and State Examination Center (SEC) application process before the deadlines announced by SEC.Eligibility requirementsMinimum 2.00 cumulative grade point average (CGPA) at the end of Grade 11 Minimum C- annual grade at the end of Grade 11 in the following subjects, depending on the program and major selection of ADA University:School of Business: MathematicsSchool of IT and Engineering: Mathematics and Informatics (Computational Thinking)Minimum 50% in Azerbaijani language as a state language exam conducted by the State Examination Center. The dates and passing scores of this exam are determined by the SEC.State Examination Center application processCandidates are required to submit SEC online application form (Abituriyentin elektron ərizə forması). This process usually takes place in March-April. Please follow this and SEC website for exact dates and deadlines. ADA University application processCandidates are required to submit ADA University Online Application and its attachments:Recent photoNational Identification CardAll eligible candidates are first listed based on their CGPA and then on their annual grades in the relevant subjects listed above. Candidates are accepted based on their preference in specialty choices and the number of places available for ADA School graduates."
+    },
+    {
+      "sectionId": "route-for-national-and-international-olympiad-winners",
+      "title": "Route for Olympiad Winners",
+      "content": "International OlympiadsSelected Republic and International Olympiad winners (I, II, and III places) are directly admitted to ADA University. All applicants are required to submit both ADA University online application and State Examination Center application.List of the selected International Olympiads:International Mathematics OlympiadBalkan Mathematics OlympiadEuropean Girls’ Mathematics OlympiadInternational Physics OlympiadEuropean Physics OlympiadAsian Physics OlympiadInternational Olympiad in InformaticsWinners of International Olympiads are allowed to apply to any program of their choice. They are exempt from tuition fee (but not 750 AZN annual student fee) for the whole education duration. The students must meet min. 3.0 GPA per semester requirement to continue with the scholarship.National Subject OlympiadsSelected winners of Republic Subject Olympiads may apply to the following programs:MathematicsMathematicsComputer ScienceInformation TechnologyComputer EngineeringInformaticsComputer ScienceInformation TechnologyComputer EngineeringPhysicsElectrical and Electronical EngineeringThe winners of above olympiads are exempt from both tuition and student fees for the whole duration of their studies. The students must meet min. 3.0 term GPA to continue with the scholarship.Other tuition waivers1st place winners (gold medalists) of RFO (regardless of subjects) in year 11 are exempt from tuition fee (but not the annual 750 AZN student fee) for the first year of their studies.1st place winners (gold medalist) of RFO on Mathematics in year 11 are exempt from tuition fee (but not the annual 750 AZN student fee) for the whole education duration upon their admission to Economics. The students must meet min. 3.0 GPA per semester requirement to hold the scholarship."
+    },
+    {
+      "sectionId": "2596",
+      "title": "Deadlines",
+      "content": "For Citizens of Azerbaijan:Application deadline for SAT and ADA School students: September 10, 2026Application deadline for IB, A Level, and AP students: June 30, 2026Application deadline for the State Examination Centre students: September 3, 2026For International Applicants:First round deadline: April 1, 2026Interviews for shortlisted candidates: May, June 2026Late application deadline: July 1, 2026Interviews for shortlisted candidates: July, August 2026"
+    },
+    {
+      "sectionId": "transfer-admission",
+      "title": "Transfer AdmissionTransfer application process",
+      "content": "Students studying at other universities who have completed at least one semester at an undergraduate level degree program can apply to ADA University as a transfer student. Transfer candidates are reviewed individually, and their admission process takes up to 60 business days after the completion of interview for admission.Eligibility requirementsEnrolled at an undergraduate program that is taught in English. Students studying at foundation level or in programs where language of instruction is not English cannot apply as transfer candidates.Enrolled at an undergraduate program that is similar to the applied program at ADA University.Successfully completed at least half of the attempted credits at home university.If a candidate is applying from a university outside Azerbaijan, the university must be in top 500 in the rankings accepted by the Ministry of Science and Education (THE, QS, Shanghai rankings) or the candidate must submit international exam results like SAT or similar.Must have completed one semester and have official transcript with grades at the time of application. Candidates who are not able to present official transcript during the application process are not considered for transfer admission.Citizens of Azerbaijan who were admitted to universities in Azerbaijan with State Examination Center (SEC/DIM) exam result must have SEC/DIM undergraduate admission score that is the same or above the minimum passing score for the program they are applying for transfer in the year that the exam was taken. Candidates who have not taken SEC/DIM admission exams are also eligible to apply.ADA University prefers candidates with SEC/DIM score of 600 and above (where applicable). Transfer candidates are required to complete ADA University and Ministry of Science and Education application process. Applications are reviewed on a rolling-basis.ADA University application processADA University Online Application form for Transfer Candidates and it's attachments:CV (not more than 2 pages)Recent photoNational Identification Card (for citizens of Azerbaijan) or international passport (for internationals)Official high school diploma and final high school transcript/gradesOfficial transcript from the current universityStatement of Purpose describing motivation for applying to this program, future goals, and career aspirations (minimum 300, maximum 500 words)Test Scores (English Language, SAT if available)Reference from State Examination Center (DIM) confirming applicant’s participation at their exams and his/her score (required only for the citizens of Azerbaijan)Partial recognition certificate from the Agency for Quality Assurance in EducationComplete applications are reviewed, and shortlisted candidates are required to attend an interview.Ministry of Science and Education application processCandidates who successfully pass ADA University application process are required to apply through portal.edu.az. Dates and deadlines for this process are defined by the Ministry. Deadline for Fall term transfer applications: June 1"
+    },
+    {
+      "sectionId": "admission-events",
+      "title": "Attend events",
+      "content": "ADA University Admissions Office hosts a variety of activities, including information sessions, workshops, seminars, campus tours, and master classes for prospective students.Explore our upcoming admission events and book your place."
+    },
+    {
+      "sectionId": "contact-us",
+      "title": "Contact us",
+      "content": "E-mail: bachelors@ada.edu.azPhone numbers:School of IT and Engineering (Group I): (+994 12) 437 32 35 ext. 328School of Business (Group II): (+994 12) 437 3235 ext. 130School of Public and International Affairs and School of Law (Group III): (+994 12) 437 3235 ext. 291School of Design and Architecture: (+994 12) 437 3235 ext. 130School of Agricultural and Food Sciences: (+994 12) 437 3235"
+    }
+  ],
+  "graduate": [
+    {
+      "sectionId": "graduate-admissions",
+      "title": "Graduate Admissions",
+      "content": "Congratulations on deciding to apply to a graduate program at ADA University!Whether you would like to start a new career or advance in your existing one, ADA University is the right destination for you. With full-time and hybrid graduate programs, ADA University offers flexibility to both recent university graduates and professionals with a committed schedule and determination to succeed. Except for some programs, a previous degree in the chosen field is not required.",
+      "programs": [
+        {
+          "school": "Public and International Affairs",
+          "program": "Public Administration (in English)",
+          "link": "https://www.ada.edu.az/en/schools/spia/programs/public-administration-in-english"
+        },
+        {
+          "school": "Business",
+          "program": "MBA",
+          "link": "https://www.ada.edu.az/en/schools/sb/programs/mba"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Computer Science and Data Analytics",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/computer-science-and-data-analytics"
+        },
+        {
+          "school": "Education",
+          "program": "Educational Management (in English)",
+          "link": "https://www.ada.edu.az/en/schools/se/programs/education-management-in-english"
+        },
+        {
+          "school": "Agricultural and Food Sciences",
+          "program": "Agricultural and Food Systems Management",
+          "link": "https://www.ada.edu.az/en/schools/safs/programs/agricultural-and-food-system-management"
+        },
+        {
+          "school": "Law",
+          "program": "Master of Laws (LL.M.)",
+          "link": "https://www.ada.edu.az/en/schools/law/programs/master-of-laws-llm"
+        },
+        {
+          "school": "Public and International Affairs",
+          "program": "Public Administration (in Azerbaijani)",
+          "link": "https://www.ada.edu.az/en/schools/spia/programs/public-administration-in-azerbaijani"
+        },
+        {
+          "school": "Business",
+          "program": "MBA in Finance",
+          "link": "https://www.ada.edu.az/en/schools/sb/programs/mba-in-finance"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Electrical and Power Engineering",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/electrical-and-power-engineering"
+        },
+        {
+          "school": "Education",
+          "program": "Teaching and Learning (in English)",
+          "link": "https://www.ada.edu.az/en/schools/se/programs/teaching-and-learning-in-english"
+        },
+        {
+          "school": "Public and International Affairs",
+          "program": "Diplomacy and International Affairs",
+          "link": "https://www.ada.edu.az/en/schools/spia/programs/diplomacy-and-international-affairs"
+        },
+        {
+          "school": "Business",
+          "program": "Global Management and Politics (GMAP)",
+          "link": "https://www.ada.edu.az/en/schools/sb/programs/global-management-and-politics-gmap"
+        },
+        {
+          "school": "IT and Engineering",
+          "program": "Computer Engineering and High Performance Computing",
+          "link": "https://www.ada.edu.az/en/schools/site/programs/computer-engineering-and-high-performance-computing"
+        },
+        {
+          "school": "Education",
+          "program": "Educational Management (in Azerbaijani)",
+          "link": "https://www.ada.edu.az/en/schools/se/programs/education-management-in-azerbaijani"
+        },
+        {
+          "school": "Business",
+          "program": "Human Resource Management (HRM)",
+          "link": "https://www.ada.edu.az/en/schools/sb/programs/human-resource-management-hrm"
+        },
+        {
+          "school": "Education",
+          "program": "Teaching and Learning (in Azerbaijani)",
+          "link": "https://www.ada.edu.az/en/schools/se/programs/teaching-and-learning-in-azerbaijani"
+        }
+      ]
+    },
+    {
+      "sectionId": "application-process",
+      "title": "Application process",
+      "content": "Applicants who have Permanent Living Permit in Azerbaijan must follow the same application process as citizens of Azerbaijan. Those who have double citizenship that includes Azerbaijani citizenship, must follow the same application process as citizens of Azerbaijan.To apply, you must submit an ADA University Online Application Form along with attachments. International applicants are required to submit online application for Study in Azerbaijan: Centralized Admission Service in addition to ADA University Online Application Form. As part of your online application, you will be required to submit the following documents:Bachelor’s diploma translated into English and notary-certifiedThose who are in their last year of undergraduate program, must submit a document with expected graduation dateLast year undergraduate students may apply only if they are expected to graduate by the end of JulyBachelor’s diploma supplement or official transcripts (when diploma supplement is not available) translated into English and notary-certifiedCV/Resume listing your educational and employment experiencesRecent photoNational Identification Card for citizens of AzerbaijanPassport for international applicantsStatement of Purpose describing motivation for applying to this program, future goals and career aspirations (minimum 300, maximum 500 words)Short essay in English focusing on a specific legal problem, explaining its key aspects, and offering applicant’s perspective or analysis. (only for Master of Laws applicants)Test Scores*:English Proficiency Test (see below the details)Master admission test by State Examination Center (required for citizens of Azerbaijan and holders of Permanent Living Permit in Azerbaijan, see below the details)Once you have completed your online application and uploaded all documents, submit your application by paying a non-refundable application fee of 50 AZN (citizens of Azerbaijan)/100 AZN (international applicants).* Applicants can submit their online application and its attachments before the deadline without required test scores. Once the scores are available, applicants must send their scores to the Office of Admissions. State Examination Center TestWe require the results of the master admission test by State Examination Center (SEC). This test is required for citizens of Azerbaijan and international applicants who have Permanent Living Permit in Azerbaijan.This test requires a separate registration at SEC. Check SEC webpage regularly for test dates and deadlines.A minimum score of 45 is required for most programs with no minimum sub-score requirement. Any foreign language can be chosen at the exam.A minimum score of 40 is required from applicants applying to Master of Arts in Teaching and Learning (in Azerbaijani and in English). Short essay on a given question in the application form (only for Master of Public Administration in Azerbaijani and English, and Master of Arts in Diplomacy and International Affairs applicants)A minimum score of 50 is required from applicants applying to Master of Law (LL.M.) program.Applicants may apply for Fall 2026 admission with SEC test results of 2025 and 2026.Prospective students may submit their application before taking this test, but the scores must be sent before the application deadline.English ProficiencyAll applicants (except for programs taught in Azerbaijani) are required to submit one of the test scores below in order to meet English language proficiency requirement. Minimum 6.5 on IELTS Academic or83 on IBT (TOEFL Code 2093)* or58 on PTE Academic* or120 in Duolingo English TestNote: ADA University accepts the IELTS “One Skill Retake” score as well.*PTE and IBT tests taken at home are not accepted. PTE and IBT test results are accepted only if they are taken at a registered testing centre. English test results must be sent directly to ADA University by testing center. Applicants may submit their English language scores prior to the late application deadline of June 1 even if they submit their application before the first deadline of April 1.Below dual-degree programs with the George Washington University have different minimum English test requirements. Click on program names to learn more:Master of Science in Computer Science and Data AnalyticsMaster of Science in Electrical Engineering and Power EngineeringMaster of Science in Computer Engineering and High Performance ComputingApplicants who meet one of the criteria below may apply for English Proficiency test waiver by contacting Office of Admissions:Native language is EnglishStudied at a degree level in English in an English-speaking countryHas a degree from ADA UniversityHas extensive work experience in an international environment:A letter from the employer must be submitted during the application process and before the interviewThis waiver is subject to confirmation during the interview. Applicants whose waiver request is not confirmed will be required to take one of the language exams."
+    },
+    {
+      "sectionId": "deadlines",
+      "title": "Deadlines",
+      "content": "ADA University accepts applications in two rounds. All applicants are encouraged to apply before the first deadline. Only limited number of seats in selected programs are available for the second round applicants. Second round applicants are invited to contact the Office of Admissions by e-mailing admissions@ada.edu.az to check available programs and seats. First round dates and deadlines:Applications open: January 2026.Application deadline: April 1Interviews for shortlisted candidates: April-MayResults announced: May 23Accept/decline deadline: June 2Second round dates and deadlines: Application deadline: June 1Interviews for shortlisted candidates: JuneResults announced: June 20Accept/decline deadline: June 27"
+    },
+    {
+      "sectionId": "evaluation-process",
+      "title": "Evaluation Process",
+      "content": "ADA University has an admission policy based on a holistic review. Applicants' academic records, essays, and test scores are reviewed before to the interview. Shortlisted applicants are invited for an evaluative interview. Admission Committee reviews applicant's prior academic records, intellectual capacity, potential for growth, career focus and ability to succeed at ADA University. Interview serves as a final step of admission process and final decisions are made based on the applicant’s interview results.Dual-degree programs have further admission requirements and steps. Please check program-specific pages for more information."
+    },
+    {
+      "sectionId": "1699",
+      "title": "Financial Aid",
+      "content": "ADA University offers below financial aid options to its graduate applicants:Graduate Assistantship ProgramThis scholarship is available to the first round applicants of the following programs only: Diplomacy and International Affairs, Educational Management in English, Teaching and Learning in English, Agricultural and Food Systems Management, and Master of Laws.Graduate Assistantship is awarded to the top applicants at the time of admissions based on the interview results and/or written exam. Awarded students will receive 100% tuition waiver for the duration of their studies provided that their Term GPA is 3.0. Graduate assistants are required to work at ADA University for 20 hours a week. Usually, this program is awarded to candidates who do not have other full-time work commitments. Please click here for detailed information about the scholarship. Merit-based scholarships for returning students: Students scoring in the top 10% of each program cohort are granted 20% waiver off their tuition and receive the honor.International Fellowship named after Alimardan bay TopchubashovEducational Student Loan for citizens of Azerbaijan offered by Educational Student Loan Fund of the Ministry of Science and EducationSee the details of all scholarships here."
+    },
+    {
+      "sectionId": "1705",
+      "title": "Admission Events",
+      "content": "ADA University Office of Admissions hosts a variety of activities, including information sessions, workshops, seminars, campus tours, and master classes for prospective students.Explore our upcoming admission events and book your place"
+    },
+    {
+      "sectionId": "1701",
+      "title": "Contact us",
+      "content": "Have more questions? Contact us by e-mail admissions@ada.edu.azTel: (+994 12) 437 32 35School of Business: +994 51 207 10 01School of Public and International Affairs/School of Education: +994 51 207 10 10School of Information Technologies and Engineering: +994 50 274 95 51"
+    }
+  ]
 }
