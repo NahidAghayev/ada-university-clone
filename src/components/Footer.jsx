@@ -13,42 +13,42 @@ export default function Footer() {
           <h3 className="footer-social-title">Connect With Us</h3>
           <div className="footer-social">
             <a
-              href="https://facebook.com"
+              href="https://www.facebook.com/ADAUniversity"
               target="_blank"
               rel="noopener noreferrer"
             >
               <i className="fa-brands fa-facebook"></i>
             </a>
             <a
-              href="https://youtube.com"
+              href="https://www.youtube.com/channel/UCsFJ476U5LQxeq1ctM6smAQ"
               target="_blank"
               rel="noopener noreferrer"
             >
               <i className="fa-brands fa-youtube"></i>
             </a>
             <a
-              href="https://twitter.com"
+              href="https://twitter.com/adauniversity"
               target="_blank"
               rel="noopener noreferrer"
             >
               <i className="fa-brands fa-x-twitter"></i>
             </a>
             <a
-              href="https://instagram.com"
+              href="https://www.instagram.com/ada.university/"
               target="_blank"
               rel="noopener noreferrer"
             >
               <i className="fa-brands fa-instagram"></i>
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/school/ada-university-official/"
               target="_blank"
               rel="noopener noreferrer"
             >
               <i className="fa-brands fa-linkedin"></i>
             </a>
             <a
-              href="https://telegram.org"
+              href="https://t.me/ADAUniversityOfficial"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -64,16 +64,33 @@ export default function Footer() {
               <NavLink to="/about/ada-university">ADA University</NavLink>
             </li>
             <li>
-              <NavLink to="/about/campus">Campus</NavLink>
+              <NavLink
+                to="https://www.ada.edu.az/en/about/campus"
+                target="_blank"
+              >
+                Campus
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/admissions">Admissions</NavLink>
+              <NavLink
+                to="https://ada.edu.az/en/admission/find-your-program"
+                target="_blank"
+              >
+                Admissions
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/student-life">Student Life</NavLink>
+              <NavLink
+                to="https://www.ada.edu.az/en/experience/student-life"
+                target="_blank"
+              >
+                Student Life
+              </NavLink>
             </li>
             <li>
-              <NavLink to="/career">Career@ADA</NavLink>
+              <NavLink to="https://www.ada.edu.az/en/jobs" target="_blank">
+                Career@ADA
+              </NavLink>
             </li>
           </ul>
         </div>
@@ -82,23 +99,32 @@ export default function Footer() {
           <h3 className="footer-title">Quick Links</h3>
           <ul className="footer-links">
             <li>
-              <NavLink to="/washington-center">
+              <a href="https://adawdc.org/" target="_blank">
                 Washington Center of ADA University
-              </NavLink>
+              </a>
             </li>
             <li>
-              <NavLink to="/giving">Giving to ADA</NavLink>
+              <a href="https://adafund.az/" target="_blank">
+                Giving to ADA
+              </a>
             </li>
             <li>
-              <NavLink to="/institute">
+              <a href="https://idd.az/" target="_blank">
                 Institute for Development and Diplomacy
-              </NavLink>
+              </a>
             </li>
             <li>
-              <NavLink to="/library">ADA University Library</NavLink>
+              <a href="http://lib.ada.edu.az/" target="_blank">
+                ADA University Library
+              </a>
             </li>
             <li>
-              <NavLink to="/myada">MyADA</NavLink>
+              <a
+                href="https://experience.elluciancloud.ie/au433700/"
+                target="_blank"
+              >
+                MyADA
+              </a>
             </li>
           </ul>
         </div>
@@ -121,9 +147,14 @@ export default function Footer() {
               Baku, Azerbaijan, AZ1008
             </li>
           </ul>
-          <NavLink to="/apply" className="footer-apply-btn">
+
+          <a
+            className="footer-apply-btn"
+            href="https://www.ada.edu.az/en/apply/"
+            target="_blank"
+          >
             Apply Now
-          </NavLink>
+          </a>
         </div>
       </div>
 

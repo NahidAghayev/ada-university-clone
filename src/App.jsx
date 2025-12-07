@@ -12,31 +12,36 @@ import SchoolSB from "./pages/Schools/SchoolsSB";
 import Footer from "./components/Footer";
 import Undergraduate from "./pages//Programs/Undergraduate";
 import Graduate from "./pages/Programs/Graduate";
+import Header from "./components/Header";
 
 function App() {
   return (
-    <>
-      <Routes>
-        <Route path="/" element={<Home />}></Route>
-        <Route path="/about/ada-university" element={<AdaUniversity />}></Route>
-        <Route
-          path="/about/italy-azerbaijan-university"
-          element={<ItalyAzerbaijanUnviersity />}
-        ></Route>
-        <Route path="/events" element={<Events />}></Route>
-        <Route path="/news" element={<News />}></Route>
-        <Route path="/schools/site" element={<SchoolSITE />}></Route>
-        <Route path="/schools/sb" element={<SchoolSB />}></Route>
-        <Route
-          path="/programs/undergraduate"
-          element={<Undergraduate />}
-        ></Route>
-        <Route path="/programs/graduate" element={<Graduate />}></Route>
-      </Routes>
-      <Navbar />
-
+    <div className="app">
+      <Header />
+      <main>
+        <Routes>
+          <Route path="/" element={<Home />}></Route>
+          <Route
+            path="/about/ada-university"
+            element={<AdaUniversity />}
+          ></Route>
+          <Route
+            path="/about/italy-azerbaijan-university"
+            element={<ItalyAzerbaijanUnviersity />}
+          ></Route>
+          <Route path="/events" element={<Events />}></Route>
+          <Route path="/news" element={<News />}></Route>
+          <Route path="/schools/site" element={<SchoolSITE />}></Route>
+          <Route path="/schools/sb" element={<SchoolSB />}></Route>
+          <Route
+            path="/programs/undergraduate"
+            element={<Undergraduate />}
+          ></Route>
+          <Route path="/programs/graduate" element={<Graduate />}></Route>
+        </Routes>
+      </main>
       <Footer />
-    </>
+    </div>
   );
 }
 
