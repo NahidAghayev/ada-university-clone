@@ -1,27 +1,21 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 .navbar {
     background-color: #ffffff;
     border-bottom: 1px solid #e0e0e0;
-    padding: 20px 40px;
+    padding: 5px 10px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     max-width: 100%;
     margin: 0 auto;
-    /* position: fixed;
+    position: fixed;
     top: 0;
     left: 0;
     right: 0;
-    z-index: 1000; */
+    z-index: 1000;
 }
 
 .navbar img {
-    height: 60px;
+    height: 70px;
     width: auto;
 }
 
