@@ -1,5 +1,8 @@
 {
   "home": {
+    "video": {
+      "video": "https://www.ada.edu.az/media/2024/11/05/ada_website_looped_video_final_11_04_2024-2.mp4"
+    },
     "swiperItems": [
       {
         "title": "An Ambassador’s Manifesto by Rector Hafiz Pashayev",
@@ -63,11 +66,11 @@
         "buttons": [
           {
             "text": "Find Your Program",
-            "link": "https://www.ada.edu.az/en/en/admission/find-your-program"
+            "link": "https://www.ada.edu.az/en/admission/find-your-program"
           },
           {
             "text": "Apply Now",
-            "link": "https://www.ada.edu.az/en/en/apply/"
+            "link": "https://www.ada.edu.az/en/apply/"
           }
         ]
       },
@@ -77,15 +80,15 @@
         "buttons": [
           {
             "text": "Merit Scholarships",
-            "link": "https://www.ada.edu.az/en/en/admission/financial-aid#merit-scholarships"
+            "link": "https://www.ada.edu.az/en/admission/financial-aid#merit-scholarships"
           },
           {
             "text": "International Fellowships",
-            "link": "https://www.ada.edu.az/en/en/admission/financial-aid#fellowships"
+            "link": "https://www.ada.edu.az/en/admission/financial-aid#fellowships"
           },
           {
             "text": "Student Loans",
-            "link": "https://www.ada.edu.az/en/en/admission/financial-aid#student-loans"
+            "link": "https://www.ada.edu.az/en/admission/financial-aid#student-loans"
           }
         ]
       },
@@ -95,19 +98,19 @@
         "buttons": [
           {
             "text": "Student Life",
-            "link": "https://www.ada.edu.az/en/en/experience/student-life"
+            "link": "https://www.ada.edu.az/en/experience/student-life"
           },
           {
             "text": "Exchange Programs",
-            "link": "https://www.ada.edu.az/en/en/experience/exchange-programs"
+            "link": "https://www.ada.edu.az/en/experience/exchange-programs"
           },
           {
             "text": "Career Services",
-            "link": "https://www.ada.edu.az/en/en/experience/career-services"
+            "link": "https://www.ada.edu.az/en/experience/career-services"
           },
           {
             "text": "Alumni Stories",
-            "link": "https://www.ada.edu.az/en/en/experience/alumni-stories"
+            "link": "https://www.ada.edu.az/en/experience/alumni-stories"
           }
         ]
       }
@@ -116,13 +119,13 @@
       {
         "title": "ADA University Baku Campus",
         "description": "Green and Smart Campus in the heart of Baku. Its state-of-the-art facilities foster growth.",
-        "link": "https://www.ada.edu.az/en/en/about/campus/main",
+        "link": "https://www.ada.edu.az/en/about/campus/main",
         "image": "https://www.ada.edu.az/assets/img/location-campus/m-campus-01-v2.jpg"
       },
       {
         "title": "ADA University Gazakh Center",
         "description": "Reviving history of education in Azerbaijan at historical Gazakh Teachers’ Seminary.",
-        "link": "https://www.ada.edu.az/en/en/about/campus/gazakh",
+        "link": "https://www.ada.edu.az/en/about/campus/gazakh",
         "image": "https://www.ada.edu.az/assets/img/content/03_grid-thumbnail_786x548.jpg"
       },
       {
@@ -130,42 +133,6 @@
         "description": "Historical building located just steps away from Dupont Circle and Philipps Collection.",
         "link": "https://adawdc.org/",
         "image": "https://www.ada.edu.az/assets/img/content/02_grid-thumbnail_786x548.jpg"
-      },
-      {
-        "title": "ADA University Hosts Alumni Forum in Berlin",
-        "description": "",
-        "link": "https://www.ada.edu.az/en/news/724-ada-university-hosts-alumni-forum-in-berlin",
-        "image": "https://www.ada.edu.az/media/2025/12/02/whatsapp_image_2025_12_02_at_17_47_25_4_.jpeg"
-      },
-      {
-        "title": "Berlin Hosts Presentation of Mir Jalal’s Short Story Collection Newly Translated into German",
-        "description": "",
-        "link": "https://www.ada.edu.az/en/news/723-berlin-hosts-presentation-of-mir-jalal-s-short-story-collection-newly-translated-into-german",
-        "image": "https://www.ada.edu.az/media/2025/11/28/screenshot_2025_11_28_at_16_38_05.png"
-      },
-      {
-        "title": "CALL FOR APPLICATION (2026): PhD Study Opportunities in Italy",
-        "description": "",
-        "link": "https://www.ada.edu.az/en/news/722-call-for-application-2026-phd-study-opportunities-in-italy",
-        "image": "https://www.ada.edu.az/media/2025/11/25/call_for_application_ita_azee_2026_website.jpg"
-      },
-      {
-        "title": "Açıq Qapı Günləri: ADA Universitetində sizi gözləyirik!",
-        "description": "",
-        "link": "https://www.ada.edu.az/en/events/484-aciq-qapi-gunleri-ada-universitetinde-sizi-gozleyirik",
-        "image": "https://www.ada.edu.az/media/2025/06/16/b7690832_28c3_447e_b9cd_691076955f2a.jpeg"
-      },
-      {
-        "title": "Shaping Policies for Impact: Seminar on Public Administration & Policy Analysis",
-        "description": "",
-        "link": "https://www.ada.edu.az/en/events/483-shaping-policies-for-impact-seminar-on-public-administration-policy-analysis",
-        "image": "https://www.ada.edu.az/media/2025/02/20/photo_2025_02_18_19_46_21.jpg"
-      },
-      {
-        "title": "First Info Session of ADA University's Master of Laws",
-        "description": "",
-        "link": "https://www.ada.edu.az/en/events/482-first-info-session-of-ada-university-s-master-of-laws",
-        "image": "https://www.ada.edu.az/media/2025/01/27/31_yanvar_web.jpg"
       }
     ],
     "counters": [
@@ -202,10 +169,7 @@
       {
         "image": "https://www.ada.edu.az/media/2024/11/29/photo_2024_11_29_14_52_33_copy.jpg"
       }
-    ],
-    "video": {
-      "video": "https://www.ada.edu.az/media/2024/11/05/ada_website_looped_video_final_11_04_2024-2.mp4"
-    }
+    ]
   },
   "aboutAdaUniversity": {
     "video": {

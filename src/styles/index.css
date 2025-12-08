@@ -11,8 +11,12 @@ body,
     height: 100%;
 }
 
-.app {
+.App {
     min-height: 100vh;
     display: grid;
     grid-template-rows: auto 1fr auto;
+}
+
+main {
+    margin-top: 80px;
 }
