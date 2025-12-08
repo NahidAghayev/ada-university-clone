@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a functional clone of the official ADA University website (https://www.ada.edu.az/en), developed as the final project for the Frontend Development course.
+This project is a functional clone of the official ADA University website (https://www.ada.edu.az/en), developed as the final project for the Web & Mobile 1 course.
 
 The objective is to recreate major sections of the ADA website using React for the frontend and JSON-Server as a mock backend. All displayed content, including programs, schools, news, events, and admissions, will be fetched through API calls instead of being hardcoded. Custom CSS is used for styling, without relying on CSS frameworks. A scraping script using Axios and Cheerio may optionally be implemented to automate data collection.
 
@@ -79,15 +79,15 @@ The objective is to recreate major sections of the ADA website using React for t
 
 ### 1\. Install Dependencies
 
-Make sure you have **Node.js** installed on your system.Open a terminal in the root directory of the project and run npm install.This will install all the necessary dependencies for both the frontend and the backend.
+Make sure you have **Node.js** installed on your system. Open a terminal in the root directory of the project and run `npm install`.This will install all the necessary dependencies for both the frontend and the backend.
 
 ### 2\. Start JSON-Server (Mock Backend)
 
-Run npm run server to start the mock backend.JSON-Server will serve data from the db.json file at http://localhost:3001.It automatically watches for changes in the JSON file, so any updates are reflected immediately.
+Run `npm run server` to start the mock backend.JSON-Server will serve data from the db.json file at http://localhost:3001.It automatically watches for changes in the JSON file, so any updates are reflected immediately.
 
 ### 3\. Start the Frontend (React)
 
-Open a separate terminal and run npm run dev to start the React frontend using Vite.The frontend will be available at http://localhost:5173. All pages on the website fetch their data dynamically from JSON-Server.
+Open a separate terminal and run `npm run dev` to start the React frontend using Vite.The frontend will be available at http://localhost:5173. All pages on the website fetch their data dynamically from JSON-Server.
 
 ### 4\. Access the Website
 
@@ -95,9 +95,9 @@ Open your browser and navigate to http://localhost:5173.You can browse all the p
 
 ### 5\. Optional Commands
 
-- To build the project for production, run npm run build.
-- To preview the production build locally, run npm run preview.
-- To run the scraper scripts and update the JSON data, run npm run scrape.
+- To build the project for production, run `npm run build`.
+- To preview the production build locally, run `npm run preview`.
+- To run the scraper scripts and update the JSON data, run `npm run scrape`.
 
 ### 6\. Notes
 

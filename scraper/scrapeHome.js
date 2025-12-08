@@ -1,7 +1,7 @@
 import axios from "axios";
 import { load } from "cheerio";
 
-const BASE_URL = "https://www.ada.edu.az/en";
+const BASE_URL = "https://www.ada.edu.az";
 
 // Helper function to fix URLs
 function fixUrl(url) {
@@ -57,19 +57,22 @@ export async function scrapeHome() {
 
         // 3️ Campuses
         const campuses = [];
-        $(".grid-item-style-1").each((i, el) => {
-            const title = $(el).find(".grid-title").text().trim();
-            const description = $(el).find(".grid-description").text().trim();
-            const link = $(el).find(".grid-url").attr("href");
-            const img = $(el).find("img").attr("src");
+        $("section")
+            .has(".container.conatiner-item-pt-style-1")
+            .find(".grid-item-style-1")
+            .each((i, el) => {
+                const title = $(el).find(".grid-title").text().trim();
+                const description = $(el).find(".grid-description").text().trim();
+                const link = $(el).find(".grid-url").attr("href");
+                const img = $(el).find("img").attr("src");
 
-            campuses.push({
-                title,
-                description,
-                link: fixUrl(link),
-                image: fixUrl(img),
+                campuses.push({
+                    title,
+                    description,
+                    link: fixUrl(link),
+                    image: fixUrl(img),
+                });
             });
-        });
 
         // 4️ Counters
         const counters = [];
@@ -105,12 +108,12 @@ export async function scrapeHome() {
 
         // Return all data
         return {
+            video,
             swiperItems,
             tabs,
             campuses,
             counters,
             ada4all,
-            video,
         };
     } catch (error) {
         console.error("Error scraping Home page:", error);
