@@ -1,25 +1,58 @@
+import { useState } from "react";
 import useFetch from "../hooks/useFetch";
-import CardSwiper from "../components/CardSwiper";
+import CardSwiper from "../components/Cards/CardSwiper";
+import "../styles/Home.css";
 
 export default function Home() {
   const { data: home, loading, error } = useFetch("http://localhost:3001/home");
+  const [currentIndex, setCurrentIndex] = useState(0);
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p style={{ color: "red" }}>Error loading data</p>;
 
+  function prevSlide() {
+    setCurrentIndex(currentIndex === 0 ? currentIndex : currentIndex - 1);
+  }
+
+  function nextSlide() {
+    setCurrentIndex(
+      currentIndex === home.swiperItems.length - 1
+        ? currentIndex
+        : currentIndex + 1
+    );
+  }
+
   return (
-    <div>
+    <div className="home-container">
       {/* Video Section */}
       {home.video && (
         <video src={home.video.video} autoPlay loop muted playsInline />
       )}
 
-      {/* CardSwiper Section */}
-      {home.swiperItems && <CardSwiper items={home.swiperItems} />}
+      {/* Swiper Section */}
+      <section className="swiper-container">
+        {home.swiperItems.map((item, idx) => (
+          <CardSwiper
+            key={idx}
+            item={item}
+            className={idx === currentIndex ? "swiper-slide-active" : ""}
+          />
+        ))}
+      </section>
+
+      {/* Navigation Buttons */}
+      <div className="swiper-navigation">
+        <button className="swiper-btn prev" onClick={prevSlide}>
+          <i className="fa-solid fa-angle-left"></i>
+        </button>
+        <button className="swiper-btn next" onClick={nextSlide}>
+          <i className="fa-solid fa-angle-right"></i>
+        </button>
+      </div>
 
       {/* Tabs Section */}
       {home.tabs && (
-        <div className="home-tabs">
+        <section className="home-tabs">
           {home.tabs.map((tab, idx) => (
             <div key={idx} className="home-tab">
               <h2>{tab.tabTitle}</h2>
@@ -38,12 +71,12 @@ export default function Home() {
               </div>
             </div>
           ))}
-        </div>
+        </section>
       )}
 
       {/* Campuses Section */}
       {home.campuses && (
-        <div className="home-campuses">
+        <section className="home-campuses">
           {home.campuses.map((campus, cIdx) => (
             <div key={cIdx} className="campus-card">
               <img src={campus.image} alt={campus.title} />
@@ -54,28 +87,28 @@ export default function Home() {
               </a>
             </div>
           ))}
-        </div>
+        </section>
       )}
 
       {/* Counters Section */}
       {home.counters && (
-        <div className="home-counters">
+        <section className="home-counters">
           {home.counters.map((counter, idx) => (
             <div key={idx} className="counter">
               <h3>{counter.number}</h3>
               <p>{counter.label}</p>
             </div>
           ))}
-        </div>
+        </section>
       )}
 
       {/* ADA4ALL Section */}
       {home.ada4all && (
-        <div className="home-ada4all">
+        <section className="home-ada4all">
           {home.ada4all.map((item, idx) => (
             <img key={idx} src={item.image} alt={`ADA4ALL ${idx}`} />
           ))}
-        </div>
+        </section>
       )}
     </div>
   );

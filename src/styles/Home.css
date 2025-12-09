@@ -1,0 +1,46 @@
+.home-container {
+    position: relative;
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+video {
+    position: sticky;
+    max-width: 100vw;
+    height: auto;
+    z-index: 0;
+}
+
+.swiper-container {
+    display: flex;
+}
+
+.swiper-navigation {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-btn {
+    padding: 15px 20px;
+    background-color: transparent;
+    border-radius: 50%;
+    border-color: var(--caspian-blue);
+    color: var(--caspian-blue);
+    cursor: pointer;
+    transition: all 0.1s ease-in;
+
+}
+
+.swiper-btn i {
+    padding: 0;
+    margin: 0;
+    font-size: x-large;
+}
+
+.swiper-btn:hover {
+    background-color: var(--caspian-blue);
+    color: var(--white);
+}
