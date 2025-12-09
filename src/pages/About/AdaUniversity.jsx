@@ -13,26 +13,30 @@ export default function AdaUniversity() {
 
   return (
     <div>
+      {/* Video */}
+      <section>
+        <video src="../../../public/videos/about_index_header_video.mp4"></video>
+      </section>
       {/* OUR STORY */}
-      <div>
+      <section>
         <h2>Our Story</h2>
         {adaUniversity.ourStory?.paragraphs?.map((p, idx) => (
           <p key={idx}>{p}</p>
         ))}
-      </div>
+      </section>
 
       {/* MISSION & VISION */}
-      <div>
+      <section>
         {adaUniversity.missionVision?.map((mv, idx) => (
           <div key={idx}>
             <h3>{mv.title}</h3>
             <p>{mv.description}</p>
           </div>
         ))}
-      </div>
+      </section>
 
       {/* CHECKING LISTS */}
-      <div>
+      <section>
         {adaUniversity.checkingLists?.map((list, idx) => (
           <div key={idx}>
             <h3>{list.title}</h3>
@@ -43,26 +47,26 @@ export default function AdaUniversity() {
             </ul>
           </div>
         ))}
-      </div>
+      </section>
 
       {/* DIVERSITY */}
-      <div>
+      <section>
         <h2>Diversity</h2>
         {adaUniversity.diversity?.map((p, idx) => (
           <p key={idx}>{p}</p>
         ))}
-      </div>
+      </section>
 
       {/* OUR BRAND */}
-      <div>
+      <section>
         <h2>Our Brand</h2>
         {adaUniversity.ourBrand?.paragraphs?.map((p, idx) => (
           <p key={idx}>{p}</p>
         ))}
-      </div>
+      </section>
 
       {/* BRAND ASSETS */}
-      <div>
+      <section>
         {adaUniversity.brandAssets.map((asset, idx) => (
           <div key={idx}>
             <h3>{asset.title}</h3>
@@ -79,10 +83,10 @@ export default function AdaUniversity() {
             )}
           </div>
         ))}
-      </div>
+      </section>
 
       {/* BRAND COLORS */}
-      <div>
+      <section>
         <h2>Primary Colors</h2>
         <ul>
           {adaUniversity.brandColors?.map((color, idx) => (
@@ -91,7 +95,7 @@ export default function AdaUniversity() {
             </li>
           ))}
         </ul>
-      </div>
+      </section>
     </div>
   );
 }

@@ -1,5 +1,5 @@
 .footer-container {
-    background-color: #476875;
+    background-color: var(--caspian-blue);
     color: #ffffff;
     padding: 60px 40px 0;
 }

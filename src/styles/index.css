@@ -1,3 +1,9 @@
+:root {
+    --caspian-blue: #336178;
+    --white: #ffffff;
+    --pomegranate: #ae485e;
+}
+
 * {
     margin: 0;
     padding: 0;
