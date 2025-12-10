@@ -26,7 +26,7 @@ export default function Graduate() {
       </aside>
 
       {/* MAIN CONTENT */}
-      <main style={{ flex: 1 }}>
+      <div style={{ flex: 1 }}>
         {/* PAGE HEADING */}
         <section className="page-heading">
           <img src={image} alt="Graduate heading" />
@@ -71,7 +71,7 @@ export default function Graduate() {
             </div>
           ))}
         </section>
-      </main>
+      </div>
     </div>
   );
 }

@@ -1,4 +1,4 @@
-import "../../styles/CardDean.css";
+import "../../styles/cards/CardDean.css";
 
 export default function CardDean(props) {
   return (
