@@ -23,7 +23,9 @@ export default function NewsDetail() {
 
       {/* Body content */}
       <div className="body-content">
-        <p>{newsItem.detail}</p>
+        {newsItem.detail?.map((paragraph, idx) => (
+          <p key={idx}>{paragraph}</p>
+        ))}
       </div>
 
       {/* Gallery */}

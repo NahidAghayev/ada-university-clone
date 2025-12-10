@@ -25,7 +25,9 @@ export default function SchoolsSITE() {
       {/* SCHOOL DESCRIPTION */}
       <section id="description" className="school-description">
         <h2>School of IT and Engineering</h2>
-        <p>{schoolSITE.description}</p>
+        {schoolSITE.description?.map((p, idx) => (
+          <p key={idx}>{p}</p>
+        ))}
       </section>
 
       {/* STATS SECTION */}
@@ -33,7 +35,10 @@ export default function SchoolsSITE() {
         {schoolSITE.stats.map((stat, idx) => (
           <div key={idx} className="stat-card">
             <img src={stat.image} alt={stat.title} />
-            <h4>{stat.value}</h4>
+            <h4>
+              {stat.value}
+              {stat.percent ? stat.percent : ""}
+            </h4>
             <p>{stat.title}</p>
           </div>
         ))}

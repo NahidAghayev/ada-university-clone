@@ -38,8 +38,39 @@ export default function Graduate() {
             <div key={idx} id={section.sectionId}>
               <h2>{section.title}</h2>
 
-              {/* CONTENT PARAGRAPH */}
-              {section.content && <p>{section.content}</p>}
+              {/* CONTENT PARAGRAPHS AND LISTS */}
+              {section.content &&
+                section.content.map((item, cIdx) => {
+                  // If item is a string, render as paragraph
+                  if (typeof item === "string") {
+                    return <p key={cIdx}>{item}</p>;
+                  }
+
+                  // If item is a list object, render <ul> with <li>
+                  if (typeof item === "object" && item.list) {
+                    return (
+                      <ul key={cIdx}>
+                        {item.list.map((liText, liIdx) => (
+                          <li key={liIdx}>
+                            {item.links[liIdx] ? (
+                              <a
+                                href={item.links[liIdx]}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                {liText}
+                              </a>
+                            ) : (
+                              liText
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    );
+                  }
+
+                  return null;
+                })}
 
               {/* PROGRAMS TABLE */}
               {section.programs && (

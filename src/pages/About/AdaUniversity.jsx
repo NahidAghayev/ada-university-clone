@@ -20,9 +20,17 @@ export default function AdaUniversity() {
       {/* OUR STORY */}
       <section>
         <h2>Our Story</h2>
-        {adaUniversity.ourStory?.paragraphs?.map((p, idx) => (
-          <p key={idx}>{p}</p>
-        ))}
+        {adaUniversity.ourStory?.paragraphs?.map((p, idx) =>
+          p.link ? (
+            <p key={idx}>
+              <a href={p.link} target="_blank" rel="noopener noreferrer">
+                {p.text}
+              </a>
+            </p>
+          ) : (
+            <p key={idx}>{p.text}</p>
+          )
+        )}
       </section>
 
       {/* MISSION & VISION */}
@@ -42,7 +50,12 @@ export default function AdaUniversity() {
             <h3>{list.title}</h3>
             <ul>
               {list.items?.map((item, j) => (
-                <li key={j}>{item}</li>
+                <li key={j}>
+                  <i class="fa-solid fa-check">
+                    <span class="icon">&nbsp;</span>
+                  </i>
+                  {item}
+                </li>
               ))}
             </ul>
           </div>
@@ -51,7 +64,6 @@ export default function AdaUniversity() {
 
       {/* DIVERSITY */}
       <section>
-        <h2>Diversity</h2>
         {adaUniversity.diversity?.map((p, idx) => (
           <p key={idx}>{p}</p>
         ))}
@@ -78,7 +90,7 @@ export default function AdaUniversity() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Download
+                Download <i class="fa-solid fa-download"></i>
               </a>
             )}
           </div>

@@ -44,3 +44,136 @@ video {
     background-color: var(--caspian-blue);
     color: var(--white);
 }
+
+/* Tabs Section */
+.home-tabs {
+    max-width: 1400px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* Tab Navigation */
+.tab-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tab-nav-btn {
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #e5e7eb;
+    color: #6b7280;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.tab-nav-btn:hover {
+    background-color: #d1d5db;
+}
+
+.tab-nav-btn.active {
+    background-color: white;
+    color: #111827;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Tab Content Wrapper */
+.tab-content-wrapper {
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 60px;
+}
+
+/* Tab Content Layout */
+.tab-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+/* Tab Text Content */
+.tab-text h3 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--caspian-blue);
+    margin-bottom: 24px;
+    line-height: 1.2;
+}
+
+.tab-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #374151;
+    white-space: pre-line;
+    margin-bottom: 10px;
+}
+
+/* Tab Buttons */
+.tab-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.tab-buttons a {
+    display: block;
+    padding: 16px 24px;
+    background-color: #64748b;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.tab-buttons a:hover {
+    text-decoration: underline;
+    background-color: var(--caspian-blue);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .tab-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .tab-content-wrapper {
+        padding: 40px;
+    }
+
+    .tab-text h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tab-navigation {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .tab-nav-btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+
+    .tab-content-wrapper {
+        padding: 30px 20px;
+    }
+
+    .tab-text h2 {
+        font-size: 24px;
+    }
+
+    .tab-text p {
+        font-size: 15px;
+    }
+}

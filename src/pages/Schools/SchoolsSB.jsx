@@ -25,15 +25,9 @@ export default function SchoolsSB() {
       {/* SCHOOL DESCRIPTION */}
       <section id="description" className="school-description">
         <h2>School of Business</h2>
-        <p>{schoolSB.description}</p>
-        {schoolSB.descriptionLinks &&
-          schoolSB.descriptionLinks.map((link, idx) => (
-            <p key={idx}>
-              <a href={link} target="_blank" rel="noopener noreferrer">
-                More Info
-              </a>
-            </p>
-          ))}
+        {schoolSB.descriptionParagraphs?.map((para, idx) => (
+          <p key={idx}>{para}</p>
+        ))}
       </section>
 
       {/* STATS SECTION */}
@@ -41,7 +35,10 @@ export default function SchoolsSB() {
         {schoolSB.stats.map((stat, idx) => (
           <div key={idx} className="stat-card">
             <img src={stat.image} alt={stat.title} />
-            <h4>{stat.value}</h4>
+            <h4>
+              {stat.value}
+              {stat.percent ? stat.percent : ""}
+            </h4>
             <p>{stat.title}</p>
           </div>
         ))}

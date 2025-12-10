@@ -61,12 +61,11 @@ export async function scrapeNews() {
                 const { data: detailHtml } = await axios.get(item.link);
                 const $detail = load(detailHtml);
 
-                // Extract article body text
-                const detailText = $detail(".body-content")
-                    .text()
-                    .trim()
-                    .replace(/\s+/g, " ");
-                item.detail = detailText;
+                // Extract article body
+                const paragraphs = $detail(".body-content p")
+                    .map((i, el) => $detail(el).text().trim())
+                    .get();
+                item.detail = paragraphs;
 
                 // Extract gallery images
                 const galleryImages = [];
@@ -79,6 +78,7 @@ export async function scrapeNews() {
                 console.error("Error scraping detail page:", item.link, detailError);
             }
         }
+
 
         return newsItems;
 

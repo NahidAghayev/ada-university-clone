@@ -24,9 +24,10 @@ export default function EventDetail() {
 
   return (
     <div className="event-detail">
-      <div className="heading-content">
+      <div className="page-heading">
         <img src={eventImage} alt="Event Heading Image" />
       </div>
+
       <div className="head-content">
         <img src={image} alt={title} />
         <h2>{title}</h2>
@@ -40,7 +41,9 @@ export default function EventDetail() {
       </div>
 
       <div className="body-content">
-        <p>{text}</p>
+        {text?.map((paragraph, idx) => (
+          <p key={idx}>{paragraph}</p>
+        ))}
       </div>
     </div>
   );

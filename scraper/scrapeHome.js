@@ -6,7 +6,8 @@ const BASE_URL = "https://www.ada.edu.az";
 // Helper function to fix URLs
 function fixUrl(url) {
     if (!url) return "";
-    if (url.startsWith("/media/") || url.startsWith("/assets/")) return `https://www.ada.edu.az${url}`;
+    if (url.startsWith("/media/") || url.startsWith("/assets/"))
+        return `https://www.ada.edu.az${url}`;
     if (url.startsWith("/")) return `${BASE_URL}${url}`;
     return url;
 }
@@ -33,11 +34,18 @@ export async function scrapeHome() {
             });
         });
 
-        // 2️ Tabs Section (Studying at ADA / Financial Aid / ADA Experience)
+        // 2️ Tabs Section
         const tabs = [];
         $(".cs-tab-contents .tab").each((i, tab) => {
             const tabTitle = $(".cs-tab-nav-item").eq(i).text().trim();
-            const contentText = $(tab).find("p").text().trim();
+
+            // Collect all <p> tags as separate strings
+            const contentParagraphs = [];
+            $(tab).find("p").each((i, p) => {
+                const text = $(p).text().trim();
+                if (text) contentParagraphs.push(text);
+            });
+
             const buttons = [];
             $(tab).find(".button-list-box a").each((j, a) => {
                 const btnText = $(a).text().trim();
@@ -50,7 +58,7 @@ export async function scrapeHome() {
 
             tabs.push({
                 tabTitle,
-                content: contentText,
+                content: contentParagraphs,
                 buttons,
             });
         });
@@ -77,11 +85,27 @@ export async function scrapeHome() {
         // 4️ Counters
         const counters = [];
         $(".counter-grid").each((i, el) => {
-            const number = $(el).find(".count").first().text().trim();
+            const icon = $(el).find(".icon img").attr("src");
+
+            // Main number (first .count)
+            const mainNum = $(el).find(".count").first().text().trim();
+
+            // Check if a second .count exists (example: "%")
+            let suffix = "";
+            const allCounts = $(el).find(".count");
+            if (allCounts.length > 1) {
+                const second = $(allCounts[1]).text().trim();
+                if (second) suffix = second;
+            }
+
+            const number = suffix ? `${mainNum}${suffix}` : mainNum;
+
             const label = $(el).find(".count-bottom span").text().trim();
+
             counters.push({
                 label,
                 number,
+                icon: fixUrl(icon),
             });
         });
 
@@ -106,7 +130,7 @@ export async function scrapeHome() {
             };
         }
 
-        // Return all data
+        // Return all scraped data
         return {
             video,
             swiperItems,
