@@ -62,7 +62,10 @@
     "tabs": [
       {
         "tabTitle": "Studying at ADA",
-        "content": "We offer undergraduate and graduate programs in seven Schools. With 212 faculty members, we provide academic excellence and high-quality education to more than 4,000 students.Each year, we receive a significant number of applications. We remain highly selective with an emphasis on outstanding academic achievement and potential for growth. We admit students from all corners of Azerbaijan and from around the world.",
+        "content": [
+          "We offer undergraduate and graduate programs in seven Schools. With 212 faculty members, we provide academic excellence and high-quality education to more than 4,000 students.",
+          "Each year, we receive a significant number of applications. We remain highly selective with an emphasis on outstanding academic achievement and potential for growth. We admit students from all corners of Azerbaijan and from around the world."
+        ],
         "buttons": [
           {
             "text": "Find Your Program",
@@ -76,7 +79,9 @@
       },
       {
         "tabTitle": "Financial Aid",
-        "content": "At ADA University, we value academic merit and performance of our students, and we tend to reward it through generous scholarships, fellowships, and awards. We are committed to provide outstanding education and promote intellectual inquiry. We are also part of a larger society in which we share responsibility towards each other. Thus, we aspire to give back to society by providing diverse financial aid opportunities that welcome students from all backgrounds and financial abilities.",
+        "content": [
+          "At ADA University, we value academic merit and performance of our students, and we tend to reward it through generous scholarships, fellowships, and awards. We are committed to provide outstanding education and promote intellectual inquiry. We are also part of a larger society in which we share responsibility towards each other. Thus, we aspire to give back to society by providing diverse financial aid opportunities that welcome students from all backgrounds and financial abilities."
+        ],
         "buttons": [
           {
             "text": "Merit Scholarships",
@@ -94,7 +99,9 @@
       },
       {
         "tabTitle": "ADA Experience",
-        "content": "ADA is a community where students engage equally with peers to contribute to the intellectually challenging culture of the University. Here, you are in charge of your own future. Follow your passion, develop your talent, and grow by championing your cause. Student government and student clubs are a vital part of ADA life. Formed around a variety of causes and interests, their activities enrich our community.",
+        "content": [
+          "ADA is a community where students engage equally with peers to contribute to the intellectually challenging culture of the University. Here, you are in charge of your own future. Follow your passion, develop your talent, and grow by championing your cause. Student government and student clubs are a vital part of ADA life. Formed around a variety of causes and interests, their activities enrich our community."
+        ],
         "buttons": [
           {
             "text": "Student Life",
@@ -138,19 +145,23 @@
     "counters": [
       {
         "label": "STUDENTS",
-        "number": "4946"
+        "number": "4946",
+        "icon": "https://www.ada.edu.az/assets/img/icons/students.svg"
       },
       {
         "label": "FACULTY",
-        "number": "306"
+        "number": "306",
+        "icon": "https://www.ada.edu.az/assets/img/icons/faculty.svg"
       },
       {
         "label": "Partner Universities",
-        "number": "189"
+        "number": "189",
+        "icon": "https://www.ada.edu.az/assets/img/icons/countries.svg"
       },
       {
         "label": "ALUMNI EMPLOYMENT",
-        "number": "90.1"
+        "number": "90.1%",
+        "icon": "https://www.ada.edu.az/assets/img/icons/alumni-employment.svg"
       }
     ],
     "ada4all": [

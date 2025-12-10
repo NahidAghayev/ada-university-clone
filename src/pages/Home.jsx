@@ -6,6 +6,7 @@ import "../styles/Home.css";
 export default function Home() {
   const { data: home, loading, error } = useFetch("http://localhost:3001/home");
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [activeTab, setActiveTab] = useState(0);
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p style={{ color: "red" }}>Error loading data</p>;
@@ -53,12 +54,30 @@ export default function Home() {
       {/* Tabs Section */}
       {home.tabs && (
         <section className="home-tabs">
-          {home.tabs.map((tab, idx) => (
-            <div key={idx} className="home-tab">
-              <h2>{tab.tabTitle}</h2>
-              <p>{tab.content}</p>
+          {/* Tab Navigation */}
+          <div className="tab-navigation">
+            {home.tabs.map((tab, idx) => (
+              <button
+                key={idx}
+                className={`tab-nav-btn ${activeTab === idx ? "active" : ""}`}
+                onClick={() => setActiveTab(idx)}
+              >
+                {tab.tabTitle}
+              </button>
+            ))}
+          </div>
+
+          {/* Tab Content */}
+          <div className="tab-content-wrapper">
+            <div className="tab-content">
+              <div className="tab-text">
+                <h3>{home.tabs[activeTab].tabTitle}</h3>
+                {home.tabs[activeTab].content.map((paragraph, idx) => (
+                  <p key={idx}>{paragraph}</p>
+                ))}
+              </div>
               <div className="tab-buttons">
-                {tab.buttons.map((btn, bIdx) => (
+                {home.tabs[activeTab].buttons.map((btn, bIdx) => (
                   <a
                     key={bIdx}
                     href={btn.link}
@@ -70,7 +89,7 @@ export default function Home() {
                 ))}
               </div>
             </div>
-          ))}
+          </div>
         </section>
       )}
 
@@ -79,11 +98,10 @@ export default function Home() {
         <section className="home-campuses">
           {home.campuses.map((campus, cIdx) => (
             <div key={cIdx} className="campus-card">
-              <img src={campus.image} alt={campus.title} />
-              <h3>{campus.title}</h3>
-              {campus.description && <p>{campus.description}</p>}
               <a href={campus.link} target="_blank" rel="noopener noreferrer">
-                Learn More
+                <img src={campus.image} alt={campus.title} />
+                <h3>{campus.title}</h3>
+                {campus.description && <p>{campus.description}</p>}
               </a>
             </div>
           ))}

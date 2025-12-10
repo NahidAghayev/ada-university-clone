@@ -14,29 +14,29 @@ async function main() {
         // Scrape Home page
         const homeData = await scrapeHome();
 
-        // Scrape About ADA page
-        const aboutData = await scrapeAboutADA();
+        // // Scrape About ADA page
+        // const aboutData = await scrapeAboutADA();
 
-        // Scrape Italy-Azerbaijan University page
-        const iauData = await scrapeAboutIAU();
+        // // Scrape Italy-Azerbaijan University page
+        // const iauData = await scrapeAboutIAU();
 
-        // Scrape News
-        const newsData = await scrapeNews();
+        // // Scrape News
+        // const newsData = await scrapeNews();
 
-        // Scrape Events
-        const eventsData = await scrapeEvents();
+        // // Scrape Events
+        // const eventsData = await scrapeEvents();
 
-        // Scrape School of IT and Engineering (SITE)
-        const siteData = await scrapeSchoolSITE();
+        // // Scrape School of IT and Engineering (SITE)
+        // const siteData = await scrapeSchoolSITE();
 
-        // Scrape School of Business
-        const sbData = await scrapeSchoolSB();
+        // // Scrape School of Business
+        // const sbData = await scrapeSchoolSB();
 
-        // Scrape Undergraduate
-        const undergraduateData = await scrapeUndergraduate();
+        // // Scrape Undergraduate
+        // const undergraduateData = await scrapeUndergraduate();
 
-        // Scrape Graduate
-        const graduateData = await scrapeGraduate();
+        // // Scrape Graduate
+        // const graduateData = await scrapeGraduate();
 
 
         // Read existing db.json
@@ -45,14 +45,14 @@ async function main() {
 
         // Update data
         db.home = homeData;
-        db.aboutAdaUniversity = aboutData;
-        db.aboutItalyAzerbaijanUniversity = iauData;
-        db.news = newsData;
-        db.events = eventsData;
-        db.schoolSITE = siteData;
-        db.schoolSB = sbData;
-        db.undergraduate = undergraduateData;
-        db.graduate = graduateData;
+        // db.aboutAdaUniversity = aboutData;
+        // db.aboutItalyAzerbaijanUniversity = iauData;
+        // db.news = newsData;
+        // db.events = eventsData;
+        // db.schoolSITE = siteData;
+        // db.schoolSB = sbData;
+        // db.undergraduate = undergraduateData;
+        // db.graduate = graduateData;
 
         // Write back to db.json
         fs.writeFileSync(dbPath, JSON.stringify(db, null, 2));
