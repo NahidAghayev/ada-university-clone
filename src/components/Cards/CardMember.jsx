@@ -1,4 +1,4 @@
-import "../../styles/CardMember.css";
+import "../../styles/cards/CardMember.css";
 
 export default function CardMember({ item }) {
   return (

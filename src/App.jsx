@@ -30,7 +30,9 @@ function App() {
             element={<ItalyAzerbaijanUnviersity />}
           ></Route>
           <Route path="/events" element={<Events />}></Route>
+          <Route path="/events/:id" element={<EventDetail />}></Route>
           <Route path="/news" element={<News />}></Route>
+          <Route path="/news/:id" element={<NewsDetail />} />
           <Route path="/schools/site" element={<SchoolSITE />}></Route>
           <Route path="/schools/sb" element={<SchoolSB />}></Route>
           <Route

@@ -26,7 +26,7 @@ export default function Undergraduate() {
       </aside>
 
       {/* MAIN CONTENT */}
-      <main style={{ flex: 1 }}>
+      <div style={{ flex: 1 }}>
         {/* PAGE HEADING */}
         <section className="page-heading">
           <img src={image} alt="Undergraduate heading" />
@@ -92,7 +92,7 @@ export default function Undergraduate() {
             </div>
           ))}
         </section>
-      </main>
+      </div>
     </div>
   );
 }

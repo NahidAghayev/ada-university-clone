@@ -1,4 +1,4 @@
-import "../../styles/CardSwiper.css";
+import "../../styles/cards/CardSwiper.css";
 
 export default function CardSwiper({ item, className }) {
   return (

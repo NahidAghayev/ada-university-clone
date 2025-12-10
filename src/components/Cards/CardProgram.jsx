@@ -1,4 +1,4 @@
-import "../../styles/CardProgram.css";
+import "../../styles/cards/CardProgram.css";
 
 export default function CardProgram(props) {
   return (
