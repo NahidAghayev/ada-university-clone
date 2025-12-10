@@ -23,8 +23,39 @@ export async function scrapeUndergraduate() {
             const sectionId = $(el).attr("id") || "";
             const title = $(el).find("h2.title").text().trim();
 
-            // Plain text content
-            const content = $(el).find(".content").text().replace(/\s+/g, ' ').trim();
+            // Content
+            const content = [];
+
+            $(el).find(".content").children().each((i, child) => {
+                const tagName = child.tagName.toLowerCase();
+
+                if (tagName === "p") {
+                    const paragraphText = $(child).text().replace(/\s+/g, " ").trim();
+                    if (paragraphText) content.push(paragraphText);
+                } else if (tagName === "ul") {
+                    const listItems = [];
+                    const listLinks = [];
+
+                    $(child).find("li").each((j, li) => {
+                        const liText = $(li).text().replace(/\s+/g, " ").trim();
+                        if (liText) listItems.push(liText);
+
+                        // Check for <a> inside li
+                        $(li).find("a").each((k, a) => {
+                            const href = $(a).attr("href");
+                            if (href) listLinks.push(fixUrl(href));
+                        });
+                    });
+
+                    if (listItems.length > 0) {
+                        content.push({
+                            list: listItems,
+                            links: listLinks.length > 0 ? listLinks : undefined
+                        });
+                    }
+                }
+            });
+
 
             // elementToProof array 
             const elementToProof = [];

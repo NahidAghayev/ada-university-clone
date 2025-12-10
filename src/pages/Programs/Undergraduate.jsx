@@ -38,8 +38,39 @@ export default function Undergraduate() {
             <div key={idx} id={section.sectionId}>
               <h2>{section.title}</h2>
 
-              {/* CONTENT PARAGRAPH */}
-              {section.content && <p>{section.content}</p>}
+              {/* CONTENT PARAGRAPH AND LISTS */}
+              {section.content &&
+                section.content.map((item, cIdx) => {
+                  if (typeof item === "string") {
+                    // Plain paragraph
+                    return <p key={cIdx}>{item}</p>;
+                  } else if (item.list) {
+                    // UL with optional links
+                    return (
+                      <ul key={cIdx}>
+                        {item.list.map((liText, liIdx) => {
+                          const link = item.links ? item.links[liIdx] : null;
+                          return (
+                            <li key={liIdx}>
+                              {link ? (
+                                <a
+                                  href={link}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                >
+                                  {liText}
+                                </a>
+                              ) : (
+                                liText
+                              )}
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    );
+                  }
+                  return null;
+                })}
 
               {/* PROGRAMS TABLE */}
               {section.programs && (

@@ -23,19 +23,39 @@ export async function scrapeGraduate() {
             const sectionId = $(el).attr("id") || "";
             const title = $(el).find("h2.title").text().trim();
 
-            // Plain text content
-            const content = $(el).find(".content").text().replace(/\s+/g, ' ').trim();
+            // CONTENT: Array of paragraphs and lists
+            const content = [];
+            $(el).find(".content").children().each((j, child) => {
+                const tag = child.tagName.toLowerCase();
+
+                if (tag === "p") {
+                    const text = $(child).text().replace(/\s+/g, ' ').trim();
+                    if (text) content.push(text);
+                } else if (tag === "ul") {
+                    const listItems = [];
+                    const listLinks = [];
+                    $(child)
+                        .find("li")
+                        .each((k, li) => {
+                            const liText = $(li).text().trim();
+                            const liLinkEl = $(li).find("a").first();
+                            const liLink = liLinkEl.length ? fixUrl(liLinkEl.attr("href")) : null;
+
+                            listItems.push(liText);
+                            listLinks.push(liLink);
+                        });
+                    content.push({ list: listItems, links: listLinks });
+                }
+            });
 
             // Programs table
             const programs = [];
             $(el).find(".table-style-2 table").each((j, table) => {
                 const schools = [];
-                // Get school headers
                 $(table).find("thead th").each((k, th) => {
                     schools.push($(th).text().trim());
                 });
 
-                // Get program names and links
                 $(table).find("tbody tr").each((k, tr) => {
                     $(tr).find("td").each((m, td) => {
                         const linkEl = $(td).find("a.plink");
@@ -52,6 +72,7 @@ export async function scrapeGraduate() {
                 });
             });
 
+            // Video iframe
             let video = null;
             const iframe = $(el).find("iframe").first();
             if (iframe.length) {
@@ -68,7 +89,6 @@ export async function scrapeGraduate() {
         });
 
         return sections;
-
     } catch (error) {
         console.error("Error scraping Graduate Admission page:", error);
         return [];

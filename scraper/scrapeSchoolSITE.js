@@ -24,20 +24,31 @@ export async function scrapeSchoolSITE() {
         const $ = load(html);
 
         // Description
-        const description = $(".text-content p").text().trim();
+        const description = $(".text-content p")
+            .map((i, el) => $(el).text().trim())
+            .get();
 
         // Stats
         const stats = [];
         $(".countr-section .counter-grid").each((i, el) => {
-            const title = $(el).find(".count-bottom span").text().trim();
-            const value = $(el).find(".count-head .count").first().text().trim();
-            const image = $(el).find(".count-head .icon img").attr("src");
+            const $el = $(el);
+            const title = $el.find(".count-bottom span").text().trim();
+            const value = $el.find(".count-head .count").first().text().trim();
+
+            // Check if there is a second .count element for the percent sign
+            const percentEl = $el.find(".count-head .count").eq(1);
+            const percent = percentEl.length ? percentEl.text().trim() : null;
+
+            const image = $el.find(".count-head .icon img").attr("src");
+
             stats.push({
                 title,
                 value,
+                percent,
                 image: image ? fixUrl(image) : null
             });
         });
+
 
         // Programs
         const sitePrograms = [];
@@ -59,7 +70,7 @@ export async function scrapeSchoolSITE() {
             });
         });
 
-        // Dan
+        // Dean
         const dean = [];
         $(".comment-pic-block").each((i, el) => {
             const text = $(el).next("blockquote").find("p").text().trim().replace(/[\u201c\u201d]/g, '');

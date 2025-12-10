@@ -19,24 +19,32 @@ export async function scrapeSchoolSB() {
 
         // Description
         const descriptionSection = $(".text-content");
-        const descriptionParagraphs = descriptionSection.find("p").map((i, el) => $(el).text().trim()).get();
-        const description = descriptionParagraphs.join("\n");
 
-        // Links in description
-        const descriptionLinks = descriptionSection.find("a").map((i, el) => fixUrl($(el).attr("href"))).get();
+        const descriptionParagraphs = descriptionSection.find("p").toArray().map(p => $(p).text().trim());
+
+        // Optional: store links separately if needed
+        const descriptionLinks = descriptionSection.find("a").toArray().map(a => fixUrl($(a).attr("href")));
 
         // Stats
         const stats = [];
         $(".countr-section .counter-grid").each((i, el) => {
             const title = $(el).find(".count-bottom span").text().trim();
             const value = $(el).find(".count-head .count").first().text().trim();
+
+            // Check if there is a second .count element
+            const percentEl = $(el).find(".count-head .count").eq(1);
+            const percent = percentEl.length ? percentEl.text().trim() : null;
+
             const image = $(el).find(".count-head .icon img").attr("src");
+
             stats.push({
                 title,
                 value,
+                percent,
                 image: image ? fixUrl(image) : null
             });
         });
+
 
         // Programs
         const programs = [];
@@ -122,7 +130,7 @@ export async function scrapeSchoolSB() {
         });
 
         return {
-            description,
+            descriptionParagraphs,
             descriptionLinks,
             stats,
             programs,

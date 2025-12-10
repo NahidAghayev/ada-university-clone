@@ -17,18 +17,22 @@ async function scrapeEventDetail(link) {
         const { data: html } = await axios.get(link);
         const $ = load(html);
 
-        const text = $(".body-content").text().replace(/\s+/g, " ").trim();
+        const paragraphs = $(".body-content p")
+            .map((i, el) => $(el).text().trim())
+            .get();
+
         const category = $(".event-info .cat a").text().trim() || null;
         const date = $(".event-info .datetime .fa-calendar").parent().text().trim() || null;
         const time = $(".event-info .datetime .fa-clock").parent().text().trim() || null;
         const openTo = $(".type-event span").text().trim() || null;
 
-        return { text, info: { category, date, time, openTo } };
+        return { text: paragraphs, info: { category, date, time, openTo } };
     } catch (error) {
         console.error(`Error scraping event detail for ${link}:`, error);
-        return { text: "", info: { category: null, date: null, time: null, openTo: null } };
+        return { text: [], info: { category: null, date: null, time: null, openTo: null } };
     }
 }
+
 
 export async function scrapeEvents() {
     try {

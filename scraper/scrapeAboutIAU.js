@@ -45,20 +45,40 @@ export async function scrapeAboutIAU() {
         const lists = [];
         $(".list-style-2 .checking-list-elments").each((i, el) => {
             const title = $(el).find(".title").text().trim();
+
             const items = $(el)
                 .find("ul li")
                 .map((j, li) => {
-                    const link = $(li).find("a").attr("href");
-                    const text = $(li).text().trim();
-                    return link ? { text, link: fixUrl(link) } : text;
+                    const $li = $(li);
+
+                    // get first <i> tag and its class
+                    const iconEl = $li.find("i").first();
+                    const iconClass = iconEl.length ? iconEl.attr("class").trim() : null;
+
+                    // check for <a>
+                    const linkEl = $li.find("a").first();
+                    let text = "";
+                    let link = "";
+
+                    if (linkEl.length) {
+                        text = linkEl.text().trim();
+                        link = fixUrl(linkEl.attr("href"));
+                    } else {
+                        // get text node immediately after <i> or at top level of li
+                        const node = $li.contents().filter(function () {
+                            return this.type === "text" && $(this).text().trim().length > 0;
+                        }).first();
+                        text = node.length ? node.text().trim() : "";
+                    }
+
+                    return { text, iconClass, link };
                 })
                 .get();
 
-            lists.push({
-                title,
-                items,
-            });
+            lists.push({ title, items });
         });
+
+
 
         return {
             heroImage,

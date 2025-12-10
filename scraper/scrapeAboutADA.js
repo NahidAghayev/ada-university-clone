@@ -26,9 +26,25 @@ export async function scrapeAboutADA() {
         }
 
         // 2️ Our Story
-        const storyEl = $("section.text-content.pt-0.pb-0.mb-5 .container");
-        const storyText = storyEl.find("p").map((i, el) => $(el).text().trim()).get();
-        const ourStory = { paragraphs: storyText };
+        const storyEl = $("section.text-content.pt-0.pb-0.mb-5")
+            .has("h2.title:contains('Our Story')")
+            .first();
+
+        const storyParagraphs = storyEl.find("p").map((i, p) => {
+            const $p = $(p);
+            const text = $p.text().trim();
+
+            // Check if <a> exists inside the paragraph
+            const linkEl = $p.find("a").first();
+            const link = linkEl.length ? linkEl.attr("href") : null;
+
+            return {
+                text,
+                link: link ? link : null
+            };
+        }).get();
+
+        const ourStory = { paragraphs: storyParagraphs };
 
         // 3️ Mission & Vision
         const missionVision = [];
@@ -53,7 +69,7 @@ export async function scrapeAboutADA() {
         const diversityEl = $(".row-content-panel .content-panel .description p");
         const diversity = diversityEl.map((i, el) => $(el).text().trim()).get();
 
-        // 6️ Our Brand Section (fixed)
+        // 6️ Our Brand Section 
         const brandSectionEl = $("section.text-content .headline:contains('Our Brand')").closest("section");
         const brandParagraphs = brandSectionEl.find(".container p").map((i, el) => $(el).text().trim()).get();
         const ourBrand = { paragraphs: brandParagraphs };

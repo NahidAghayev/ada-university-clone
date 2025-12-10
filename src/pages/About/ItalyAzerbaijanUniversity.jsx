@@ -41,11 +41,14 @@ export default function ItalyAzerbaijanUniversity() {
           <div key={idx}>
             <h3>{list.title}</h3>
             <ul>
-              {list.items?.map((item, j) =>
-                typeof item === "string" ? (
-                  <li key={j}>{item}</li>
-                ) : item.link ? (
-                  <li key={j}>
+              {list.items?.map((item, j) => (
+                <li key={j}>
+                  {item.iconClass && (
+                    <i className={item.iconClass}>
+                      <span className="icon">&nbsp;</span>
+                    </i>
+                  )}{" "}
+                  {item.link ? (
                     <a
                       href={item.link}
                       target="_blank"
@@ -53,11 +56,11 @@ export default function ItalyAzerbaijanUniversity() {
                     >
                       {item.text}
                     </a>
-                  </li>
-                ) : (
-                  <li key={j}>{item.text}</li>
-                )
-              )}
+                  ) : (
+                    <span>{item.text}</span>
+                  )}
+                </li>
+              ))}
             </ul>
           </div>
         ))}
