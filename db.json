@@ -164,6 +164,18 @@
         "icon": "https://www.ada.edu.az/assets/img/icons/alumni-employment.svg"
       }
     ],
+    "alumni": {
+      "title": "Meet Our Alumni",
+      "learnMore": "https://www.ada.edu.az/en/experience/alumni-stories",
+      "thumbnail": "https://www.ada.edu.az/media/2024/07/15/thumbnail_alumni_forum_2024_poster-1.jpg",
+      "video": "https://www.youtube.com/embed/_cgWiPKSGy0?controls=0&rel=0"
+    },
+    "alumniText": {
+      "title": "Connect to Our Alumni Community",
+      "description": [
+        "Staying connected to your alma mater is easier than ever through the resources of our Office of Alumni Affairs. Remain a vital part of the university’s exceptionally engaged community and live up to ADA values wherever you go."
+      ]
+    },
     "ada4all": [
       {
         "image": "https://www.ada.edu.az/media/2024/11/29/img_2673-1.jpg"

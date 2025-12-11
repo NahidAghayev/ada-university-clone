@@ -1,143 +1,138 @@
 .home-container {
-    position: relative;
     width: 100%;
-    overflow-x: hidden;
     box-sizing: border-box;
+    position: relative;
 }
 
-video {
-    position: sticky;
+
+/* ====================== Video Section ======================*/
+
+.home-video {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    min-height: 700px;
+    overflow: hidden;
+    text-align: center;
+    background: 0 0;
+}
+
+
+.home-video video {
+    visibility: visible;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    background-size: cover;
+    -webkit-transition-position: fixed;
+    position: fixed;
+}
+
+
+/* ====================== Swiper Section ======================*/
+
+/* ====================== Tabs Section ======================*/
+
+
+/* ====================== ADA4ALL Section ======================*/
+
+.home-ada4all {
     max-width: 100vw;
-    height: auto;
-    z-index: 0;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, white 45%, #4a6f7f 45%);
 }
 
-.swiper-container {
+.ada4all-header {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 60px 20px 30px 20px;
     display: flex;
-}
-
-.swiper-navigation {
-    display: flex;
-    gap: 10px;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
 }
 
-.swiper-btn {
-    padding: 15px 20px;
-    background-color: transparent;
-    border-radius: 50%;
-    border-color: var(--caspian-blue);
-    color: var(--caspian-blue);
-    cursor: pointer;
-    transition: all 0.1s ease-in;
-
-}
-
-.swiper-btn i {
-    padding: 0;
+.ada4all-header h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #a02d4c;
     margin: 0;
-    font-size: x-large;
 }
 
-.swiper-btn:hover {
-    background-color: var(--caspian-blue);
-    color: var(--white);
-}
-
-/* Tabs Section */
-.home-tabs {
-    max-width: 1400px;
-    margin: 60px auto;
-    padding: 0 20px;
-}
-
-/* Tab Navigation */
-.tab-navigation {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.tab-nav-btn {
-    padding: 16px 40px;
-    font-size: 18px;
+.ada4all-cta {
+    padding: 14px 36px;
+    background-color: #6b7d8a;
+    color: white;
+    text-decoration: none;
     font-weight: 500;
-    background-color: #e5e7eb;
-    color: #6b7280;
-    border: none;
-    cursor: pointer;
-    transition: all 0.3s ease;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
     white-space: nowrap;
 }
 
-.tab-nav-btn:hover {
-    background-color: #d1d5db;
+.ada4all-cta:hover {
+    background-color: #5a6b77;
 }
 
-.tab-nav-btn.active {
-    background-color: white;
-    color: #111827;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+.ada4all-slider {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    overflow: hidden;
 }
 
-/* Tab Content Wrapper */
-.tab-content-wrapper {
-    background-color: white;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    padding: 60px;
+.ada4all-slider img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    max-height: 450px;
+    min-height: 350px;
 }
 
-/* Tab Content Layout */
-.tab-content {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 60px;
-    align-items: start;
-}
-
-/* Tab Text Content */
-.tab-text h3 {
-    font-size: 36px;
-    font-weight: 700;
-    color: var(--caspian-blue);
-    margin-bottom: 24px;
-    line-height: 1.2;
-}
-
-.tab-text p {
-    font-size: 16px;
-    line-height: 1.8;
-    color: #374151;
-    white-space: pre-line;
-    margin-bottom: 10px;
-}
-
-/* Tab Buttons */
-.tab-buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-.tab-buttons a {
+.ada4all-slide-active {
     display: block;
-    padding: 16px 24px;
-    background-color: #64748b;
-    color: white;
-    text-align: center;
-    text-decoration: none;
-    font-weight: 500;
-    transition: background-color 0.3s ease;
 }
 
-.tab-buttons a:hover {
-    text-decoration: underline;
-    background-color: var(--caspian-blue);
+.ada4all-slide-hidden {
+    display: none;
 }
 
-/* Responsive Design */
+.ada4all-dots {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 50px 20px 80px 20px;
+}
+
+.ada4all-dot {
+    width: 60px;
+    height: 5px;
+    background-color: rgba(255, 255, 255, 0.35);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.ada4all-dot:hover {
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.ada4all-dot.active {
+    background-color: white;
+    height: 6px;
+}
+
+
+
+/* ======================Responsive Design====================== */
+
 @media (max-width: 1024px) {
     .tab-content {
         grid-template-columns: 1fr;
@@ -151,7 +146,26 @@ video {
     .tab-text h2 {
         font-size: 28px;
     }
+
+    .home-campuses {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .ada4all-header {
+        padding: 50px 20px 25px 20px;
+    }
+
+    .ada4all-header h2 {
+        font-size: 40px;
+    }
+
+    .ada4all-slider img {
+        max-height: 400px;
+        min-height: 300px;
+    }
 }
+
 
 @media (max-width: 768px) {
     .tab-navigation {
@@ -176,4 +190,60 @@ video {
     .tab-text p {
         font-size: 15px;
     }
+
+    .home-campuses {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 60px auto;
+    }
+
+    .campus-card img {
+        height: 240px;
+    }
+
+    .campus-card h3 {
+        font-size: 20px;
+    }
+
+    .home-ada4all {
+        background: linear-gradient(to bottom, white 35%, #4a6f7f 35%);
+    }
+
+    .ada4all-header {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+        padding: 40px 20px 20px 20px;
+    }
+
+    .ada4all-header h2 {
+        font-size: 32px;
+    }
+
+    .ada4all-cta {
+        width: 100%;
+        text-align: center;
+        padding: 12px 24px;
+    }
+
+    .ada4all-slider img {
+        max-height: 300px;
+        min-height: 250px;
+    }
+
+    .ada4all-dots {
+        gap: 12px;
+        padding: 40px 20px 60px 20px;
+    }
+
+    .ada4all-dot {
+        width: 45px;
+    }
+
+    .home-counters {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 50px 20px;
+    }
+
 }
