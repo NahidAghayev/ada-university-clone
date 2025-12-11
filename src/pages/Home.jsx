@@ -34,13 +34,79 @@ export default function Home() {
           <div
             className="play-button"
             onClick={() => setIsPlaying(true)}
-            style={{ cursor: "pointer", position: "relative" }}
+            style={{
+              cursor: "pointer",
+              position: "relative",
+              borderRadius: "8px",
+              overflow: "hidden",
+            }}
           >
-            <i className="fa-solid fa-play"></i>
+            <div
+              style={{
+                position: "absolute",
+                top: "50%",
+                left: "50%",
+                transform: "translate(-50%, -50%)",
+                width: "80px",
+                height: "80px",
+                backgroundColor: "#ec4899",
+                borderRadius: "50%",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                zIndex: 10,
+                transition: "all 0.3s ease",
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.transform =
+                  "translate(-50%, -50%) scale(1.1)";
+                e.currentTarget.style.backgroundColor = "#db2777";
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.transform =
+                  "translate(-50%, -50%) scale(1)";
+                e.currentTarget.style.backgroundColor = "#ec4899";
+              }}
+            >
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="white"
+                style={{ marginLeft: "4px" }}
+              >
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+            <div
+              style={{
+                position: "absolute",
+                top: 0,
+                left: 0,
+                right: 0,
+                bottom: 0,
+                backgroundColor: "rgba(0, 0, 0, 0.3)",
+                zIndex: 1,
+                transition: "background-color 0.3s ease",
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.backgroundColor = "rgba(0, 0, 0, 0.4)";
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.backgroundColor = "rgba(0, 0, 0, 0.3)";
+              }}
+            />
             <img
               src={thumbnail}
               alt="Alumni Video Thumbnail"
               id="youtube-cover-player"
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                display: "block",
+                aspectRatio: "16/9",
+              }}
             />
           </div>
         )}
@@ -48,20 +114,19 @@ export default function Home() {
         {isPlaying && (
           <iframe
             width="100%"
-            src={video + "?autoplay=1"}
+            src={video + "?autoplay=1&rel=0"}
             title="Alumni Video"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen
             style={{
-              position: "relative",
-              top: 0,
-              left: 0,
               width: "100%",
               aspectRatio: "16/9",
+              borderRadius: "8px",
+              border: "none",
             }}
             id="youtube-player"
-          ></iframe>
+          />
         )}
       </>
     );
@@ -155,6 +220,7 @@ export default function Home() {
           </div>
         </section>
       )}
+
       {/* Campuses Section */}
       {home.campuses && (
         <section className="campuses-section">
@@ -198,26 +264,24 @@ export default function Home() {
 
       {/* Counters Section */}
       {home.counters && (
-        <section className="countr-section">
-          {/* Background Images */}
+        <section className="counter-section">
           <div className="image-bg-box">
             <img src={counterImage} alt="" className="img-bg" />
+            <div className="overlay"></div>
           </div>
 
-          {/* Counters Container */}
           <div className="container">
-            <div className="counter-row row">
+            <div className="counter-row">
               {home.counters.map((counter, idx) => (
-                <div key={idx} className="counter-grid col">
+                <div key={idx} className="counter-grid">
                   <div className="count-head">
                     <div className="icon">
                       <img src={counter.icon} alt="" />
                     </div>
                     <div className="count">{counter.number}</div>
                   </div>
-                  <div className="count-bottom">
-                    <span>{counter.label}</span>
-                  </div>
+
+                  <div className="count-bottom">{counter.label}</div>
                 </div>
               ))}
             </div>
@@ -230,9 +294,46 @@ export default function Home() {
         <section className="alumni-section pb-5">
           <div className="container">
             {/* Headline */}
-            <div className="headline">
-              <h2 className="title">{home.alumni.title}</h2>
-              <a href={home.alumni.learnMore} className="btn btn-primary">
+            <div
+              className="headline"
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                marginBottom: "48px",
+              }}
+            >
+              <h2
+                className="title"
+                style={{
+                  fontSize: "clamp(32px, 5vw, 48px)",
+                  fontWeight: "bold",
+                  color: "#336178",
+                  margin: 0,
+                }}
+              >
+                {home.alumni.title}
+              </h2>
+              <a
+                href={home.alumni.learnMore}
+                className="btn btn-primary"
+                style={{
+                  padding: "12px 24px",
+                  backgroundColor: "#64748b",
+                  color: "white",
+                  textDecoration: "none",
+                  fontWeight: "600",
+                  transition: "background-color 0.2s ease",
+                  border: "none",
+                  cursor: "pointer",
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = "#475569";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = "#64748b";
+                }}
+              >
                 Learn More
               </a>
             </div>
