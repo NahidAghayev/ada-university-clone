@@ -130,6 +130,47 @@ export async function scrapeHome() {
             };
         }
 
+        // 7️ Meet Our Alumni
+        let alumni = null;
+        const alumniSection = $("section.pb-5 .headline:contains('Meet Our Alumni')").closest("section");
+
+        if (alumniSection.length) {
+            alumniSection.find(".large-single-item").each((i, el) => {
+                const title = alumniSection.find(".headline .title").text().trim();
+                const learnMoreLink = alumniSection.find(".headline a").attr("href");
+
+                const thumbnail = $(el).find("img#youtube-cover-player").attr("src");
+                const youtubeUrl = $(el).find("iframe#youtube-player").attr("src");
+
+                alumni = {
+                    title,
+                    learnMore: fixUrl(learnMoreLink),
+                    thumbnail: fixUrl(thumbnail),
+                    video: youtubeUrl ? fixUrl(youtubeUrl) : null,
+                };
+            });
+        }
+
+        // 8️ Alumni Community Section
+        let alumniText = null;
+
+        const alumniTextSection = $("section.text-content .large-single-item");
+
+        if (alumniTextSection.length) {
+            const title = alumniTextSection.find(".title").text().trim();
+
+            const paragraphs = [];
+            alumniTextSection.find(".description p").each((i, p) => {
+                const text = $(p).text().trim();
+                if (text) paragraphs.push(text);
+            });
+
+            alumniText = {
+                title,
+                description: paragraphs,
+            };
+        }
+
         // Return all scraped data
         return {
             video,
@@ -137,6 +178,8 @@ export async function scrapeHome() {
             tabs,
             campuses,
             counters,
+            alumni,
+            alumniText,
             ada4all,
         };
     } catch (error) {

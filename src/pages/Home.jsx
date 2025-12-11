@@ -2,11 +2,13 @@ import { useState } from "react";
 import useFetch from "../hooks/useFetch";
 import CardSwiper from "../components/Cards/CardSwiper";
 import "../styles/Home.css";
+import counterImage from "../assets/images/home-call-action-bg.jpg";
 
 export default function Home() {
   const { data: home, loading, error } = useFetch("http://localhost:3001/home");
   const [currentIndex, setCurrentIndex] = useState(0);
   const [activeTab, setActiveTab] = useState(0);
+  const [currentAda4allIndex, setCurrentAda4allIndex] = useState(0);
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p style={{ color: "red" }}>Error loading data</p>;
@@ -23,13 +25,56 @@ export default function Home() {
     );
   }
 
+  function AlumniVideo({ thumbnail, video }) {
+    const [isPlaying, setIsPlaying] = useState(false);
+
+    return (
+      <>
+        {!isPlaying && (
+          <div
+            className="play-button"
+            onClick={() => setIsPlaying(true)}
+            style={{ cursor: "pointer", position: "relative" }}
+          >
+            <i className="fa-solid fa-play"></i>
+            <img
+              src={thumbnail}
+              alt="Alumni Video Thumbnail"
+              id="youtube-cover-player"
+            />
+          </div>
+        )}
+
+        {isPlaying && (
+          <iframe
+            width="100%"
+            src={video + "?autoplay=1"}
+            title="Alumni Video"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            style={{
+              position: "relative",
+              top: 0,
+              left: 0,
+              width: "100%",
+              aspectRatio: "16/9",
+            }}
+            id="youtube-player"
+          ></iframe>
+        )}
+      </>
+    );
+  }
+
   return (
     <div className="home-container">
       {/* Video Section */}
       {home.video && (
-        <video src={home.video.video} autoPlay loop muted playsInline />
+        <section className="home-video">
+          <video src={home.video.video} autoPlay loop muted playsInline />
+        </section>
       )}
-
       {/* Swiper Section */}
       <section className="swiper-container">
         {home.swiperItems.map((item, idx) => (
@@ -40,7 +85,6 @@ export default function Home() {
           />
         ))}
       </section>
-
       {/* Navigation Buttons */}
       <div className="swiper-navigation">
         <button className="swiper-btn prev" onClick={prevSlide}>
@@ -54,78 +98,214 @@ export default function Home() {
       {/* Tabs Section */}
       {home.tabs && (
         <section className="home-tabs">
-          {/* Tab Navigation */}
-          <div className="tab-navigation">
-            {home.tabs.map((tab, idx) => (
-              <button
-                key={idx}
-                className={`tab-nav-btn ${activeTab === idx ? "active" : ""}`}
-                onClick={() => setActiveTab(idx)}
-              >
-                {tab.tabTitle}
-              </button>
-            ))}
-          </div>
-
-          {/* Tab Content */}
-          <div className="tab-content-wrapper">
-            <div className="tab-content">
-              <div className="tab-text">
-                <h3>{home.tabs[activeTab].tabTitle}</h3>
-                {home.tabs[activeTab].content.map((paragraph, idx) => (
-                  <p key={idx}>{paragraph}</p>
+          <div className="container">
+            <div className="tab-container">
+              {/* Tab Navigation */}
+              <div className="tab-nav">
+                {home.tabs.map((tab, idx) => (
+                  <div
+                    key={idx}
+                    className={`tab-nav-item ${
+                      activeTab === idx ? "active" : ""
+                    }`}
+                    onClick={() => setActiveTab(idx)}
+                  >
+                    {tab.tabTitle}
+                  </div>
                 ))}
               </div>
-              <div className="tab-buttons">
-                {home.tabs[activeTab].buttons.map((btn, bIdx) => (
-                  <a
-                    key={bIdx}
-                    href={btn.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
+
+              {/* Tab Contents */}
+              <div className="tab-contents">
+                {home.tabs.map((tab, idx) => (
+                  <div
+                    key={idx}
+                    className={`tab ${activeTab === idx ? "active show" : ""}`}
                   >
-                    {btn.text}
-                  </a>
+                    <div className="row">
+                      {/* Text Column */}
+                      <div className="col-left">
+                        <h3>{tab.tabTitle}</h3>
+                        {tab.content.map((paragraph, pIdx) => (
+                          <p key={pIdx}>{paragraph}</p>
+                        ))}
+                      </div>
+
+                      {/* Buttons Column */}
+                      <div className="col-right">
+                        <div className="button-list">
+                          {tab.buttons.map((btn, bIdx) => (
+                            <a
+                              key={bIdx}
+                              href={btn.link}
+                              className="button"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {btn.text}
+                            </a>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                 ))}
               </div>
             </div>
           </div>
         </section>
       )}
-
       {/* Campuses Section */}
       {home.campuses && (
-        <section className="home-campuses">
-          {home.campuses.map((campus, cIdx) => (
-            <div key={cIdx} className="campus-card">
-              <a href={campus.link} target="_blank" rel="noopener noreferrer">
-                <img src={campus.image} alt={campus.title} />
-                <h3>{campus.title}</h3>
-                {campus.description && <p>{campus.description}</p>}
-              </a>
+        <section className="campuses-section">
+          {/* Header */}
+          <div className="container">
+            <div className="headline">
+              <h2 className="title">Different Campuses-One University</h2>
             </div>
-          ))}
+            <p>
+              Explore our locations in Azerbaijan and beyond. Our campuses are
+              united with features that encourage ADA lifestyle.
+            </p>
+          </div>
+
+          {/* Grid */}
+          <div className="container campuses-grid">
+            <div className="row">
+              {home.campuses.map((campus, i) => (
+                <div key={i} className="col campus-card">
+                  <a
+                    href={campus.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div className="image">
+                      <img src={campus.image} alt={campus.title} />
+                    </div>
+                    <div className="grid-title">{campus.title}</div>
+                    {campus.description && (
+                      <div className="grid-description">
+                        {campus.description}
+                      </div>
+                    )}
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
         </section>
       )}
 
       {/* Counters Section */}
       {home.counters && (
-        <section className="home-counters">
-          {home.counters.map((counter, idx) => (
-            <div key={idx} className="counter">
-              <h3>{counter.number}</h3>
-              <p>{counter.label}</p>
+        <section className="countr-section">
+          {/* Background Images */}
+          <div className="image-bg-box">
+            <img src={counterImage} alt="" className="img-bg" />
+          </div>
+
+          {/* Counters Container */}
+          <div className="container">
+            <div className="counter-row row">
+              {home.counters.map((counter, idx) => (
+                <div key={idx} className="counter-grid col">
+                  <div className="count-head">
+                    <div className="icon">
+                      <img src={counter.icon} alt="" />
+                    </div>
+                    <div className="count">{counter.number}</div>
+                  </div>
+                  <div className="count-bottom">
+                    <span>{counter.label}</span>
+                  </div>
+                </div>
+              ))}
             </div>
-          ))}
+          </div>
+        </section>
+      )}
+
+      {/* Alumni Section */}
+      {home.alumni && (
+        <section className="alumni-section pb-5">
+          <div className="container">
+            {/* Headline */}
+            <div className="headline">
+              <h2 className="title">{home.alumni.title}</h2>
+              <a href={home.alumni.learnMore} className="btn btn-primary">
+                Learn More
+              </a>
+            </div>
+
+            {/* Large Single Item */}
+            <div className="large-single-item">
+              <div className="item-url">
+                <div className="image">
+                  <AlumniVideo
+                    thumbnail={home.alumni.thumbnail}
+                    video={home.alumni.video}
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Alumni Text */}
+      {home.alumniText && (
+        <section className="alumni-text-section pt-0 pb-5 text-content">
+          <div className="container">
+            <div className="large-single-item">
+              <h3 className="title">{home.alumniText.title}</h3>
+              <div className="description">
+                {home.alumniText.description.map((p, idx) => (
+                  <p key={idx}>{p}</p>
+                ))}
+              </div>
+            </div>
+          </div>
         </section>
       )}
 
       {/* ADA4ALL Section */}
       {home.ada4all && (
         <section className="home-ada4all">
-          {home.ada4all.map((item, idx) => (
-            <img key={idx} src={item.image} alt={`ADA4ALL ${idx}`} />
-          ))}
+          <div className="ada4all-header">
+            <h2>#ADA4ALL</h2>
+            <a
+              href="https://www.ada.edu.az/en/experience/student-life"
+              className="ada4all-cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Experience Student Life
+            </a>
+          </div>
+          <div className="ada4all-slider">
+            {home.ada4all.map((item, idx) => (
+              <img
+                key={idx}
+                src={item.image}
+                alt={`ADA4ALL ${idx}`}
+                style={{
+                  display: idx === currentAda4allIndex ? "block" : "none",
+                }}
+              />
+            ))}
+          </div>
+          <div className="ada4all-dots">
+            {home.ada4all.map((_, idx) => (
+              <button
+                key={idx}
+                className={`ada4all-dot ${
+                  idx === currentAda4allIndex ? "active" : ""
+                }`}
+                onClick={() => setCurrentAda4allIndex(idx)}
+                aria-label={`Go to slide ${idx + 1}`}
+              />
+            ))}
+          </div>
         </section>
       )}
     </div>
