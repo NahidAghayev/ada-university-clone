@@ -29,7 +29,6 @@
     min-height: 100%;
     object-fit: cover;
     background-size: cover;
-    -webkit-transition-position: fixed;
     position: fixed;
 }
 
@@ -37,7 +36,368 @@
 /* ====================== Swiper Section ======================*/
 
 /* ====================== Tabs Section ======================*/
+.home-tabs {
+    background-color: #f0f2f4;
+    padding-bottom: 95px;
+}
 
+.tab-container .tab-nav {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    position: relative;
+}
+
+.tab-container .tab-nav .tab-nav-item {
+    background-color: rgba(255, 255, 255, .5);
+    color: rgba(41, 41, 41, .7);
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+    text-wrap: wrap;
+    overflow-wrap: break-word;
+    display: flex;
+    padding: 6px 42px;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+.tab-container .tab-nav .tab-nav-item.active {
+    background-color: #fff;
+    color: #292929;
+}
+
+.tab-container .tab-contents {
+    background: #fff;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .03);
+    padding: 45px;
+}
+
+.tab-container .tab-contents .tab-nav-item {
+    display: none;
+    background-color: rgba(255, 255, 255, .5);
+    color: rgba(41, 41, 41, .7);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    padding: 6px 20px;
+    width: 100%;
+    height: 60px;
+    justify-content: start;
+    align-items: center;
+    cursor: pointer;
+}
+
+.tab-container .tab-contents .tab {
+    display: none;
+}
+
+.tab-container .tab-contents .tab.show {
+    display: block;
+}
+
+/* Layout: text left, buttons right */
+.tab-container .tab-contents .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* LEFT COLUMN */
+.tab-container .tab-contents .col-left {
+    flex: 1.2;
+}
+
+.tab-container .tab-contents .col-left h3 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--caspian-blue);
+    margin-bottom: 20px;
+}
+
+.tab-container .tab-contents .col-left p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: --text-color;
+    margin-bottom: 20px;
+}
+
+/* RIGHT COLUMN */
+.tab-container .tab-contents .col-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Button blocks */
+.tab-container .tab-contents .col-right .button-list a {
+    display: flex;
+    align-items: center;
+    height: 60px;
+    background: #768396;
+    padding: 0 25px;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.tab-container .tab-contents .col-right .button-list a:hover {
+    background-color: var(--caspian-blue);
+    text-decoration: underline;
+}
+
+/* ====================== Campuses Section ======================*/
+
+.campuses-section {
+    padding: 90px 0;
+    background: #fff;
+}
+
+/* HEADLINE AREA */
+.campuses-section .headline {
+    text-align: left;
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+.campuses-section .headline .title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #28566b;
+    margin-bottom: 16px;
+}
+
+.campuses-section>.container>p {
+    max-width: 820px;
+    margin: 0 auto;
+    margin-left: 10px;
+    text-align: left;
+    font-size: 18px;
+    color: #292929;
+    line-height: 28px;
+}
+
+/* GRID WRAPPER */
+.campuses-grid {
+    padding-top: 50px;
+}
+
+.campuses-grid .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* THREE EQUAL COLUMNS */
+.campus-card {
+    flex: 0 0 calc(33.333% - 30px);
+    display: flex;
+}
+
+.campus-card a {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+}
+
+/* IMAGE BOX */
+.campus-card .image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.campus-card .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.9s ease;
+}
+
+.campus-card:hover .image img {
+    transform: scale(1.06);
+}
+
+.campus-card:hover .grid-title {
+    color: var(--caspian-blue);
+}
+
+/* TITLE */
+.campus-card .grid-title {
+    color: #ae485e;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    line-height: 28px;
+}
+
+/* DESCRIPTION */
+.campus-card .grid-description {
+    color: #292929;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    max-width: 90%;
+}
+
+
+/* ====================== Counter Section ======================*/
+
+.counter-section {
+    position: relative;
+    padding: 95px 0;
+    color: #fff;
+}
+
+/* Background Image */
+.counter-section .image-bg-box {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.counter-section .image-bg-box .img-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Blue overlay to match screenshot */
+.counter-section .image-bg-box::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 45, 70, 0.75);
+}
+
+/* Container */
+.counter-section .container {
+    position: relative;
+    z-index: 10;
+    max-width: 1320px;
+    margin: auto;
+    padding: 0 30px;
+}
+
+/* Counter row */
+.counter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Each counter item */
+.counter-grid {
+    text-align: center;
+    flex: 1;
+}
+
+/* Icon + Number */
+.count-head {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+    margin-bottom: 8px;
+}
+
+.count-head .icon img {
+    width: 38px;
+    height: auto;
+    filter: brightness(0) invert(1);
+    /* makes icons white */
+}
+
+.count-head .count {
+    font-size: 76px;
+    font-weight: 700;
+    line-height: 1;
+    font-family: "Urbanist", sans-serif;
+}
+
+/* Label text */
+.count-bottom {
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 6px;
+    letter-spacing: 0.5px;
+}
+
+/* ====================== ALUMNi Section ======================*/
+
+.alumni-section {
+    position: relative;
+    padding-top: 95px;
+    padding-bottom: 95px;
+    background: #fff;
+
+}
+
+.alumni-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.alumni-text-section {
+    position: relative;
+    padding-top: 95px;
+    padding-bottom: 95px;
+    background: #fff;
+    padding-bottom: 3rem !important;
+}
+
+.alumni-text-section .container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+}
+
+.alumni-text-section .container .large-single-item .title {
+    display: block;
+    color: #336178;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-bottom: 0;
+    font-size: 37px;
+}
+
+
+.alumni-text-section .container .large-single-item .description {
+    font-size: 24px;
+    line-height: 40px;
+}
+
+.alumni-text-section .container .large-single-item .description p {
+    font-size: 24px;
+    line-height: 40px;
+}
 
 /* ====================== ADA4ALL Section ======================*/
 

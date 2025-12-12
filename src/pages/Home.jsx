@@ -1,6 +1,7 @@
 import { useState } from "react";
 import useFetch from "../hooks/useFetch";
 import CardSwiper from "../components/Cards/CardSwiper";
+import AlumniVideo from "../components/AlumniVideo";
 import "../styles/Home.css";
 import counterImage from "../assets/images/home-call-action-bg.jpg";
 
@@ -22,48 +23,6 @@ export default function Home() {
       currentIndex === home.swiperItems.length - 1
         ? currentIndex
         : currentIndex + 1
-    );
-  }
-
-  function AlumniVideo({ thumbnail, video }) {
-    const [isPlaying, setIsPlaying] = useState(false);
-
-    return (
-      <>
-        {!isPlaying && (
-          <div
-            className="play-button"
-            onClick={() => setIsPlaying(true)}
-            style={{ cursor: "pointer", position: "relative" }}
-          >
-            <i className="fa-solid fa-play"></i>
-            <img
-              src={thumbnail}
-              alt="Alumni Video Thumbnail"
-              id="youtube-cover-player"
-            />
-          </div>
-        )}
-
-        {isPlaying && (
-          <iframe
-            width="100%"
-            src={video + "?autoplay=1"}
-            title="Alumni Video"
-            frameBorder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowFullScreen
-            style={{
-              position: "relative",
-              top: 0,
-              left: 0,
-              width: "100%",
-              aspectRatio: "16/9",
-            }}
-            id="youtube-player"
-          ></iframe>
-        )}
-      </>
     );
   }
 
@@ -155,6 +114,7 @@ export default function Home() {
           </div>
         </section>
       )}
+
       {/* Campuses Section */}
       {home.campuses && (
         <section className="campuses-section">
@@ -198,26 +158,24 @@ export default function Home() {
 
       {/* Counters Section */}
       {home.counters && (
-        <section className="countr-section">
-          {/* Background Images */}
+        <section className="counter-section">
           <div className="image-bg-box">
             <img src={counterImage} alt="" className="img-bg" />
+            <div className="overlay"></div>
           </div>
 
-          {/* Counters Container */}
           <div className="container">
-            <div className="counter-row row">
+            <div className="counter-row">
               {home.counters.map((counter, idx) => (
-                <div key={idx} className="counter-grid col">
+                <div key={idx} className="counter-grid">
                   <div className="count-head">
                     <div className="icon">
                       <img src={counter.icon} alt="" />
                     </div>
                     <div className="count">{counter.number}</div>
                   </div>
-                  <div className="count-bottom">
-                    <span>{counter.label}</span>
-                  </div>
+
+                  <div className="count-bottom">{counter.label}</div>
                 </div>
               ))}
             </div>
@@ -230,9 +188,46 @@ export default function Home() {
         <section className="alumni-section pb-5">
           <div className="container">
             {/* Headline */}
-            <div className="headline">
-              <h2 className="title">{home.alumni.title}</h2>
-              <a href={home.alumni.learnMore} className="btn btn-primary">
+            <div
+              className="headline"
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                marginBottom: "48px",
+              }}
+            >
+              <h2
+                className="title"
+                style={{
+                  fontSize: "clamp(32px, 5vw, 48px)",
+                  fontWeight: "bold",
+                  color: "#336178",
+                  margin: 0,
+                }}
+              >
+                {home.alumni.title}
+              </h2>
+              <a
+                href={home.alumni.learnMore}
+                className="btn btn-primary"
+                style={{
+                  padding: "12px 24px",
+                  backgroundColor: "#64748b",
+                  color: "white",
+                  textDecoration: "none",
+                  fontWeight: "600",
+                  transition: "background-color 0.2s ease",
+                  border: "none",
+                  cursor: "pointer",
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = "#475569";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = "#64748b";
+                }}
+              >
                 Learn More
               </a>
             </div>
