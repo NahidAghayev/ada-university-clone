@@ -1,7 +1,6 @@
 import useFetch from "../../hooks/useFetch";
 import CardMember from "../../components/Cards/CardMember";
 import CardProgram from "../../components/Cards/CardProgram";
-import CardDean from "../../components/Cards/CardDean";
 import image from "../../assets/images/header_it.jpg";
 import "../../styles/SchoolSite.css";
 
@@ -53,11 +52,11 @@ export default function SchoolsSITE() {
       </section>
 
       {/* DEAN SECTION */}
-      <section id="dean" className="school-dean">
+      {/* <section id="dean" className="school-dean">
         {schoolSITE.dean.map((member, idx) => (
           <CardDean key={idx} item={member} />
         ))}
-      </section>
+      </section> */}
 
       {/* FACULTY SECTION */}
       <section id="faculty" className="school-faculty">

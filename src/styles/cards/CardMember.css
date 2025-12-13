@@ -1,0 +1,62 @@
+.card-member {
+    margin-top: 40px;
+    width: 25%;
+    flex: 0 0 auto;
+    padding: 0 15px;
+}
+
+.card-member a.card-member__link {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    transition: .3s all ease;
+}
+
+.card-member a.card-member__link .card-member__image {
+    aspect-ratio: 3 / 3;
+    background-color: #eee;
+    flex: 1;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 15px;
+}
+
+.card-member a.card-member__link .card-member__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top !important;
+    vertical-align: middle;
+    transition: transform .9s ease;
+}
+
+.card-member a.card-member__link .card-member__title {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    margin-bottom: 8px;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    color: #336178 !important;
+}
+
+.card-member a.card-member__link .card-member__description {
+    color: #292929;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.card-member a.card-member__link .card-member__description b {
+    font-weight: bolder;
+}
+
+.card-member:hover a.card-member__link .card-member__title {
+    color: #ad485e !important;
+}
+
+.card-member:hover .card-member__image img {
+    transform: scale(1.1);
+}
