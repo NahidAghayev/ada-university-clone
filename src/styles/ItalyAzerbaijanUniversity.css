@@ -1,0 +1,310 @@
+.aboutiau-container {
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* ====================== Heading Section ======================*/
+
+.aboutiau-page-heading {
+    padding: 0;
+    position: relative;
+    width: 100%;
+    height: 420px;
+    margin-bottom: 3rem !important;
+    background: #fff;
+    overflow: hidden;
+}
+
+.aboutiau-bg-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.aboutiau-heading-content {
+    z-index: 10;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+}
+
+.aboutiau-title-container {
+    position: relative;
+    padding: 15px 0;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto 8px auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    background: rgba(52, 95, 126, 0.85);
+    backdrop-filter: blur(5px);
+}
+
+.aboutiau-title-container h1.aboutiau-title {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0;
+}
+
+.aboutiau-breadcrumb {
+    position: relative;
+    width: 100%;
+    background: rgba(52, 95, 126, 0.9);
+    backdrop-filter: blur(3px);
+    padding: 8px 0;
+}
+
+.aboutiau-breadcrumb-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    position: relative;
+}
+
+.aboutiau-breadcrumb-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.aboutiau-breadcrumb-item {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.aboutiau-breadcrumb-item:first-child {
+    margin-left: 0;
+}
+
+.aboutiau-breadcrumb-item a.aboutiau-breadcrumb-link,
+.aboutiau-breadcrumb-item span.aboutiau-breadcrumb-current {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 0;
+    text-decoration: none;
+}
+
+.aboutiau-breadcrumb-item a.aboutiau-breadcrumb-link:hover {
+    opacity: 0.9;
+}
+
+.aboutiau-breadcrumb-item a.aboutiau-breadcrumb-link i,
+.aboutiau-breadcrumb-item span.aboutiau-breadcrumb-current i {
+    font-size: 9px;
+    opacity: 0.8;
+}
+
+/* ====================== About US Section ======================*/
+.iau-aboutus-section {
+    padding-bottom: 0 !important;
+    margin-bottom: 3rem !important;
+    padding-top: 0 !important;
+    position: relative;
+    background: #fff;
+}
+
+.iau-aboutus-section .iau-aboutus-container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    max-width: 1300px;
+}
+
+.iau-aboutus-section .iau-aboutus-container .iau-aboutus-headline {
+    color: #336178;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 25px;
+}
+
+.iau-aboutus-section .iau-aboutus-container .iau-aboutus-headline .iau-aboutus-title {
+    width: auto;
+    margin-bottom: 0;
+    color: #336178 !important;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 120%;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.iau-aboutus-section .iau-aboutus-container p.iau-aboutus-paragraph {
+    line-height: 30px;
+    font-style: normal;
+    color: #292929;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 18px;
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+
+/* ====================== Campuses Schools Section ======================*/
+.iau-campus-section {
+    padding: 1.5rem 0;
+    background: #fff;
+    position: relative;
+}
+
+.iau-campus-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 1.875rem;
+}
+
+.iau-campus-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.iau-campus-col {
+    flex: 1;
+    min-width: 0;
+}
+
+.iau-campus-panel {
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+.iau-campus-col:first-child .iau-campus-panel {
+    background-color: #ad485e;
+}
+
+.iau-campus-col:last-child .iau-campus-panel {
+    background-color: #336178;
+}
+
+.iau-campus-title {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.iau-campus-description p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0;
+    color: #fff;
+}
+
+
+/* ====================== Checking List Section ======================*/
+.iau-checkinglist-section {
+    padding-bottom: 1.5rem !important;
+    padding-top: 0 !important;
+    position: relative;
+    background: #fff;
+}
+
+.iau-checkinglist-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 1.875rem;
+}
+
+.iau-checkinglist-panel {
+    border: 1px solid #d9d9d9;
+    padding: 50px 40px;
+}
+
+.iau-checkinglist-row {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 40px;
+    --bs-gutter-x: 3.75rem;
+    margin: 0 calc(var(--bs-gutter-x) * -0.5);
+}
+
+.iau-checkinglist-col {
+    flex: 0 0 auto;
+    width: 25%;
+    padding: 0 calc(var(--bs-gutter-x) * 0.5);
+}
+
+.iau-checkinglist-title {
+    color: #336178;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.iau-checkinglist-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+
+.iau-checkinglist-item {
+    display: flex;
+    align-items: flex-start;
+    column-gap: 12px;
+    line-height: 1.6;
+}
+
+.iau-checkinglist-text,
+.iau-checkinglist-link {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #292929;
+    text-decoration: none;
+}
+
+.iau-checkinglist-link:hover {
+    text-decoration: underline;
+}
+
+.iau-checkinglist-icon {
+    display: inline-block;
+}
+
+
+@media only screen and (max-width: 1600px) {
+    .aboutiau-page-heading {
+        height: 450px;
+    }
+}
