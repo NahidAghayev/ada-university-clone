@@ -1,0 +1,118 @@
+.card-program {
+    display: flex;
+    flex-direction: column;
+    padding: 111px 47px 111px 47px;
+    position: relative;
+    flex: 0 0 auto;
+    width: 50%;
+}
+
+.card-program .card-program__image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.sb-programs__items .card-program:first-child .card-program__image::before {
+    background: rgba(51, 97, 120, 0.8);
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.sb-programs__items .card-program:nth-child(2) .card-program__image::before {
+    background: rgba(174, 72, 94, 0.8);
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.sb-programs__items .card-program:nth-child(3) .card-program__image::before {
+    background: rgba(51, 97, 120, 0.8);
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.site-programs__items .card-program:first-child .card-program__image::before {
+    background: rgba(51, 97, 120, 0.8);
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.site-programs__items .card-program:nth-child(2) .card-program__image::before {
+    background: rgba(174, 72, 94, 0.8);
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.site-programs__items .card-program:nth-child(3) .card-program__image::before {
+    background: rgba(51, 97, 120, 0.8);
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.card-program .card-program__image img {
+    position: initial;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    vertical-align: middle;
+}
+
+.card-program .card-program__title {
+    font-size: 28px;
+    z-index: 2;
+    text-align: center !important;
+    margin: 0 0 14px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.card-program .card-program__link {
+    z-index: 2;
+    text-decoration: none;
+    text-wrap: pretty;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 30px;
+    color: #fff;
+    text-align: center !important;
+    transition: .3s all ease;
+}
+
+.card-program .card-program__link:hover {
+    color: white;
+    text-decoration: underline;
+}

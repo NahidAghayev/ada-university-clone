@@ -1,0 +1,652 @@
+.site-container {
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+
+/* ====================== Heading Section ======================*/
+.site-page-heading {
+    padding: 0;
+    position: relative;
+    width: 100%;
+    height: 420px;
+    margin-bottom: 3rem !important;
+    background: #fff;
+    overflow: hidden;
+}
+
+.site-heading-image-wrapper {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.site-heading-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.site-heading-content {
+    z-index: 10;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+}
+
+.site-heading-title {
+    position: relative;
+    padding: 15px 0;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto 8px auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    background: rgba(52, 95, 126, 0.85);
+    backdrop-filter: blur(5px);
+}
+
+.site-heading-title h1 {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0;
+}
+
+.site-breadcrumb {
+    position: relative;
+    width: 100%;
+    background: rgba(52, 95, 126, 0.9);
+    backdrop-filter: blur(3px);
+    padding: 8px 0;
+}
+
+.site-heading-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    position: relative;
+}
+
+.site-breadcrumb ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.site-breadcrumb li {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.site-breadcrumb li:first-child {
+    margin-left: 0;
+}
+
+.site-breadcrumb .site-heading-container ul li:last-child .site-current-link {
+    font-weight: 500;
+}
+
+.site-breadcrumb li a,
+.site-breadcrumb li span {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 0;
+    text-decoration: none;
+}
+
+.site-breadcrumb li a:hover {
+    opacity: 0.9;
+}
+
+.site-breadcrumb li a i,
+.site-breadcrumb li span i {
+    font-size: 9px;
+    opacity: 0.8;
+}
+
+
+/* ====================== Description Section ======================*/
+
+.site-description {
+    padding-bottom: 0 !important;
+    margin-bottom: 3rem !important;
+    padding-top: 0 !important;
+    position: relative;
+    background: #fff;
+}
+
+.site-description .site-description-container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    max-width: 1300px;
+}
+
+.site-description .site-description-headline {
+    color: #336178;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 25px;
+}
+
+.site-description .site-description-title {
+    width: auto;
+    margin-bottom: 0;
+    color: #336178 !important;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.site-description .site-description-paragraph {
+    line-height: 30px;
+    font-style: normal;
+    color: #292929;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+/* ====================== Stats Section ======================*/
+
+.site-stats-section {
+    position: relative;
+    padding: 95px 0;
+    background-color: #f5f5f5;
+    margin-bottom: 3rem;
+}
+
+.site-stats-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 1.875rem;
+}
+
+.site-stats-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 75px;
+    margin: 0;
+}
+
+.site-stats-row--spaced {
+    margin-top: 5rem;
+}
+
+.site-stats-item {
+    flex: 0 1 auto;
+    min-width: 280px;
+    text-align: left;
+    position: relative;
+}
+
+/* Stats Header (Icon + Number) */
+.site-stats-head {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #d0d0d0;
+}
+
+.site-stats-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.site-stats-icon img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    filter: none;
+}
+
+/* Number Display */
+.site-stats-count {
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.site-stats-percent {
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+/* Color scheme for first row */
+.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-icon img {
+    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
+}
+
+.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-count,
+.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-percent,
+.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-bottom span {
+    color: #ad485e;
+}
+
+.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-icon img {
+    filter: invert(35%) sepia(25%) saturate(1500%) hue-rotate(160deg) brightness(90%) contrast(90%);
+}
+
+.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-count,
+.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-percent,
+.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-bottom span {
+    color: #336178;
+}
+
+.site-stats-row:first-child .site-stats-item:nth-child(3) .site-stats-icon img {
+    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
+}
+
+.site-stats-row:first-child .site-stats-item:nth-child(3) .site-stats-count,
+.site-stats-row:first-child .site-stats-item:nth-child(3) .site-stats-bottom span {
+    color: #ad485e;
+}
+
+/* Color scheme for second row */
+.site-stats-row:last-child .site-stats-item:nth-child(1) .site-stats-icon img {
+    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
+}
+
+.site-stats-row:last-child .site-stats-item:nth-child(1) .site-stats-count,
+.site-stats-row:last-child .site-stats-item:nth-child(1) .site-stats-bottom span {
+    color: #ad485e;
+}
+
+.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-icon img {
+    filter: invert(35%) sepia(25%) saturate(1500%) hue-rotate(160deg) brightness(90%) contrast(90%);
+}
+
+.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-count,
+.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-percent,
+.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-bottom span {
+    color: #336178;
+}
+
+.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-icon img {
+    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
+}
+
+.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-count,
+.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-percent,
+.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-bottom span {
+    color: #ad485e;
+}
+
+/* Stats Title */
+.site-stats-bottom {
+    margin-top: 16px;
+}
+
+.site-stats-bottom span {
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ====================== Programs Section ======================*/
+
+.site-programs {
+    padding-top: 0 !important;
+    position: relative;
+    padding-bottom: 95px;
+    background: #fff;
+}
+
+.site-programs .site-programs__container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    max-width: 1300px;
+}
+
+.site-programs .site-programs__container .site-programs__headline {
+    color: #336178;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 25px;
+}
+
+.site-programs .site-programs__container .site-programs__headline .site-programs__title {
+    width: auto;
+    margin-bottom: 0;
+    font-size: 48px;
+    margin: 0 0 25px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.site-programs .site-programs__container .site-programs__items {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    color: white;
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+/* ====================== Dean Section ======================*/
+
+.site-dean {
+    background-color: #f0f2f4;
+    margin-bottom: 6rem !important;
+    margin-top: 0 !important;
+    position: relative;
+    padding-top: 95px;
+    padding-bottom: 95px;
+}
+
+.site-dean .site-dean-container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    max-width: 1300px;
+}
+
+.site-dean .site-dean-container .site-dean-image-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.site-dean .site-dean-container .site-dean-image-col .site-dean-image {
+    width: 250px;
+    height: 250px;
+    border: 3px solid #FFF;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.15);
+}
+
+.site-dean .site-dean-container .site-dean-image-col .site-dean-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    vertical-align: middle;
+}
+
+.site-dean .site-dean-container blockquote {
+    border: medium;
+    border-radius: 0;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 950px;
+}
+
+.site-dean .site-dean-container blockquote p {
+    color: #292929;
+    text-align: center;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.site-dean .site-dean-container blockquote cite {
+    display: block;
+    text-decoration: none;
+    margin-top: 24px;
+    color: #336178;
+    font-weight: 700;
+    line-height: normal;
+    text-align: center;
+    font-size: 20px;
+}
+
+.site-dean .site-dean-container blockquote cite.site-dean-cite a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #336178;
+    transition: color 0.15s ease-in-out;
+    font-style: normal;
+}
+
+.site-dean .site-dean-container blockquote cite a:hover {
+    color: #ae485e;
+    transition: color 0.15s ease-in-out;
+}
+
+.site-dean .site-dean-container blockquote cite strong {
+    color: #292929;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+
+/* ====================== Faculty Section ======================*/
+.site-faculty {
+    padding-top: 0 !important;
+    position: relative;
+    padding-bottom: 95px;
+    background: #fff;
+}
+
+.site-faculty .site-faculty__container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+    max-width: 1300px;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row {
+    --bs-gutter-x: 1.875rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 0;
+    margin-right: calc(var(--bs-gutter-x) * -.5);
+    margin-left: calc(var(--bs-gutter-x) * -.5);
+    justify-content: center !important;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header {
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-border {
+    position: relative;
+    align-items: center;
+    flex-direction: unset;
+    color: #336178;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 25px;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-border .line-left {
+    position: relative;
+    width: 100%;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-border .line-left::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    height: 4px;
+    background: -webkit-linear-gradient(left, transparent, #326178);
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-border h2.site-faculty__title {
+    min-width: fit-content;
+    text-align: center;
+    padding-right: .5rem;
+    padding-left: .5rem;
+    width: auto;
+    margin-bottom: 0;
+    color: #336178 !important;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-border .line-right {
+    position: relative;
+    width: 100%;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-border .line-right::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    height: 4px;
+    background: -webkit-linear-gradient(right, transparent, #326178);
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-content {
+    text-wrap: wrap;
+    width: 100%;
+    overflow-wrap: break-word;
+}
+
+.site-faculty .site-faculty__container .site-faculty__row .site-faculty__header .site-headline-content p.site-faculty__description {
+    margin-bottom: 0;
+    line-height: 30px;
+    font-style: normal;
+    color: #292929;
+    margin-top: 0;
+    font-size: 18px;
+}
+
+/* ====================== Staff Section ======================*/
+
+.site-staff {
+    padding-top: 0 !important;
+    position: relative;
+    padding-bottom: 95px;
+    background: #fff;
+}
+
+.site-staff__container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 1.875rem;
+    padding-right: 1.875rem;
+}
+
+.site-staff__container .site-staff__row {
+    --bs-gutter-x: 1.875rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 0;
+    margin-right: calc(var(--bs-gutter-x) * -.5);
+    margin-left: calc(var(--bs-gutter-x) * -.5);
+    justify-content: center !important;
+}
+
+.site-staff__container .site-staff__row .site-staff__header {
+    width: 100%;
+    flex: 0 0 auto;
+}
+
+.site-staff__container .site-staff__row .site-staff__header .site-headline-border {
+    position: relative;
+    align-items: center;
+    flex-direction: unset;
+    color: #336178;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 25px;
+}
+
+.site-staff__container .site-staff__row .site-staff__header .site-headline-border .line-left {
+    position: relative;
+    width: 100%;
+}
+
+.site-staff__container .site-staff__row .site-staff__header .site-headline-border .line-right {
+    position: relative;
+    width: 100%;
+}
+
+.site-staff__container .site-staff__row .site-staff__header .site-headline-border .line-left::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    height: 4px;
+    background: -webkit-linear-gradient(left, transparent, #326178);
+}
+
+.site-staff__container .site-staff__row .site-staff__header .site-headline-border .line-right::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    height: 4px;
+    background: -webkit-linear-gradient(right, transparent, #326178);
+}
+
+.site-staff__container .site-staff__row .site-staff__header .site-staff__title {
+    min-width: fit-content;
+    text-align: center;
+    padding-right: .5rem;
+    padding-left: .5rem;
+    width: auto;
+    margin-bottom: 0;
+    color: #336178 !important;
+    font-size: 48px;
+    margin: 0 0 25px;
+    font-weight: 700;
+    line-height: 120%;
+}

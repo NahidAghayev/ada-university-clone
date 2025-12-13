@@ -1,19 +1,20 @@
 import "../../styles/cards/CardProgram.css";
 
-export default function CardProgram(props) {
+export default function CardProgram({ program }) {
   return (
     <div className="card-program">
-      <img src={props.program.image} alt={props.program.level} />
-      <h3>{props.program.level}</h3>
-      <ul>
-        {props.program.programs.map((p, idx) => (
-          <li key={idx}>
-            <a href={p.link} target="_blank" rel="noopener noreferrer">
-              {p.name}
-            </a>
-          </li>
-        ))}
-      </ul>
+      <div className="card-program__image">
+        <img src={program.image} alt={program.level} loading="lazy" />
+      </div>
+
+      <h4 className="card-program__title">{program.level}</h4>
+
+      {program.programs.map((p, idx) => (
+        <a key={idx} href={p.link} className="card-program__link">
+          {p.name}
+          <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </a>
+      ))}
     </div>
   );
 }
