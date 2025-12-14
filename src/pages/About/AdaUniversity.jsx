@@ -65,7 +65,7 @@ export default function AdaUniversity() {
               <p className="ourstory-paragraph" key={idx}>
                 <NavLink
                   className="ourstory-link"
-                  href="/about/italy-azerbaijan-university"
+                  to="/about/italy-azerbaijan-university"
                 >
                   {p.text}
                 </NavLink>
