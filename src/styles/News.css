@@ -122,10 +122,11 @@
     display: flex;
     flex-wrap: wrap;
     margin: 0 calc(var(--container-padding) * -0.5);
+    justify-content: center;
 }
 
 .news-listing-main {
-    flex: 0 0 100%;
+    flex: 0 0 66.7%;
 }
 
 .news-listing-grid {
@@ -136,7 +137,6 @@
 
 .card-news {
     flex: 0 0 50%;
-    /* two cards per row */
     max-width: 50%;
     padding-left: calc(var(--container-padding) * 0.5);
     padding-right: calc(var(--container-padding) * 0.5);
@@ -163,7 +163,7 @@
 .pagination span {
     margin: 0 4px;
     padding: var(--space-sm) var(--space-md);
-    border: 1px solid var(--border-gray);
+    border: 1px solid var(--caspian-blue);
     background-color: var(--bg-white);
     color: var(--text-primary);
     cursor: pointer;
