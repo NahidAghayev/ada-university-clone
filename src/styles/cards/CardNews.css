@@ -41,7 +41,7 @@
 }
 
 .card-news .news-footer {
-    background: var(--pomegranate-alt);
+    background: var(--pomegranate);
     padding: var(--space-sm) var(--space-sm) 10px;
     display: flex;
     flex-direction: column;
