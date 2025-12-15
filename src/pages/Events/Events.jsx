@@ -1,4 +1,4 @@
-import { useSearchParams } from "react-router-dom";
+import { useSearchParams, NavLink } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
 import CardEvent from "../../components/Cards/CardEvent";
 import "../../styles/Events.css";
@@ -29,54 +29,91 @@ export default function Events() {
   };
 
   return (
-    <div>
-      <div className="heading-content">
-        <img src={eventImage} alt="Event Heading Image" />
-      </div>
+    <div className="events-page-container">
+      {/* Page Heading */}
+      <section className="events-page-heading">
+        <img src={eventImage} alt="Event Heading" />
+        <div className="events-heading-content">
+          <div className="events-heading-title">
+            <h1>Events</h1>
+          </div>
 
-      <div className="events-grid">
-        {currentEvents.map((item) => (
-          <CardEvent key={item.id} eventItem={item} />
-        ))}
-      </div>
+          <div className="events-breadcrumb">
+            <div className="events-heading-container">
+              <ul>
+                <li>
+                  <NavLink to="/">
+                    Home <i className="fa-solid fa-chevron-right"></i>
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/events" className="events-current-link">
+                    Events
+                  </NavLink>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      <div className="pagination">
-        <button
-          onClick={() => handlePageChange(currentPage - 1)}
-          disabled={currentPage === 1}
-        >
-          <i className="fa-solid fa-angle-left"></i>
-        </button>
+      {/* Events Grid */}
+      <section className="events-listing-section">
+        <div className="events-listing-container">
+          <div className="events-listing-row">
+            <div className="events-listing-main">
+              <div className="events-listing-grid">
+                {currentEvents.map((item) => (
+                  <CardEvent key={item.id} eventItem={item} />
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        {Array.from({ length: totalPages }, (_, idx) => idx + 1).map((page) => {
-          if (
-            page === 1 ||
-            page === 2 ||
-            page === totalPages ||
-            (page >= currentPage - 3 && page <= currentPage + 3)
-          ) {
-            return (
-              <button
-                key={page}
-                onClick={() => handlePageChange(page)}
-                className={page === currentPage ? " active" : ""}
-              >
-                {page}
-              </button>
-            );
-          } else if (page === currentPage - 4 || page === currentPage + 4) {
-            return <span key={page}>...</span>;
-          }
-          return null;
-        })}
+      {/* Pagination */}
+      <section className="events-pagination-section">
+        <div className="events-pagination">
+          <button
+            onClick={() => handlePageChange(currentPage - 1)}
+            disabled={currentPage === 1}
+          >
+            <i className="fa-solid fa-angle-left"></i>
+          </button>
 
-        <button
-          onClick={() => handlePageChange(currentPage + 1)}
-          disabled={currentPage === totalPages}
-        >
-          <i className="fa-solid fa-angle-right"></i>
-        </button>
-      </div>
+          {Array.from({ length: totalPages }, (_, idx) => idx + 1).map(
+            (page) => {
+              if (
+                page === 1 ||
+                page === 2 ||
+                page === totalPages ||
+                (page >= currentPage - 3 && page <= currentPage + 3)
+              ) {
+                return (
+                  <button
+                    key={page}
+                    onClick={() => handlePageChange(page)}
+                    className={page === currentPage ? "active" : ""}
+                  >
+                    {page}
+                  </button>
+                );
+              } else if (page === currentPage - 4 || page === currentPage + 4) {
+                return <span key={page}>...</span>;
+              }
+              return null;
+            }
+          )}
+
+          <button
+            onClick={() => handlePageChange(currentPage + 1)}
+            disabled={currentPage === totalPages}
+          >
+            <i className="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </section>
     </div>
   );
 }

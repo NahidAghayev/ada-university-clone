@@ -11,15 +11,38 @@ function fixUrl(url) {
     return url;
 }
 
+// Reuse extractBodyContent from news scraper
+function extractBodyContent($detail) {
+    const container = $detail(".body-content");
+
+    if (!container.length) return [];
+
+    let html = container.html();
+    if (!html) return [];
+
+    // Normalize block breaks
+    html = html
+        .replace(/<br\s*\/?>/gi, "\n")
+        .replace(/<\/div>/gi, "\n")
+        .replace(/<\/p>/gi, "\n");
+
+    // Strip remaining tags safely
+    const text = load(`<div>${html}</div>`)("div").text();
+
+    // Convert to clean paragraph array
+    return text
+        .split("\n")
+        .map(p => p.replace(/\s+/g, " ").trim())
+        .filter(p => p.length > 0);
+}
+
 async function scrapeEventDetail(link) {
     try {
         console.log("Scraping event detail:", link);
         const { data: html } = await axios.get(link);
         const $ = load(html);
 
-        const paragraphs = $(".body-content p")
-            .map((i, el) => $(el).text().trim())
-            .get();
+        const paragraphs = extractBodyContent($); // ✅ Use robust extractor
 
         const category = $(".event-info .cat a").text().trim() || null;
         const date = $(".event-info .datetime .fa-calendar").parent().text().trim() || null;
@@ -32,7 +55,6 @@ async function scrapeEventDetail(link) {
         return { text: [], info: { category: null, date: null, time: null, openTo: null } };
     }
 }
-
 
 export async function scrapeEvents() {
     try {

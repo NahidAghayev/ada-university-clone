@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
+import { NavLink } from "react-router-dom";
 import "../../styles/EventDetail.css";
 import eventImage from "../../assets/images/events-detail.jpg";
 
@@ -23,28 +24,70 @@ export default function EventDetail() {
   const { text } = detail;
 
   return (
-    <div className="event-detail">
-      <div className="page-heading">
-        <img src={eventImage} alt="Event Heading Image" />
-      </div>
+    <div className="event-detail-container">
+      <section className="events-page-heading">
+        <img src={eventImage} alt="Event Heading" />
+        <div className="events-heading-content">
+          <div className="events-heading-title">
+            <h1>Events</h1>
+          </div>
 
-      <div className="head-content">
-        <img src={image} alt={title} />
-        <h2>{title}</h2>
-      </div>
+          <div className="events-breadcrumb">
+            <div className="events-heading-container">
+              <ul>
+                <li>
+                  <NavLink to="/">
+                    Home <i className="fa-solid fa-chevron-right"></i>
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/events">
+                    Events<i className="fa-solid fa-chevron-right"></i>
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink className="events-current-link">{category}</NavLink>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      <div className="event-info">
-        <span className="category">Category: {category}</span>
-        <span className="date">Date: {date}</span>
-        {time && <span className="time">Time: {time}</span>}
-        <span className="open-to">Open to: {openTo}</span>
-      </div>
+      <section className="events-detail-section">
+        <div className="events-detail-container">
+          <div className="events-detail-row">
+            <div className="events-detail-col">
+              <div className="events-detail-inner-row">
+                {/* Head content */}
+                <div className="events-detail-head">
+                  <img src={image} alt={title} />
+                  <h2>{title}</h2>
 
-      <div className="body-content">
-        {text?.map((paragraph, idx) => (
-          <p key={idx}>{paragraph}</p>
-        ))}
-      </div>
+                  {/* Event info */}
+                  <div className="events-detail-event-info">
+                    <div className="events-detail-event-left">
+                      <div className="events-detail-event-cat">
+                        <span className="category">{category}</span>
+                        <span className="event-date">{date}</span>
+                        {time && <span className="event-time">{time}</span>}
+                        {openTo && <span className="event-open">{openTo}</span>}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Body content */}
+                <div className="events-detail-body">
+                  {text?.map((paragraph, idx) => (
+                    <p key={idx}>{paragraph}</p>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
