@@ -1,3 +1,11 @@
+/* ====================== Base Container ====================== */
+.event-detail-page-container {
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    margin-top: 80px;
+}
+
 /* ====================== Event Detail Section ====================== */
 
 .events-detail-section {

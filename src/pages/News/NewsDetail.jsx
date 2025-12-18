@@ -14,7 +14,7 @@ export default function NewsDetail() {
   if (!newsItem) return <p>News not found</p>;
 
   return (
-    <div className="news-detail-container">
+    <div className="news-detail-page-container">
       <section className="news-detail-heading">
         <div className="news-heading-content">
           <div className="news-heading-title">

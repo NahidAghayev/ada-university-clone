@@ -150,7 +150,3 @@ body {
     display: grid;
     grid-template-rows: auto 1fr auto;
 }
-
-main {
-    margin-top: 80px;
-}

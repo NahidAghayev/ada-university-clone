@@ -35066,6 +35066,34 @@
         "image": "https://www.ada.edu.az/media/2025/10/09/1to1_medium/ruslan_muslumov.jpg"
       },
       {
+        "name": "Said Pashayev",
+        "position": "Assistant Professor",
+        "department": "Physics",
+        "link": "https://www.ada.edu.az/en/schools/site/members/faculty/480-said-pashayev",
+        "image": "https://www.ada.edu.az/media/2025/12/11/1to1_medium/said_pashayev.jpg"
+      },
+      {
+        "name": "Natig Atakishiyev",
+        "position": "Professor",
+        "department": "",
+        "link": "https://www.ada.edu.az/en/schools/site/members/faculty/481-natig-atakishiyev",
+        "image": "https://www.ada.edu.az/media/2025/12/11/1to1_medium/natig_atakishiyev.jpg"
+      },
+      {
+        "name": "Dr. Alexz Farrall",
+        "position": "Assistant Professor",
+        "department": "Computer Engineering",
+        "link": "https://www.ada.edu.az/en/schools/site/members/faculty/483-dr-alexz-farrall",
+        "image": "https://www.ada.edu.az/media/2025/12/12/1to1_medium/alexz_farraii.jpg"
+      },
+      {
+        "name": "Azar Aliyev",
+        "position": "Instructor",
+        "department": "",
+        "link": "https://www.ada.edu.az/en/schools/site/members/faculty/484-azar-aliyev",
+        "image": "https://www.ada.edu.az/media/2025/12/12/1to1_medium/azar_aliyev.jpg"
+      },
+      {
         "name": "Aydan Aghayeva",
         "position": "Career Advisor, SITE",
         "department": "",
@@ -35106,6 +35134,13 @@
         "department": "",
         "link": "https://www.ada.edu.az/en/schools/site/members/staff-members/443-turkan-huseynova",
         "image": "https://www.ada.edu.az/media/2025/07/11/1to1_medium/turkan_huseynova.jpg"
+      },
+      {
+        "name": "Aysun Mustafazada",
+        "position": "Undergraduate Academic Advisor",
+        "department": "Computer Engineering & Electrical and Electronic Engineering",
+        "link": "",
+        "image": "https://www.ada.edu.az/media/2025/12/11/1to1_medium/aysun_mustafazada.jpg"
       }
     ],
     "staff": [
@@ -35150,6 +35185,13 @@
         "department": "",
         "link": "https://www.ada.edu.az/en/schools/site/members/staff-members/443-turkan-huseynova",
         "image": "https://www.ada.edu.az/media/2025/07/11/1to1_medium/turkan_huseynova.jpg"
+      },
+      {
+        "name": "Aysun Mustafazada",
+        "position": "Undergraduate Academic Advisor",
+        "department": "Computer Engineering & Electrical and Electronic Engineering",
+        "link": "",
+        "image": "https://www.ada.edu.az/media/2025/12/11/1to1_medium/aysun_mustafazada.jpg"
       }
     ]
   },
@@ -35693,7 +35735,8 @@
             "Minimum 1200 overall score in SAT",
             "Minimum 600 in Math for Computer Science, Computer Engineering, Information Technology, Mathematics, Electrical and Electronics Engineering, Business Administration, Economics, and Finance programs",
             "English Language Proficiency* (IELTS 6.0/ TOEFL 75/ PTE 50/ Duolingo 105) test result.",
-            "Azerbaijani language exam result (min. 50 points out of 100 is required for a pass), Mathematics exam result (min. 40 points out of 100 is required for a pass): this exam is conducted by State Examination Center as part of the school-leaving examinations."
+            "Minimum 50 in Azerbaijani language exam conducted by State Examination Center",
+            "Minimum 40 in Mathematics exam conducted by State Examination Center as part of the school-leaving examinations."
           ]
         },
         "Note: ADA University accepts the IELTS “One Skill Retake” score as well.",
@@ -36184,9 +36227,9 @@
         "ADA University offers below financial aid options to its graduate applicants:",
         {
           "list": [
-            "Graduate Assistantship ProgramThis scholarship is available to the first round applicants of the following programs only: Diplomacy and International Affairs, Educational Management in English, Teaching and Learning in English, Agricultural and Food Systems Management, and Master of Laws.Graduate Assistantship is awarded to the top applicants at the time of admissions based on the interview results and/or written exam. Awarded students will receive 100% tuition waiver for the duration of their studies provided that their Term GPA is 3.0. Graduate assistants are required to work at ADA University for 20 hours a week. Usually, this program is awarded to candidates who do not have other full-time work commitments. Please click here for detailed information about the scholarship.",
+            "Graduate Assistantship ProgramThis scholarship is available to the first round applicants of the following programs only: Diplomacy and International Affairs, Educational Management in English, Teaching and Learning in English, and Master of Laws.Graduate Assistantship is awarded to the top applicants at the time of admissions based on the interview results and/or written exam. Awarded students will receive 100% tuition waiver for the duration of their studies provided that their Term GPA is 3.0. Graduate assistants are required to work at ADA University for 20 hours a week. Usually, this program is awarded to candidates who do not have other full-time work commitments. Please click here for detailed information about the scholarship.",
             "Merit-based scholarships for returning students: Students scoring in the top 10% of each program cohort are granted 20% waiver off their tuition and receive the honor.",
-            "International Fellowship named after Alimardan bay Topchubashov",
+            "International Fellowship named after Alimardan bay Topchubashov (for International students only)",
             "Educational Student Loan for citizens of Azerbaijan offered by Educational Student Loan Fund of the Ministry of Science and Education"
           ],
           "links": [
@@ -36216,6 +36259,15 @@
         "School of Public and International Affairs/School of Education: +994 51 207 10 10",
         "School of Information Technologies and Engineering: +994 50 274 95 51"
       ]
+    }
+  ],
+  "admin": [
+    {
+      "id": "1",
+      "email": "admin@ada.edu.az",
+      "password": "Admin@2025",
+      "name": "Admin User",
+      "role": "admin"
     }
   ]
 }
