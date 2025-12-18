@@ -1,0 +1,40 @@
+.admin-navbar {
+  background-color: var(--bg-white, #fff);
+  padding: var(--space-md, 20px) var(--space-xl, 30px);
+  border-bottom: 1px solid var(--border-light, #e0e0e0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: var(--shadow-sm, 0 2px 4px 0 rgba(0, 0, 0, 0.03));
+}
+
+.admin-navbar h3 {
+  color: var(--text-primary, #292929);
+  font-size: var(--font-size-lg, 20px);
+  font-weight: var(--font-weight-medium, 500);
+}
+
+/* Hamburger icon styling */
+.hamburger-icon {
+  font-size: var(--font-size-xl);
+  color: var(--text-primary);
+  cursor: pointer;
+  margin-right: var(--space-md); /* Spacing between icon and title */
+  display: none; /* Hidden by default on larger screens */
+}
+
+@media (max-width: 768px) {
+  .admin-navbar {
+    padding: var(--space-sm, 15px) var(--space-md, 20px);
+    justify-content: space-between; /* Space out items */
+  }
+
+  .hamburger-icon {
+    display: block; /* Show hamburger icon on small screens */
+  }
+
+  .admin-navbar h3 {
+    flex-grow: 1; /* Allow title to take up remaining space */
+    text-align: center; /* Center the title */
+  }
+}

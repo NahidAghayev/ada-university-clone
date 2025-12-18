@@ -24,7 +24,7 @@ export default function EventDetail() {
   const { text } = detail;
 
   return (
-    <div className="event-detail-container">
+    <div className="event-detail-page-container">
       <section className="events-page-heading">
         <img src={eventImage} alt="Event Heading" />
         <div className="events-heading-content">

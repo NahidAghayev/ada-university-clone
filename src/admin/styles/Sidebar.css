@@ -1,0 +1,107 @@
+.admin-sidebar {
+  width: 250px;
+  background-color: var(--caspian-blue-dark, #28566b);
+  color: var(--white, #ffffff);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-lg, 25px);
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: var(--shadow-md, 0px 5px 10px 0px rgba(0, 0, 0, 0.15));
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2xl, 40px);
+}
+
+.sidebar-brand {
+  font-size: var(--font-size-xl, 24px);
+  font-weight: var(--font-weight-bold, 700);
+  text-align: center;
+  color: var(--white, #ffffff);
+}
+
+.admin-sidebar nav {
+  flex-grow: 1;
+}
+
+.admin-sidebar nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-sidebar nav a {
+  color: var(--white, #ffffff);
+  text-decoration: none;
+  display: block;
+  padding: var(--space-sm, 15px);
+  border-radius: var(--radius-md, 8px);
+  margin-bottom: var(--space-sm, 15px);
+  transition: background-color var(--transition-base, 0.3s ease);
+}
+
+.admin-sidebar nav a:hover {
+  background-color: var(--caspian-blue, #336178);
+}
+
+.admin-sidebar nav a.active {
+  background-color: var(--pomegranate, #ae485e);
+  font-weight: var(--font-weight-semibold, 600);
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  text-align: center;
+}
+
+.sidebar-footer .user-email {
+  font-size: var(--font-size-sm, 14px);
+  margin-bottom: var(--space-md, 20px);
+  color: var(--border-gray, #d9d9d9);
+}
+
+.logout-btn {
+  background-color: var(--pomegranate, #ae485e);
+  color: var(--white, #ffffff);
+  border: none;
+  padding: var(--space-sm, 15px);
+  border-radius: var(--radius-md, 8px);
+  cursor: pointer;
+  width: 100%;
+  font-size: var(--font-size-base, 16px);
+  transition: background-color var(--transition-base, 0.3s ease);
+}
+
+.logout-btn:hover {
+  background-color: var(--pomegranate-ada4all, #a02d4c);
+}
+
+.close-sidebar-icon {
+  color: var(--white);
+  font-size: var(--font-size-xl);
+  cursor: pointer;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    transform: translateX(-100%);
+    padding: var(--space-lg, 25px);
+    width: 250px;
+  }
+
+  .admin-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .close-sidebar-icon {
+    display: block;
+  }
+}
