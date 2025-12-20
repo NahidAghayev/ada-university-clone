@@ -188,46 +188,9 @@ export default function Home() {
         <section className="alumni-section pb-5">
           <div className="container">
             {/* Headline */}
-            <div
-              className="headline"
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
-                marginBottom: "48px",
-              }}
-            >
-              <h2
-                className="title"
-                style={{
-                  fontSize: "clamp(32px, 5vw, 48px)",
-                  fontWeight: "bold",
-                  color: "#336178",
-                  margin: 0,
-                }}
-              >
-                {home.alumni.title}
-              </h2>
-              <a
-                href={home.alumni.learnMore}
-                className="btn btn-primary"
-                style={{
-                  padding: "12px 24px",
-                  backgroundColor: "#64748b",
-                  color: "white",
-                  textDecoration: "none",
-                  fontWeight: "600",
-                  transition: "background-color 0.2s ease",
-                  border: "none",
-                  cursor: "pointer",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = "#475569";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = "#64748b";
-                }}
-              >
+            <div className="headline">
+              <h2 className="title">{home.alumni.title}</h2>
+              <a href={home.alumni.learnMore} className="btn btn-primary">
                 Learn More
               </a>
             </div>

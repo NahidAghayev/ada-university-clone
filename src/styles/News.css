@@ -13,7 +13,7 @@
     width: 100%;
     height: auto;
     margin-bottom: 3rem;
-    background: var(--bg-white);
+    background: var(--surface-color);
     overflow: hidden;
 }
 
@@ -37,7 +37,7 @@
 }
 
 .news-heading-title h1 {
-    color: var(--white);
+    color: var(--dark-text);
     font-size: 2rem;
     font-weight: var(--font-weight-bold);
     text-transform: uppercase;
@@ -107,7 +107,7 @@
     position: relative;
     padding-top: var(--space-4xl);
     padding-bottom: var(--space-4xl);
-    background: var(--bg-white);
+    background: var(--surface-color);
 }
 
 .news-listing-container {
@@ -164,9 +164,9 @@
 .pagination span {
     margin: 0 4px;
     padding: var(--space-sm) var(--space-md);
-    border: 1px solid var(--caspian-blue);
-    background-color: var(--bg-white);
-    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    background-color: var(--surface-color);
+    color: var(--text-color);
     cursor: pointer;
     min-width: 40px;
     text-align: center;
@@ -186,22 +186,22 @@
 }
 
 .pagination button:hover {
-    background-color: var(--caspian-blue);
-    color: var(--white);
+    background-color: var(--pomegranate);
+    color: var(--dark-text);
 }
 
 .pagination button.active {
-    background-color: var(--caspian-blue);
-    color: var(--white);
-    border-color: var(--border-gray);
+    background-color: var(--pomegranate);
+    color: var(--dark-text);
+    border-color: var(--pomegranate);
     font-weight: var(--font-weight-bold);
 }
 
 .pagination button:disabled {
     cursor: not-allowed;
     opacity: 0.6;
-    background-color: var(--bg-gray-light);
-    color: var(--text-light);
+    background-color: var(--surface-color);
+    color: var(--text-secondary-color);
 }
 
 .pagination span {
@@ -211,5 +211,5 @@
     margin: 0 2px;
     cursor: default;
     min-width: 20px;
-    color: var(--text-secondary);
+    color: var(--text-secondary-color);
 }

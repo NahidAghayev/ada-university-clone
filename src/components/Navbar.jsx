@@ -1,8 +1,11 @@
-import { Route, Routes, NavLink } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import logo from "../assets/images/logo.svg";
 import "../styles/Navbar.css";
+import useTheme from "../hooks/useTheme";
 
 export default function Navbar() {
+  const { theme, toggleTheme } = useTheme();
+
   return (
     <nav className="navbar">
       <NavLink to="/">
@@ -11,7 +14,7 @@ export default function Navbar() {
       <ul className="navbar-list">
         <li>
           <span className="about-span">About</span>
-          <i class="fa-solid fa-chevron-down"></i>
+          <i className="fa-solid fa-chevron-down"></i>
           <ul className="about-list">
             <li>
               <NavLink to="/about/ada-university">ADA University</NavLink>{" "}
@@ -25,7 +28,7 @@ export default function Navbar() {
         </li>
         <li>
           <span className="schools-span">Schools</span>
-          <i class="fa-solid fa-chevron-down"></i>
+          <i className="fa-solid fa-chevron-down"></i>
           <ul className="schools-list">
             <li>
               <NavLink to="/schools/sb">School of Business</NavLink>
@@ -37,7 +40,7 @@ export default function Navbar() {
         </li>
         <li>
           <span className="programs-span">Programs</span>
-          <i class="fa-solid fa-chevron-down"></i>
+          <i className="fa-solid fa-chevron-down"></i>
           <ul className="programs-list">
             <li>
               <NavLink to="/programs/undergraduate">Undergraduate</NavLink>
@@ -52,6 +55,12 @@ export default function Navbar() {
         </li>
         <li>
           <NavLink to="/news">News</NavLink>
+        </li>
+        <li>
+          <label className="switch">
+            <input type="checkbox" checked={theme === 'dark'} onChange={toggleTheme} />
+            <span className="slider"></span>
+          </label>
         </li>
       </ul>
     </nav>

@@ -14,7 +14,7 @@
 
 .card-member a.card-member__link .card-member__image {
     aspect-ratio: 3 / 3;
-    background-color: #eee;
+    background-color: var(--bg-color);
     flex: 1;
     overflow: hidden;
     width: 100%;
@@ -38,11 +38,11 @@
     line-height: 24px;
     margin-bottom: 8px;
     transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
-    color: #336178 !important;
+    color: var(--caspian-blue) !important;
 }
 
 .card-member a.card-member__link .card-member__description {
-    color: #292929;
+    color: var(--text-color);
     font-size: 12px;
     font-style: normal;
     font-weight: 500;
@@ -54,7 +54,7 @@
 }
 
 .card-member:hover a.card-member__link .card-member__title {
-    color: #ad485e !important;
+    color: var(--pomegranate) !important;
 }
 
 .card-member:hover .card-member__image img {

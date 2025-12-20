@@ -13,7 +13,7 @@
     width: 100%;
     height: 450px;
     margin-bottom: 3rem;
-    background: var(--bg-white);
+    background: var(--surface-color);
     overflow: hidden;
 }
 
@@ -46,7 +46,7 @@
 }
 
 .events-heading-title h1 {
-    color: var(--white);
+    color: var(--dark-text);
     font-size: 2rem;
     font-weight: var(--font-weight-bold);
     text-transform: uppercase;
@@ -89,7 +89,7 @@
 
 .events-breadcrumb li a,
 .events-breadcrumb li span {
-    color: var(--white);
+    color: var(--dark-text);
     font-size: var(--font-size-base);
     font-weight: 300;
     line-height: var(--line-height-base);
@@ -116,7 +116,7 @@
     position: relative;
     padding-top: var(--space-4xl);
     padding-bottom: var(--space-4xl);
-    background: var(--bg-white);
+    background: var(--surface-color);
 }
 
 .events-listing-container {
@@ -172,9 +172,9 @@
 .events-pagination span {
     margin: 0 4px;
     padding: var(--space-sm) var(--space-md);
-    border: 1px solid var(--caspian-blue);
-    background-color: var(--bg-white);
-    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    background-color: var(--surface-color);
+    color: var(--text-color);
     cursor: pointer;
     min-width: 40px;
     text-align: center;
@@ -194,22 +194,22 @@
 }
 
 .events-pagination button:hover {
-    background-color: var(--caspian-blue);
-    color: var(--white);
+    background-color: var(--pomegranate);
+    color: var(--dark-text);
 }
 
 .events-pagination button.active {
-    background-color: var(--caspian-blue);
-    color: var(--white);
-    border-color: var(--border-gray);
+    background-color: var(--pomegranate);
+    color: var(--dark-text);
+    border-color: var(--pomegranate);
     font-weight: var(--font-weight-bold);
 }
 
 .events-pagination button:disabled {
     cursor: not-allowed;
     opacity: 0.6;
-    background-color: var(--bg-gray-light);
-    color: var(--text-light);
+    background-color: var(--surface-color);
+    color: var(--text-secondary-color);
 }
 
 .events-pagination span {
@@ -219,5 +219,5 @@
     margin: 0 2px;
     cursor: default;
     min-width: 20px;
-    color: var(--text-secondary);
+    color: var(--text-secondary-color);
 }

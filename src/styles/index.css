@@ -102,6 +102,7 @@
     --light-text: #1f2937;
     --light-text-secondary: #4b5563;
     --light-border: #e5e7eb;
+    --light-surface-darker: #e0e0e0;
 
     /* ==================== Theme Variables (Dark) ==================== */
     --dark-bg: #0f172a;
@@ -109,6 +110,7 @@
     --dark-text: #f8fafc;
     --dark-text-secondary: #cbd5e1;
     --dark-border: #334155;
+    --dark-surface-darker: #1a202c;
 }
 
 /* ==================== Theme Switcher ==================== */
@@ -117,6 +119,9 @@
     --text-color: var(--light-text);
     --surface-color: var(--light-surface);
     --border-color: var(--light-border);
+    --text-secondary-color: var(--light-text-secondary);
+    --tab-inactive-bg: rgba(255, 255, 255, 0.5);
+    --surface-accent: var(--light-surface-darker);
 }
 
 [data-theme="dark"] {
@@ -124,6 +129,11 @@
     --text-color: var(--dark-text);
     --surface-color: var(--dark-surface);
     --border-color: var(--dark-border);
+    --text-secondary-color: var(--dark-text-secondary);
+    --tab-inactive-bg: rgba(0, 0, 0, 0.5);
+    --caspian-blue-overlay: rgba(26, 47, 63, 0.85); /* Darker shade */
+    --caspian-blue-overlay-dark: rgba(26, 47, 63, 0.9); /* Darker shade */
+    --surface-accent: var(--dark-surface-darker);
 }
 
 /* ==================== Global Styles ==================== */
@@ -141,7 +151,7 @@ body,
 }
 
 body {
-    background-color: var(--bg-color);
+    background-color: var(--surface-color);
     color: var(--text-color);
 }
 

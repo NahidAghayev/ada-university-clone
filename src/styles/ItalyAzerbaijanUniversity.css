@@ -13,7 +13,7 @@
     width: 100%;
     height: 420px;
     margin-bottom: 3rem;
-    background: var(--bg-white);
+    background: var(--surface-color);
     overflow: hidden;
 }
 
@@ -45,7 +45,7 @@
 }
 
 .aboutiau-title {
-    color: var(--white);
+    color: var(--dark-text);
     font-size: 2rem;
     font-weight: var(--font-weight-bold);
     text-transform: uppercase;
@@ -88,7 +88,7 @@
 
 .aboutiau-breadcrumb-link,
 .aboutiau-breadcrumb-current {
-    color: var(--white);
+    color: var(--dark-text);
     font-size: var(--font-size-base);
     font-weight: 300;
     line-height: var(--line-height-base);
@@ -114,7 +114,7 @@
     padding: 0;
     margin-bottom: 3rem;
     position: relative;
-    background: var(--bg-white);
+    background: var(--surface-color);
 }
 
 .iau-aboutus-container {
@@ -147,7 +147,7 @@
 .iau-aboutus-paragraph {
     line-height: var(--line-height-loose);
     font-style: normal;
-    color: var(--text-primary);
+    color: var(--text-color);
     margin-top: 0;
     margin-bottom: 1rem;
     font-size: var(--font-size-md);
@@ -156,7 +156,7 @@
 /* ====================== Campus & Schools Section ====================== */
 .iau-campus-section {
     padding: 1.5rem 0;
-    background: var(--bg-white);
+    background: var(--surface-color);
     position: relative;
 }
 
@@ -200,6 +200,7 @@
     font-weight: var(--font-weight-bold);
     line-height: var(--line-height-tight);
     margin-bottom: var(--space-md);
+    color: var(--dark-text);
 }
 
 .iau-campus-description p {
@@ -207,14 +208,14 @@
     font-weight: var(--font-weight-normal);
     line-height: var(--line-height-relaxed);
     margin: 0;
-    color: var(--white);
+    color: var(--dark-text);
 }
 
 /* ====================== Checking List Section ====================== */
 .iau-checkinglist-section {
     padding: 0 0 1.5rem;
     position: relative;
-    background: var(--bg-white);
+    background: var(--surface-color);
 }
 
 .iau-checkinglist-container {
@@ -271,7 +272,7 @@
     font-size: var(--font-size-md);
     font-weight: var(--font-weight-normal);
     line-height: var(--line-height-relaxed);
-    color: var(--text-primary);
+    color: var(--text-color);
     text-decoration: none;
 }
 
