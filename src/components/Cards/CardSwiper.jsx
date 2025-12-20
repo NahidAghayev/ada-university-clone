@@ -1,8 +1,8 @@
 import "../../styles/cards/CardSwiper.css";
 
-export default function CardSwiper({ item, className }) {
+export default function CardSwiper({ item }) {
   return (
-    <div className={`swiper-card ${className || ""}`}>
+    <div className={"swiper-card"}>
       <img src={item.image} alt={item.title} className="swiper-image" />
       {item.category && <div className="tag">{item.category}</div>}
       <div className="swiper-content">

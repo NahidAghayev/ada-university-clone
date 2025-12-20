@@ -122,6 +122,7 @@
     --text-secondary-color: var(--light-text-secondary);
     --tab-inactive-bg: rgba(255, 255, 255, 0.5);
     --surface-accent: var(--light-surface-darker);
+    --footer-bg: var(--caspian-blue);
 }
 
 [data-theme="dark"] {
@@ -131,9 +132,12 @@
     --border-color: var(--dark-border);
     --text-secondary-color: var(--dark-text-secondary);
     --tab-inactive-bg: rgba(0, 0, 0, 0.5);
-    --caspian-blue-overlay: rgba(26, 47, 63, 0.85); /* Darker shade */
-    --caspian-blue-overlay-dark: rgba(26, 47, 63, 0.9); /* Darker shade */
+    --caspian-blue-overlay: rgba(26, 47, 63, 0.85);
+    /* Darker shade */
+    --caspian-blue-overlay-dark: rgba(26, 47, 63, 0.9);
+    /* Darker shade */
     --surface-accent: var(--dark-surface-darker);
+    --footer-bg: var(--dark-bg);
 }
 
 /* ==================== Global Styles ==================== */
