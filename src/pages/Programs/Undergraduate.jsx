@@ -1,6 +1,8 @@
 import React from "react";
+import { NavLink } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
 import image from "../../assets/images/whatsapp_image_2024_07_03_at_16_09_20_copy_-3.jpg";
+import "../../styles/Undergraduate.css";
 
 export default function Undergraduate() {
   const {
@@ -13,117 +15,161 @@ export default function Undergraduate() {
   if (error) return <p style={{ color: "red" }}>Error loading data</p>;
 
   return (
-    <div style={{ display: "flex" }}>
-      {/* SIDEBAR */}
-      <aside style={{ minWidth: "200px", marginRight: "2rem" }}>
-        <ul>
-          {undergraduate?.map((section, idx) => (
-            <li key={idx}>
-              <a href={`#${section.sectionId}`}>{section.title}</a>
-            </li>
-          ))}
-        </ul>
-      </aside>
+    <div className="undergraduate-page-container">
+      {/* Page Heading */}
+      <section className="undergraduate-page-heading">
+        <img src={image} alt="Undergraduate heading" />
+        <div className="undergraduate-heading-content">
+          <div className="undergraduate-heading-title">
+            <h1>Undergraduate</h1>
+          </div>
 
-      {/* MAIN CONTENT */}
-      <div style={{ flex: 1 }}>
-        {/* PAGE HEADING */}
-        <section className="page-heading">
-          <img src={image} alt="Undergraduate heading" />
-        </section>
+          <div className="undergraduate-breadcrumb">
+            <div className="undergraduate-heading-container">
+              <ul>
+                <li>
+                  <NavLink to="/">
+                    Home <i className="fa-solid fa-chevron-right"></i>
+                  </NavLink>
+                </li>
+                <li>
+                  <span>
+                    Programs <i className="fa-solid fa-chevron-right"></i>
+                  </span>
+                </li>
+                <li>
+                  <NavLink
+                    to="/programs/undergraduate"
+                    className="undergraduate-current-link"
+                  >
+                    Undergraduate
+                  </NavLink>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        {/* PAGE CONTENT */}
-        <section className="page-content">
-          {undergraduate?.map((section, idx) => (
-            <div key={idx} id={section.sectionId}>
-              <h2>{section.title}</h2>
+      {/* Content */}
+      <section className="undergraduate-content-section">
+        <div className="undergraduate-content-container">
+          <div className="undergraduate-layout">
+            {/* SIDEBAR */}
+            <aside className="undergraduate-sidebar">
+              <nav aria-label="Undergraduate sections">
+                <ul>
+                  {undergraduate?.map((section, idx) => (
+                    <li key={idx}>
+                      <a href={`#${section.sectionId}`}>{section.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </aside>
 
-              {/* CONTENT PARAGRAPH AND LISTS */}
-              {section.content &&
-                section.content.map((item, cIdx) => {
-                  if (typeof item === "string") {
-                    // Plain paragraph
-                    return <p key={cIdx}>{item}</p>;
-                  } else if (item.list) {
-                    // UL with optional links
-                    return (
-                      <ul key={cIdx}>
-                        {item.list.map((liText, liIdx) => {
-                          const link = item.links ? item.links[liIdx] : null;
-                          return (
-                            <li key={liIdx}>
-                              {link ? (
+            {/* MAIN CONTENT */}
+            <div className="undergraduate-main">
+              {undergraduate?.map((section, idx) => (
+                <div
+                  key={idx}
+                  id={section.sectionId}
+                  className="undergraduate-section"
+                >
+                  <h2>{section.title}</h2>
+
+                  {/* CONTENT PARAGRAPH AND LISTS */}
+                  {section.content &&
+                    section.content.map((item, cIdx) => {
+                      if (typeof item === "string") {
+                        return <p key={cIdx}>{item}</p>;
+                      }
+
+                      if (item.list) {
+                        return (
+                          <ul key={cIdx}>
+                            {item.list.map((liText, liIdx) => {
+                              const link = item.links
+                                ? item.links[liIdx]
+                                : null;
+                              return (
+                                <li key={liIdx}>
+                                  {link ? (
+                                    <a
+                                      href={link}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                    >
+                                      {liText}
+                                    </a>
+                                  ) : (
+                                    liText
+                                  )}
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        );
+                      }
+
+                      return null;
+                    })}
+
+                  {/* PROGRAMS TABLE */}
+                  {section.programs && (
+                    <div className="undergraduate-table-wrapper">
+                      <table className="undergraduate-table">
+                        <thead>
+                          <tr>
+                            {section.programs.map((program, pIdx) => (
+                              <th key={pIdx}>{program.program}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            {section.programs.map((program, pIdx) => (
+                              <td key={pIdx}>
                                 <a
-                                  href={link}
+                                  href={program.link}
                                   target="_blank"
                                   rel="noopener noreferrer"
                                 >
-                                  {liText}
+                                  {program.school}
                                 </a>
-                              ) : (
-                                liText
-                              )}
-                            </li>
-                          );
-                        })}
-                      </ul>
-                    );
-                  }
-                  return null;
-                })}
+                              </td>
+                            ))}
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
 
-              {/* PROGRAMS TABLE */}
-              {section.programs && (
-                <table>
-                  <thead>
-                    <tr>
-                      {section.programs.map((program, pIdx) => (
-                        <th key={pIdx}>{program.program}</th>
+                  {/* VIDEO */}
+                  {section.video && (
+                    <div className="undergraduate-video">
+                      <iframe
+                        src={section.video}
+                        title="Undergraduate video"
+                        allowFullScreen
+                      ></iframe>
+                    </div>
+                  )}
+
+                  {/* ELEMENT TO PROOF LIST */}
+                  {section.elementToProof && (
+                    <ul>
+                      {section.elementToProof.map((item, eIdx) => (
+                        <li key={eIdx}>{item}</li>
                       ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      {section.programs.map((program, pIdx) => (
-                        <td key={pIdx}>
-                          <a
-                            href={program.link}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                          >
-                            {program.school}
-                          </a>
-                        </td>
-                      ))}
-                    </tr>
-                  </tbody>
-                </table>
-              )}
-
-              {/* VIDEO */}
-              {section.video && (
-                <iframe
-                  width="560"
-                  height="315"
-                  src={section.video}
-                  title="Undergraduate video"
-                  frameBorder="0"
-                  allowFullScreen
-                ></iframe>
-              )}
-
-              {/* ELEMENT TO PROOF LIST */}
-              {section.elementToProof && (
-                <ul>
-                  {section.elementToProof.map((item, eIdx) => (
-                    <li key={eIdx}>{item}</li>
-                  ))}
-                </ul>
-              )}
+                    </ul>
+                  )}
+                </div>
+              ))}
             </div>
-          ))}
-        </section>
-      </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

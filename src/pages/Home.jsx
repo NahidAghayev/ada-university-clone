@@ -1,4 +1,10 @@
 import { useState } from "react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { EffectCoverflow, Navigation } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/effect-coverflow";
+import "swiper/css/pagination";
+import "swiper/css/navigation";
 import useFetch from "../hooks/useFetch";
 import CardSwiper from "../components/Cards/CardSwiper";
 import AlumniVideo from "../components/AlumniVideo";
@@ -7,24 +13,11 @@ import counterImage from "../assets/images/home-call-action-bg.jpg";
 
 export default function Home() {
   const { data: home, loading, error } = useFetch("http://localhost:3001/home");
-  const [currentIndex, setCurrentIndex] = useState(0);
   const [activeTab, setActiveTab] = useState(0);
   const [currentAda4allIndex, setCurrentAda4allIndex] = useState(0);
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p style={{ color: "red" }}>Error loading data</p>;
-
-  function prevSlide() {
-    setCurrentIndex(currentIndex === 0 ? currentIndex : currentIndex - 1);
-  }
-
-  function nextSlide() {
-    setCurrentIndex(
-      currentIndex === home.swiperItems.length - 1
-        ? currentIndex
-        : currentIndex + 1
-    );
-  }
 
   return (
     <div className="home-container">
@@ -36,23 +29,43 @@ export default function Home() {
       )}
       {/* Swiper Section */}
       <section className="swiper-container">
-        {home.swiperItems.map((item, idx) => (
-          <CardSwiper
-            key={idx}
-            item={item}
-            className={idx === currentIndex ? "swiper-slide-active" : ""}
-          />
-        ))}
+        <Swiper
+          effect="coverflow"
+          grabCursor={true}
+          centeredSlides={true}
+          slidesPerView="auto"
+          coverflowEffect={{
+            rotate: 0,
+            stretch: 0,
+            depth: 100,
+            modifier: 2,
+            slideShadows: false,
+          }}
+          spaceBetween={60}
+          navigation={{
+            nextEl: ".swiper-btn-next",
+            prevEl: ".swiper-btn-prev",
+          }}
+          modules={[EffectCoverflow, Navigation]}
+          className="mySwiper"
+        >
+          {home.swiperItems.map((item, idx) => (
+            <SwiperSlide key={idx}>
+              <CardSwiper item={item} />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+
+        {/* Navigation Buttons */}
+        <div className="swiper-navigation">
+          <button className="swiper-btn-prev">
+            <i className="fa-solid fa-angle-left"></i>
+          </button>
+          <button className="swiper-btn-next">
+            <i className="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
       </section>
-      {/* Navigation Buttons */}
-      <div className="swiper-navigation">
-        <button className="swiper-btn prev" onClick={prevSlide}>
-          <i className="fa-solid fa-angle-left"></i>
-        </button>
-        <button className="swiper-btn next" onClick={nextSlide}>
-          <i className="fa-solid fa-angle-right"></i>
-        </button>
-      </div>
 
       {/* Tabs Section */}
       {home.tabs && (

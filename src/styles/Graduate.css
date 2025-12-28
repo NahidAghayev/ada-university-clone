@@ -1,0 +1,295 @@
+/* Scoped styles for the Graduate page (Programs -> Graduate) */
+
+.graduate-page-container {
+  width: 100%;
+  box-sizing: border-box;
+  position: relative;
+  margin-top: 80px; /* account for fixed navbar */
+}
+
+/* ====================== Page Heading (Hero) ====================== */
+.graduate-page-heading {
+  padding: 0;
+  position: relative;
+  width: 100%;
+  height: 450px;
+  margin-bottom: 0;
+  background: var(--surface-color);
+  overflow: hidden;
+}
+
+.graduate-page-heading img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  vertical-align: middle;
+}
+
+.graduate-heading-content {
+  z-index: 10;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+}
+
+.graduate-heading-title {
+  position: relative;
+  padding: 15px var(--container-padding);
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto 8px;
+  background: var(--caspian-blue-overlay);
+  backdrop-filter: var(--blur-md);
+}
+
+.graduate-heading-title h1 {
+  color: var(--dark-text);
+  font-size: 2rem;
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.graduate-breadcrumb {
+  position: relative;
+  width: 100%;
+  background: var(--caspian-blue-overlay-dark);
+  backdrop-filter: var(--blur-sm);
+  padding: var(--space-xs) 0;
+}
+
+.graduate-heading-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.graduate-breadcrumb ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.graduate-breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.graduate-breadcrumb li a,
+.graduate-breadcrumb li span {
+  color: var(--dark-text);
+  font-size: var(--font-size-base);
+  font-weight: 300;
+  line-height: var(--line-height-base);
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 4px 0;
+  text-decoration: none;
+}
+
+.graduate-breadcrumb li a:hover {
+  opacity: 0.9;
+}
+
+.graduate-breadcrumb li a i,
+.graduate-breadcrumb li span i {
+  font-size: 9px;
+  opacity: 0.8;
+}
+
+/* ====================== Layout ====================== */
+.graduate-content-section {
+  position: relative;
+  background: var(--surface-color);
+  padding: var(--space-4xl) 0;
+}
+
+.graduate-content-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.graduate-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-3xl);
+  align-items: start;
+}
+
+.graduate-sidebar {
+  position: sticky;
+  top: 95px; /* navbar height + spacing */
+  align-self: start;
+  border: 1px solid var(--border-color);
+  background: var(--bg-color);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.graduate-sidebar ul {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+}
+
+.graduate-sidebar li {
+  margin: 0;
+}
+
+.graduate-sidebar a {
+  display: block;
+  padding: 10px 12px;
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  border-left: 3px solid transparent;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.graduate-sidebar a:hover {
+  background: var(--surface-color);
+  border-left-color: var(--pomegranate);
+}
+
+.graduate-main {
+  border: 1px solid var(--border-color);
+  background: var(--bg-color);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-md);
+  padding: var(--space-2xl);
+  min-width: 0;
+}
+
+.graduate-section {
+  scroll-margin-top: 110px; /* keep anchors visible under navbar */
+}
+
+.graduate-section + .graduate-section {
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-3xl);
+  border-top: 1px solid var(--border-color);
+}
+
+.graduate-main h2 {
+  color: var(--caspian-blue-dark);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  margin: 0 0 var(--space-md);
+}
+
+.graduate-main p {
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-relaxed);
+  color: var(--text-color);
+  margin: 0 0 var(--space-md);
+}
+
+.graduate-main ul {
+  margin: 0 0 var(--space-md);
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.graduate-main li {
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-relaxed);
+  color: var(--text-color);
+  margin-bottom: 6px;
+}
+
+.graduate-main a {
+  color: var(--caspian-blue);
+  text-decoration: none;
+}
+
+.graduate-main a:hover {
+  text-decoration: underline;
+}
+
+/* ====================== Programs Table ====================== */
+.graduate-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.graduate-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+  background: var(--bg-color);
+}
+
+.graduate-table th,
+.graduate-table td {
+  border-bottom: 1px solid var(--border-color);
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.graduate-table th {
+  background: var(--surface-accent);
+  color: var(--text-color);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.graduate-table td {
+  font-size: var(--font-size-base);
+}
+
+/* ====================== Video ====================== */
+.graduate-video {
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+  margin-top: var(--space-md);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  background: var(--surface-color);
+}
+
+.graduate-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* ====================== Responsive ====================== */
+@media (max-width: 992px) {
+  .graduate-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .graduate-sidebar {
+    position: static;
+  }
+
+  .graduate-page-heading {
+    height: 360px;
+  }
+}

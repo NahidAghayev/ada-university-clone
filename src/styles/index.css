@@ -1,162 +1,170 @@
 :root {
-    /* ==================== Brand Colors ==================== */
-    --caspian-blue: #336178;
-    --pomegranate: #ae485e;
-    --white: #ffffff;
+  /* ==================== Brand Colors ==================== */
+  --caspian-blue: #336178;
+  --pomegranate: #ae485e;
+  --white: #ffffff;
 
-    /* Additional Brand Colors*/
-    --caspian-blue-dark: #28566b;
-    --caspian-blue-overlay: rgba(52, 95, 126, 0.85);
-    --caspian-blue-overlay-dark: rgba(52, 95, 126, 0.9);
-    --pomegranate-alt: #ad485e;
-    --pomegranate-ada4all: #a02d4c;
+  /* Additional Brand Colors*/
+  --caspian-blue-dark: #28566b;
+  --caspian-blue-overlay: rgba(52, 95, 126, 0.85);
+  --caspian-blue-overlay-dark: rgba(52, 95, 126, 0.9);
+  --pomegranate-alt: #ad485e;
+  --pomegranate-ada4all: #a02d4c;
 
-    /* ==================== Text Colors ==================== */
-    --text-primary: #292929;
-    --text-secondary: #333;
-    --text-light: rgba(41, 41, 41, 0.7);
+  /* ==================== Text Colors ==================== */
+  --text-primary: #292929;
+  --text-secondary: #333;
+  --text-light: rgba(41, 41, 41, 0.7);
 
-    /* ==================== Background Colors ==================== */
-    --bg-white: #fff;
-    --bg-gray-light: #f5f5f5;
-    --bg-gray: #f0f2f4;
-    --bg-counter-overlay: rgba(0, 45, 70, 0.75);
-    --bg-ada4all-gradient: #4a6f7f;
+  /* ==================== Background Colors ==================== */
+  --bg-white: #fff;
+  --bg-gray-light: #f5f5f5;
+  --bg-gray-light-transparent: rgba(245, 245, 245, 0);
+  --bg-gray: #f0f2f4;
+  --bg-counter-overlay: rgba(0, 45, 70, 0.75);
+  --bg-ada4all-gradient: #4a6f7f;
 
-    /* ==================== Border Colors ==================== */
-    --border-light: #e0e0e0;
-    --border-gray: #d9d9d9;
-    --border-stats: #d0d0d0;
+  /* ==================== Border Colors ==================== */
+  --border-light: #e0e0e0;
+  --border-gray: #d9d9d9;
+  --border-stats: #d0d0d0;
 
-    /* ==================== Button/Interactive Colors ==================== */
-    --btn-gray: #768396;
-    --btn-gray-dark: #6b7d8a;
-    --btn-gray-darker: #5a6b77;
-    --btn-slate: #64748b;
-    --btn-slate-hover: #475569;
+  /* ==================== Button/Interactive Colors ==================== */
+  --btn-gray: #768396;
+  --btn-gray-dark: #6b7d8a;
+  --btn-gray-darker: #5a6b77;
+  --btn-slate: #64748b;
+  --btn-slate-hover: #475569;
 
-    /* ==================== Container & Layout ==================== */
-    --container-max-width: 1300px;
-    --container-padding: 1.875rem;
-    --container-max-width-lg: 1400px;
-    --container-max-width-md: 1200px;
+  /* ==================== Container & Layout ==================== */
+  --container-max-width: 1300px;
+  --container-padding: 1.875rem;
+  --container-max-width-lg: 1400px;
+  --container-max-width-md: 1200px;
 
-    /* ==================== Spacing Scale ==================== */
-    --space-xs: 8px;
-    --space-sm: 15px;
-    --space-md: 20px;
-    --space-lg: 25px;
-    --space-xl: 30px;
-    --space-2xl: 40px;
-    --space-3xl: 50px;
-    --space-4xl: 95px;
+  /* ==================== Spacing Scale ==================== */
+  --space-xs: 8px;
+  --space-sm: 15px;
+  --space-md: 20px;
+  --space-lg: 25px;
+  --space-xl: 30px;
+  --space-2xl: 40px;
+  --space-3xl: 50px;
+  --space-4xl: 95px;
 
-    /* ==================== Typography Scale ==================== */
-    --font-size-xs: 12px;
-    --font-size-sm: 14px;
-    --font-size-base: 16px;
-    --font-size-md: 18px;
-    --font-size-lg: 20px;
-    --font-size-xl: 24px;
-    --font-size-2xl: 32px;
-    --font-size-3xl: 36px;
-    --font-size-4xl: 42px;
-    --font-size-5xl: 48px;
-    --font-size-6xl: 5rem;
-    /* 80px for stats */
+  /* ==================== Typography Scale ==================== */
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-md: 18px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 32px;
+  --font-size-3xl: 36px;
+  --font-size-4xl: 42px;
+  --font-size-5xl: 48px;
+  --font-size-6xl: 5rem;
+  /* 80px for stats */
 
-    /* ==================== Line Heights ==================== */
-    --line-height-tight: 1.2;
-    --line-height-base: 1.5;
-    --line-height-relaxed: 1.6;
-    --line-height-loose: 30px;
-    --line-height-extra-loose: 40px;
+  /* ==================== Line Heights ==================== */
+  --line-height-tight: 1.2;
+  --line-height-base: 1.5;
+  --line-height-relaxed: 1.6;
+  --line-height-loose: 30px;
+  --line-height-extra-loose: 40px;
 
-    /* ==================== Font Weights ==================== */
-    --font-weight-normal: 400;
-    --font-weight-medium: 500;
-    --font-weight-semibold: 600;
-    --font-weight-bold: 700;
+  /* ==================== Font Weights ==================== */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
 
-    /* ==================== Shadows ==================== */
-    --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.03);
-    --shadow-md: 0px 5px 10px 0px rgba(0, 0, 0, 0.15);
+  /* ==================== Shadows ==================== */
+  --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.03);
+  --shadow-md: 0px 5px 10px 0px rgba(0, 0, 0, 0.15);
 
-    /* ==================== Transitions ==================== */
-    --transition-fast: 0.15s ease-in-out;
-    --transition-base: 0.3s ease;
-    --transition-slow: 0.9s ease;
+  /* ==================== Transitions ==================== */
+  --transition-fast: 0.15s ease-in-out;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.9s ease;
 
-    /* ==================== Border Radius ==================== */
-    --radius-sm: 4px;
-    --radius-md: 8px;
-    --radius-full: 50%;
+  /* ==================== Border Radius ==================== */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 50%;
 
-    /* ==================== Backdrop Blur ==================== */
-    --blur-sm: blur(3px);
-    --blur-md: blur(5px);
+  /* ==================== Backdrop Blur ==================== */
+  --blur-sm: blur(3px);
+  --blur-md: blur(5px);
 
-    /* ==================== Theme Variables (Light) ==================== */
-    --light-bg: #ffffff;
-    --light-surface: #f5f5f5;
-    --light-text: #1f2937;
-    --light-text-secondary: #4b5563;
-    --light-border: #e5e7eb;
-    --light-surface-darker: #e0e0e0;
+  /* ==================== Theme Variables (Light) ==================== */
+  --light-bg: #ffffff;
+  --light-surface: #f5f5f5;
+  --light-text: #1f2937;
+  --light-text-secondary: #4b5563;
+  --light-border: #e5e7eb;
+  --light-surface-darker: #e0e0e0;
 
-    /* ==================== Theme Variables (Dark) ==================== */
-    --dark-bg: #0f172a;
-    --dark-surface: #1e293b;
-    --dark-text: #f8fafc;
-    --dark-text-secondary: #cbd5e1;
-    --dark-border: #334155;
-    --dark-surface-darker: #1a202c;
+  /* ==================== Theme Variables (Dark) ==================== */
+  --dark-bg: #0f172a;
+  --dark-surface: #1e293b;
+  --dark-surface-transparent: rgba(30, 41, 59, 0);
+  --dark-text: #f8fafc;
+  --dark-text-secondary: #cbd5e1;
+  --dark-border: #334155;
+  --dark-surface-darker: #1a202c;
 }
 
 /* ==================== Theme Switcher ==================== */
 [data-theme="light"] {
-    --bg-color: var(--light-bg);
-    --text-color: var(--light-text);
-    --surface-color: var(--light-surface);
-    --border-color: var(--light-border);
-    --text-secondary-color: var(--light-text-secondary);
-    --tab-inactive-bg: rgba(255, 255, 255, 0.5);
-    --surface-accent: var(--light-surface-darker);
+  --bg-color: var(--light-bg);
+  --text-color: var(--light-text);
+  --surface-color: var(--light-surface);
+  --surface-color-transparent: var(--bg-gray-light-transparent);
+  --border-color: var(--light-border);
+  --text-secondary-color: var(--light-text-secondary);
+  --tab-inactive-bg: rgba(255, 255, 255, 0.5);
+  --surface-accent: var(--light-surface-darker);
+  --footer-bg: var(--caspian-blue);
 }
 
 [data-theme="dark"] {
-    --bg-color: var(--dark-bg);
-    --text-color: var(--dark-text);
-    --surface-color: var(--dark-surface);
-    --border-color: var(--dark-border);
-    --text-secondary-color: var(--dark-text-secondary);
-    --tab-inactive-bg: rgba(0, 0, 0, 0.5);
-    --caspian-blue-overlay: rgba(26, 47, 63, 0.85); /* Darker shade */
-    --caspian-blue-overlay-dark: rgba(26, 47, 63, 0.9); /* Darker shade */
-    --surface-accent: var(--dark-surface-darker);
+  --bg-color: var(--dark-bg);
+  --text-color: var(--dark-text);
+  --surface-color: var(--dark-surface);
+  --surface-color-transparent: var(--dark-surface-transparent);
+  --border-color: var(--dark-border);
+  --text-secondary-color: var(--dark-text-secondary);
+  --tab-inactive-bg: rgba(0, 0, 0, 0.5);
+  --caspian-blue-overlay: rgba(26, 47, 63, 0.85);
+  /* Darker shade */
+  --caspian-blue-overlay-dark: rgba(26, 47, 63, 0.9);
+  /* Darker shade */
+  --surface-accent: var(--dark-surface-darker);
+  --footer-bg: var(--dark-bg);
 }
 
 /* ==================== Global Styles ==================== */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
 }
 
 html,
 body,
 #root {
-    height: 100%;
+  height: 100%;
 }
 
 body {
-    background-color: var(--surface-color);
-    color: var(--text-color);
+  background-color: var(--surface-color);
+  color: var(--text-color);
 }
 
 .App {
-    min-height: 100vh;
-    display: grid;
-    grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
 }

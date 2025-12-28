@@ -177,25 +177,25 @@ using **React** for the frontend and **json-server** for a mock backend.
 ---
 
 ## **Week 2 — UI + Routing**
-- [ ] Home / About / Faculties / Programs pages  
-- [ ] Reusable components (Navbar, Footer, Cards, Hero)  
-- [ ] Routing configured with React Router  
-- [ ] Data fetched from json-server  
-- [ ] Loading & error states implemented  
-- [ ] Basic responsive layout  
-- [ ] Minimum 2 commits  
+- [x] Home / About / Faculties / Programs pages  
+- [x] Reusable components (Navbar, Footer, Cards, Hero)  
+- [x] Routing configured with React Router  
+- [x] Data fetched from json-server  
+- [x] Loading & error states implemented  
+- [x] Basic responsive layout  
+- [x] Minimum 2 commits  
 
 ---
 
 ## **Week 3 — Dynamic Content**
-- [ ] News, Programs, Events pages populated  
-- [ ] Detail pages (`/news/:id`, `/programs/:id`)  
-- [ ] Search functionality added  
-- [ ] Theme changing via localStorage  
-- [ ] Pagination (optional)  
-- [ ] UI enhancements applied  
-- [ ] PROJECT-INSTRUCTIONS updated with API endpoints  
-- [ ] Minimum 2 commits  
+- [x] News, Programs, Events pages populated  
+- [x] Detail pages (`/news/:id`, `/programs/:id`)  
+- [x] Search functionality added  
+- [x] Theme changing via localStorage  
+- [x] Pagination (optional)  
+- [x] UI enhancements applied  
+- [x] PROJECT-INSTRUCTIONS updated with API endpoints  
+- [x] Minimum 2 commits  
 
 ---
 
