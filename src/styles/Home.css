@@ -99,6 +99,63 @@
   background-image: none;
 }
 
+/* ====================== Swiper Section ====================== */
+.swiper-container {
+    position: relative;
+    width: 100%;
+    padding: 50px 0;
+    min-height: 500px;
+    overflow: hidden;
+}
+
+.swiper-container .mySwiper {
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.swiper-container .swiper-slide {
+    width: 300px;
+    height: 400px;
+}
+
+.swiper-navigation {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.swiper-btn-prev,
+.swiper-btn-next {
+    color: var(--caspian-blue);
+    background: var(--bg-color);
+    border: 3px solid var(--caspian-blue);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.swiper-btn-prev:hover,
+.swiper-btn-next:hover {
+    color: #fff;
+    background: var(--caspian-blue);
+    transform: scale(1.1);
+}
+
+.swiper-btn-prev i,
+.swiper-btn-next i {
+    font-size: large;
+}
+
+.swiper-3d .swiper-slide-shadow-left,
+.swiper-3d .swiper-slide-shadow-right {
+    background-image: none;
+}
+
 /* ====================== Tabs Section ====================== */
 .home-tabs {
   background-color: var(--surface-color);
