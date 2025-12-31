@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #ffffff;
+  background-color: var(--surface-color);  
   padding: 60px 20px;
 }
 
@@ -12,10 +12,11 @@
   max-width: 600px;
 }
 
+/* 404 color uses a variable */
 .error-code {
   font-size: 140px;
   font-weight: 700;
-  color: #2c3e50;
+  color: var(--error-code-color);  /* <- use this */
   margin: 0;
   line-height: 1;
   letter-spacing: -3px;
@@ -79,5 +80,4 @@
   .error-message {
     font-size: 16px;
   }
-  
 }
