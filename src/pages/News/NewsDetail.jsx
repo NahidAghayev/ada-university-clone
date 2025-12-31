@@ -1,17 +1,29 @@
 import { NavLink, useParams } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
 import "../../styles/NewsDetail.css";
+import NotFound from "../NotFound";
 
 export default function NewsDetail() {
   const { id } = useParams();
-  const { data: news, loading, error } = useFetch("http://localhost:3001/news");
+  const {
+    data: news,
+    loading,
+    error,
+  } = useFetch("http://localhost:3001/news");
 
   if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading news</p>;
 
-  const newsItem = news.find((item) => item.id === id);
+  // If fetch failed, show 404 page
+  if (error) return <NotFound />;
 
-  if (!newsItem) return <p>News not found</p>;
+  // Be safe in case `news` isn't an array
+  if (!Array.isArray(news)) return <NotFound />;
+
+  // Route param id is a string; normalize both sides
+  const newsItem = news.find((item) => String(item.id) === String(id));
+
+  // If nothing matches, show your 404 page
+  if (!newsItem) return <NotFound />;
 
   return (
     <div className="news-detail-page-container">
@@ -55,13 +67,13 @@ export default function NewsDetail() {
                   <img src={newsItem.image} alt={newsItem.title} />
                   <h2>{newsItem.title}</h2>
 
-                  {/* Event info*/}
+                  {/* Category info */}
                   {newsItem.category && (
                     <div className="news-detail-event-info">
                       <div className="news-detail-event-left">
                         <div className="news-detail-event-cat">
                           <span>
-                            <i class="fa-solid fa-layer-group"></i>
+                            <i className="fa-solid fa-layer-group"></i>
                             {newsItem.category}
                           </span>
                         </div>
@@ -82,12 +94,13 @@ export default function NewsDetail() {
                   <div className="news-detail-gallery">
                     {newsItem.gallery.map((img, idx) => (
                       <a
+                        key={idx}
                         href={img}
                         className="news-detail-gallery-item"
                         target="_blank"
+                        rel="noreferrer"
                       >
                         <img
-                          key={idx}
                           src={img}
                           alt={`${newsItem.title} gallery ${idx + 1}`}
                         />
