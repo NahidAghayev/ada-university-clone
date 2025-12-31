@@ -12,6 +12,7 @@ import Footer from "./components/Footer";
 import Undergraduate from "./pages//Programs/Undergraduate";
 import Graduate from "./pages/Programs/Graduate";
 import Header from "./components/Header";
+import NotFound from "./pages/NotFound";
 
 // Admin imports
 import AdminLogin from "./admin/pages/Login";
@@ -31,7 +32,6 @@ function App() {
   return (
     <AuthProvider>
       <div className="App">
-        {/* Show Header only for non-admin routes */}
         {!isAdminRoute && <Header />}
         <Routes>
           {/* Public Routes */}
@@ -66,9 +66,12 @@ function App() {
             <Route path="news" element={<ManageNews />} />
             <Route path="events" element={<ManageEvents />} />
           </Route>
+          
+          {/* 404 Route - must be last */}        
+          <Route path="*" element={<NotFound />} />
+
         </Routes>
 
-        {/* Show Footer only for non-admin routes */}
         {!isAdminRoute && <Footer />}
       </div>
     </AuthProvider>
