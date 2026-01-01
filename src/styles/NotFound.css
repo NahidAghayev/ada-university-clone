@@ -5,6 +5,7 @@
   justify-content: center;
   background-color: var(--surface-color);  
   padding: 60px 20px;
+  margin: 80px;
 }
 
 .not-found-content {

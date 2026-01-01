@@ -325,16 +325,21 @@
     font-size: var(--font-size-5xl);
     font-weight: var(--font-weight-bold);
     line-height: 120%;
-    color: #ffffff; /* Explicitly set to white */
+    color: #ffffff;
 }
 
+/* DESKTOP / DEFAULT: 2 program cards side-by-side */
 .site-programs__items {
     display: flex;
     flex-direction: row;
     gap: var(--space-xl);
-    color: #ffffff; /* Explicitly set to white */
+    color: #ffffff;
     margin-top: var(--space-md);
     width: 100%;
+}
+
+.site-programs__items > * {
+    flex: 1 1 0;
 }
 
 /* ====================== Dean Section ====================== */
@@ -518,4 +523,45 @@
     color: var(--text-color);
     margin-top: 0;
     font-size: var(--font-size-md);
+}
+
+/* ========================================================= */
+/* ====================== MOBILE ONLY ======================= */
+/* ========================================================= */
+@media (max-width: 768px) {
+    /* Stats: stack vertically, full width */
+    .site-stats-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2.5rem;
+    }
+
+    .site-stats-item {
+        min-width: 100%;
+    }
+
+    /* Programs: stack vertically, full width (desktop stays row) */
+    .site-programs__items {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .site-programs__items > * {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Faculty & Staff: big centered cards like SB version */
+    .site-faculty__row,
+    .site-staff__row {
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+    }
+
+    .site-faculty__row > *:not(.site-faculty__header),
+    .site-staff__row > *:not(.site-staff__header) {
+        width: 100%;
+        max-width: 480px;
+    }
 }
