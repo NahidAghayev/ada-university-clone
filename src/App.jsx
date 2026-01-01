@@ -23,6 +23,7 @@ import ManageEvents from "./admin/pages/ManageEvents";
 import ProtectedRoute from "./admin/components/ProtectedRoute";
 import { AuthProvider } from "./admin/contexts/AuthContext";
 
+
 function App() {
   const location = useLocation();
 

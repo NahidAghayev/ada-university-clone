@@ -16,7 +16,7 @@
 .error-code {
   font-size: 140px;
   font-weight: 700;
-  color: var(--error-code-color);  /* <- use this */
+  color: var(--error-code-color);  
   margin: 0;
   line-height: 1;
   letter-spacing: -3px;
