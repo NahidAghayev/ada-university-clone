@@ -15,8 +15,34 @@ export default function Events() {
   const currentPage = parseInt(searchParams.get("page") || "1");
   const itemsPerPage = 12;
 
-  if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading events</p>;
+  if (loading)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px" }}>Loading...</p>
+      </div>
+    );
+  if (error)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px", color: "red" }}>
+          Error Load the Events Page
+        </p>
+      </div>
+    );
 
   const totalPages = Math.ceil(events.length / itemsPerPage);
   const startIdx = (currentPage - 1) * itemsPerPage;

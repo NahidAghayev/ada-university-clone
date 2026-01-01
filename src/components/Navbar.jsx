@@ -8,11 +8,25 @@ export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
 
   const [isOpen, setIsOpen] = useState(false); // mobile menu open/close
+  const [openDropdown, setOpenDropdown] = useState(null); // mobile dropdown
 
-  const toggleMenu = () => setIsOpen(prev => !prev);
+  const toggleMenu = () => {
+    setIsOpen((prev) => !prev);
+    if (isOpen) {
+      setOpenDropdown(null); // Reset dropdowns when closing menu
+    }
+  };
 
   const closeMenu = () => {
     setIsOpen(false);
+    setOpenDropdown(null); // Also reset dropdowns
+  };
+
+  const handleDropdownToggle = (dropdownName) => {
+    // Only allow dropdown toggle on mobile
+    if (window.innerWidth <= 992) {
+      setOpenDropdown((prev) => (prev === dropdownName ? null : dropdownName));
+    }
   };
 
   // Lock scroll when menu is open & reset on desktop resize
@@ -22,6 +36,7 @@ export default function Navbar() {
     const handleResize = () => {
       if (window.innerWidth > 992) {
         setIsOpen(false);
+        setOpenDropdown(null); // Reset on resize to desktop
       }
     };
 
@@ -54,15 +69,23 @@ export default function Navbar() {
       <ul className={`navbar-list ${isOpen ? "open" : ""}`}>
         {/* ABOUT */}
         <li>
-          <div className="dropdown-header">
+          <div
+            className="dropdown-header"
+            onClick={() => handleDropdownToggle("about")}
+          >
             <span className="about-span">About</span>
-            <i className="fa-solid fa-chevron-down dropdown-arrow" />
+            <i
+              className={`fa-solid fa-chevron-down dropdown-arrow ${
+                openDropdown === "about" ? "open" : ""
+              }`}
+            />
           </div>
-          <ul className="about-list" onClick={closeMenu}>
+          <ul
+            className={`about-list ${openDropdown === "about" ? "open" : ""}`}
+            onClick={closeMenu}
+          >
             <li>
-              <NavLink to="/about/ada-university">
-                ADA University
-              </NavLink>
+              <NavLink to="/about/ada-university">ADA University</NavLink>
             </li>
             <li>
               <NavLink to="/about/italy-azerbaijan-university">
@@ -74,15 +97,25 @@ export default function Navbar() {
 
         {/* SCHOOLS */}
         <li>
-          <div className="dropdown-header">
+          <div
+            className="dropdown-header"
+            onClick={() => handleDropdownToggle("schools")}
+          >
             <span className="schools-span">Schools</span>
-            <i className="fa-solid fa-chevron-down dropdown-arrow" />
+            <i
+              className={`fa-solid fa-chevron-down dropdown-arrow ${
+                openDropdown === "schools" ? "open" : ""
+              }`}
+            />
           </div>
-          <ul className="schools-list" onClick={closeMenu}>
+          <ul
+            className={`schools-list ${
+              openDropdown === "schools" ? "open" : ""
+            }`}
+            onClick={closeMenu}
+          >
             <li>
-              <NavLink to="/schools/sb">
-                School of Business
-              </NavLink>
+              <NavLink to="/schools/sb">School of Business</NavLink>
             </li>
             <li>
               <NavLink to="/schools/site">
@@ -94,20 +127,28 @@ export default function Navbar() {
 
         {/* PROGRAMS */}
         <li>
-          <div className="dropdown-header">
+          <div
+            className="dropdown-header"
+            onClick={() => handleDropdownToggle("programs")}
+          >
             <span className="programs-span">Programs</span>
-            <i className="fa-solid fa-chevron-down dropdown-arrow" />
+            <i
+              className={`fa-solid fa-chevron-down dropdown-arrow ${
+                openDropdown === "programs" ? "open" : ""
+              }`}
+            />
           </div>
-          <ul className="programs-list" onClick={closeMenu}>
+          <ul
+            className={`programs-list ${
+              openDropdown === "programs" ? "open" : ""
+            }`}
+            onClick={closeMenu}
+          >
             <li>
-              <NavLink to="/programs/undergraduate">
-                Undergraduate
-              </NavLink>
+              <NavLink to="/programs/undergraduate">Undergraduate</NavLink>
             </li>
             <li>
-              <NavLink to="/programs/graduate">
-                Graduate
-              </NavLink>
+              <NavLink to="/programs/graduate">Graduate</NavLink>
             </li>
           </ul>
         </li>

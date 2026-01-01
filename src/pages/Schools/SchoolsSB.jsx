@@ -12,8 +12,34 @@ export default function SchoolsSB() {
     error,
   } = useFetch("http://localhost:3001/schoolSB");
 
-  if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading data</p>;
+  if (loading)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px" }}>Loading...</p>
+      </div>
+    );
+  if (error)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px", color: "red" }}>
+          Error Load the School of Business Page
+        </p>
+      </div>
+    );
 
   return (
     <div className="sb-container">
@@ -76,28 +102,8 @@ export default function SchoolsSB() {
       {/* STATS SECTION */}
       <section id="stats" className="sb-stats-section">
         <div className="sb-stats-container">
-          {/* Row 1 */}
-          <div className="sb-stats-row">
-            {schoolSB.stats.slice(0, 3).map((stat, idx) => (
-              <div key={idx} className="sb-stats-item">
-                <div className="sb-stats-head">
-                  <div className="sb-stats-icon">
-                    <img src={stat.image} alt={stat.title} />
-                  </div>
-                  <div className="sb-stats-count">{stat.value}</div>
-                  {stat.percent && <div className="sb-stats-percent">%</div>}
-                </div>
-
-                <div className="sb-stats-bottom">
-                  <span>{stat.title}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Row 2 */}
-          <div className="sb-stats-row sb-stats-row--spaced">
-            {schoolSB.stats.slice(3, 6).map((stat, idx) => (
+          <div className="sb-stats-list">
+            {schoolSB.stats?.map((stat, idx) => (
               <div key={idx} className="sb-stats-item">
                 <div className="sb-stats-head">
                   <div className="sb-stats-icon">
@@ -105,10 +111,11 @@ export default function SchoolsSB() {
                   </div>
                   <div className="sb-stats-count">{stat.value}</div>
                   {stat.percent && (
-                    <div className="sb-stats-percent">{stat.percent}</div>
+                    <div className="sb-stats-percent">
+                      {stat.percent === true ? "%" : stat.percent}
+                    </div>
                   )}
                 </div>
-
                 <div className="sb-stats-bottom">
                   <span>{stat.title}</span>
                 </div>
@@ -166,9 +173,9 @@ export default function SchoolsSB() {
             {/* Headline */}
             <div className="sb-faculty__header">
               <div className="sb-headline-border">
-                <i class="line-left"></i>
+                <i className="line-left"></i>
                 <h2 className="sb-faculty__title">Meet Our Faculty</h2>
-                <i class="line-right"></i>
+                <i className="line-right"></i>
               </div>
               <div className="sb-headline-content">
                 <p className="sb-faculty__description">

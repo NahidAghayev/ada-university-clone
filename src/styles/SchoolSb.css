@@ -171,21 +171,16 @@
     padding: 0 var(--container-padding);
 }
 
-.sb-stats-row {
+/* Default layout for stats (desktop: 3 per row) */
+.sb-stats-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: stretch;
     gap: 75px;
-    margin: 0;
-}
-
-.sb-stats-row--spaced {
-    margin-top: 5rem;
 }
 
 .sb-stats-item {
-    flex: 0 1 auto;
+    flex: 1 1 calc(33.333% - 50px); /* 3 items: (75px * 2) / 3 = 50px */
     min-width: 280px;
     text-align: left;
     position: relative;
@@ -237,64 +232,26 @@
     letter-spacing: 0.05em;
 }
 
-/* Stats Color Scheme - First Row */
-.sb-stats-row:first-child .sb-stats-item:nth-child(1) .sb-stats-icon img {
+/* --- Stats Color Scheme (Pomegranate) --- */
+.sb-stats-list .sb-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .sb-stats-icon img {
     filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
 }
 
-.sb-stats-row:first-child .sb-stats-item:nth-child(1) .sb-stats-count,
-.sb-stats-row:first-child .sb-stats-item:nth-child(1) .sb-stats-percent,
-.sb-stats-row:first-child .sb-stats-item:nth-child(1) .sb-stats-bottom span {
+.sb-stats-list .sb-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .sb-stats-count,
+.sb-stats-list .sb-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .sb-stats-percent,
+.sb-stats-list .sb-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .sb-stats-bottom span {
     color: var(--pomegranate);
 }
 
-.sb-stats-row:first-child .sb-stats-item:nth-child(2) .sb-stats-icon img {
+/* --- Stats Color Scheme (Caspian Blue) --- */
+.sb-stats-list .sb-stats-item:is(:nth-child(2), :nth-child(5)) .sb-stats-icon img {
     filter: invert(35%) sepia(25%) saturate(1500%) hue-rotate(160deg) brightness(90%) contrast(90%);
 }
 
-.sb-stats-row:first-child .sb-stats-item:nth-child(2) .sb-stats-count,
-.sb-stats-row:first-child .sb-stats-item:nth-child(2) .sb-stats-percent,
-.sb-stats-row:first-child .sb-stats-item:nth-child(2) .sb-stats-bottom span {
+.sb-stats-list .sb-stats-item:is(:nth-child(2), :nth-child(5)) .sb-stats-count,
+.sb-stats-list .sb-stats-item:is(:nth-child(2), :nth-child(5)) .sb-stats-percent,
+.sb-stats-list .sb-stats-item:is(:nth-child(2), :nth-child(5)) .sb-stats-bottom span {
     color: var(--caspian-blue);
-}
-
-.sb-stats-row:first-child .sb-stats-item:nth-child(3) .sb-stats-icon img {
-    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
-}
-
-.sb-stats-row:first-child .sb-stats-item:nth-child(3) .sb-stats-count,
-.sb-stats-row:first-child .sb-stats-item:nth-child(3) .sb-stats-bottom span {
-    color: var(--pomegranate);
-}
-
-/* Stats Color Scheme - Second Row */
-.sb-stats-row:last-child .sb-stats-item:nth-child(1) .sb-stats-icon img {
-    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
-}
-
-.sb-stats-row:last-child .sb-stats-item:nth-child(1) .sb-stats-count,
-.sb-stats-row:last-child .sb-stats-item:nth-child(1) .sb-stats-bottom span {
-    color: var(--pomegranate);
-}
-
-.sb-stats-row:last-child .sb-stats-item:nth-child(2) .sb-stats-icon img {
-    filter: invert(35%) sepia(25%) saturate(1500%) hue-rotate(160deg) brightness(90%) contrast(90%);
-}
-
-.sb-stats-row:last-child .sb-stats-item:nth-child(2) .sb-stats-count,
-.sb-stats-row:last-child .sb-stats-item:nth-child(2) .sb-stats-percent,
-.sb-stats-row:last-child .sb-stats-item:nth-child(2) .sb-stats-bottom span {
-    color: var(--caspian-blue);
-}
-
-.sb-stats-row:last-child .sb-stats-item:nth-child(3) .sb-stats-icon img {
-    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
-}
-
-.sb-stats-row:last-child .sb-stats-item:nth-child(3) .sb-stats-count,
-.sb-stats-row:last-child .sb-stats-item:nth-child(3) .sb-stats-percent,
-.sb-stats-row:last-child .sb-stats-item:nth-child(3) .sb-stats-bottom span {
-    color: var(--pomegranate);
 }
 
 /* ====================== Programs Section ====================== */
@@ -526,21 +483,48 @@
 }
 
 /* ========================================================= */
-/* ====================== MOBILE ONLY ======================= */
+/* =================== RESPONSIVE LAYOUT =================== */
 /* ========================================================= */
-@media (max-width: 768px) {
+
+/* ========= TABLET LAYOUT (768px - 1024px) ========= */
+@media (min-width: 768px) and (max-width: 1024px) {
+    /* Stats: 2 items per row */
+    .sb-stats-list {
+        gap: 50px;
+    }
+
+    .sb-stats-list .sb-stats-item {
+        flex: 1 1 calc(50% - 25px); /* 2 items: (50px * 1) / 2 = 25px */
+    }
+
+    /* Faculty & Staff: 2 cards per row */
+    .sb-faculty__row,
+    .sb-staff__row {
+        justify-content: center;
+    }
+
+    .sb-faculty__row .card-member,
+    .sb-staff__row .card-member {
+        flex: 0 1 calc(50% - 2rem);
+        max-width: calc(50% - 2rem);
+    }
+}
+
+/* ========= MOBILE LAYOUT (< 768px) ========= */
+@media (max-width: 767px) {
     /* Stats: stack vertically, full width */
-    .sb-stats-row {
+    .sb-stats-list {
         flex-direction: column;
         align-items: stretch;
         gap: 2.5rem;
     }
 
-    .sb-stats-item {
+    .sb-stats-list .sb-stats-item {
         min-width: 100%;
+        flex-basis: auto;
     }
 
-    /* Programs: stack vertically, full width (desktop stays row) */
+    /* Programs: stack vertically, full width */
     .sb-programs__items {
         flex-direction: column;
         align-items: stretch;

@@ -12,8 +12,34 @@ export default function SchoolsSITE() {
     error,
   } = useFetch("http://localhost:3001/schoolSITE");
 
-  if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading data</p>;
+  if (loading)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px" }}>Loading...</p>
+      </div>
+    );
+  if (error)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px", color: "red" }}>
+          Error Load the School of IT and Engineering Page
+        </p>
+      </div>
+    );
 
   return (
     <div className="site-container">
@@ -86,9 +112,8 @@ export default function SchoolsSITE() {
       {/* STATS SECTION */}
       <section id="site-stats" className="site-stats-section">
         <div className="site-stats-container">
-          {/* Row 1 */}
-          <div className="site-stats-row">
-            {schoolSITE.stats.slice(0, 3).map((stat, idx) => (
+          <div className="site-stats-list">
+            {schoolSITE.stats?.map((stat, idx) => (
               <div key={idx} className="site-stats-item">
                 <div className="site-stats-head">
                   <div className="site-stats-icon">
@@ -97,29 +122,9 @@ export default function SchoolsSITE() {
                   <div className="site-stats-count">
                     {stat.value}
                     {stat.percent && (
-                      <span className="site-stats-percent">{stat.percent}</span>
-                    )}
-                  </div>
-                </div>
-                <div className="site-stats-bottom">
-                  <span>{stat.title}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Row 2 */}
-          <div className="site-stats-row site-stats-row--spaced">
-            {schoolSITE.stats.slice(3, 6).map((stat, idx) => (
-              <div key={idx} className="site-stats-item">
-                <div className="site-stats-head">
-                  <div className="site-stats-icon">
-                    <img src={stat.image} alt={stat.title} />
-                  </div>
-                  <div className="site-stats-count">
-                    {stat.value}
-                    {stat.percent && (
-                      <span className="site-stats-percent">{stat.percent}</span>
+                      <span className="site-stats-percent">
+                        {stat.percent === true ? "%" : stat.percent}
+                      </span>
                     )}
                   </div>
                 </div>

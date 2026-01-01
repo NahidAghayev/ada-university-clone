@@ -31,7 +31,7 @@ ul {
     gap: 40px;
 }
 
-.navbar-list > li {
+.navbar-list>li {
     position: relative;
 }
 
@@ -70,11 +70,11 @@ ul {
 }
 
 /* rotate caret on hover */
-.navbar-list > li:hover .dropdown-arrow {
+.navbar-list>li:hover .dropdown-arrow {
     transform: rotate(180deg);
 }
 
-.navbar-list > li > a {
+.navbar-list>li>a {
     color: var(--text-color);
     text-decoration: none;
     font-size: 17px;
@@ -83,18 +83,19 @@ ul {
     transition: color 0.3s ease;
 }
 
-.navbar-list > li > a:hover {
+.navbar-list>li>a:hover {
     color: var(--pomegranate);
 }
 
 /* top-level active links (About, Schools, Programs, Events, News) */
-.navbar-list > li > a.active {
+.navbar-list>li>a.active {
     color: var(--pomegranate);
 }
 
 /* ========= DESKTOP DROPDOWNS ========= */
 
 @media (min-width: 993px) {
+
     .about-list,
     .schools-list,
     .programs-list {
@@ -113,9 +114,9 @@ ul {
     }
 
     /* open on hover */
-    .navbar-list > li:hover .about-list,
-    .navbar-list > li:hover .schools-list,
-    .navbar-list > li:hover .programs-list {
+    .navbar-list>li:hover .about-list,
+    .navbar-list>li:hover .schools-list,
+    .navbar-list>li:hover .programs-list {
         opacity: 1;
         visibility: visible;
     }
@@ -150,7 +151,7 @@ ul {
 .navbar .about-list li a.active,
 .navbar .schools-list li a.active,
 .navbar .programs-list li a.active {
-    color: var(--text-color) !important;
+    color: var(--pomegranate) !important;
     font-weight: 600;
 }
 
@@ -220,11 +221,11 @@ ul {
     transition: .5s;
 }
 
-input:checked + .slider {
+input:checked+.slider {
     background-color: var(--dark-bg);
 }
 
-input:checked + .slider:before {
+input:checked+.slider:before {
     transform: translateX(100%);
     box-shadow: inset 15px -4px 0px 15px #fff000;
 }
@@ -232,7 +233,8 @@ input:checked + .slider:before {
 /* ========= HAMBURGER ========= */
 
 .hamburger {
-    display: none; /* visible only on mobile via media query */
+    display: none;
+    /* visible only on mobile via media query */
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -286,7 +288,8 @@ input:checked + .slider:before {
 
     .navbar-list {
         position: fixed;
-        top: 80px; /* under navbar */
+        top: 80px;
+        /* under navbar */
         left: 8px;
         right: 8px;
         flex-direction: column;
@@ -311,12 +314,12 @@ input:checked + .slider:before {
         transform: translateY(0);
     }
 
-    .navbar-list > li {
+    .navbar-list>li {
         width: 100%;
         padding: 6px 0;
     }
 
-    .navbar-list > li + li {
+    .navbar-list>li+li {
         border-top: 1px solid rgba(0, 0, 0, 0.04);
     }
 
@@ -324,7 +327,7 @@ input:checked + .slider:before {
     .about-span,
     .schools-span,
     .programs-span,
-    .navbar-list > li > a {
+    .navbar-list>li>a {
         text-transform: uppercase;
         font-size: 15px;
         letter-spacing: 0.05em;
@@ -345,11 +348,16 @@ input:checked + .slider:before {
         display: none;
     }
 
-    .navbar-list > li:hover .about-list,
-    .navbar-list > li:hover .schools-list,
-    .navbar-list > li:hover .programs-list {
+    .about-list.open,
+    .schools-list.open,
+    .programs-list.open {
         display: block;
         padding: 4px 0 8px;
+    }
+
+    /* Rotate arrow on mobile when dropdown is open */
+    .dropdown-arrow.open {
+        transform: rotate(180deg);
     }
 
     .about-list a,
@@ -369,11 +377,6 @@ input:checked + .slider:before {
 }
 
 /* ========= ARROW COLOR OVERRIDES FOR DARK MODE ========= */
-
-/* default arrow color for light theme */
-:root {
-    --navbar-arrow-color: #222222;
-}
 
 /* if you use data-theme="dark" on body/root, arrow becomes bright */
 [data-theme="dark"] .dropdown-arrow {
