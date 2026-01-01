@@ -87,6 +87,7 @@ ul {
     color: var(--pomegranate);
 }
 
+/* top-level active links (About, Schools, Programs, Events, News) */
 .navbar-list > li > a.active {
     color: var(--pomegranate);
 }
@@ -145,11 +146,15 @@ ul {
     color: var(--pomegranate);
 }
 
-.about-list a.active,
-.schools-list a.active,
-.programs-list a.active {
-    color: var(--pomegranate);
+/* === FIX: dropdown links stay dark even when active === */
+.navbar .about-list li a.active,
+.navbar .schools-list li a.active,
+.navbar .programs-list li a.active {
+    color: var(--text-color) !important;
+    font-weight: 600;
 }
+
+/* ========= RESPONSIVE GAPS ========= */
 
 @media (max-width: 1200px) {
     .navbar-list {
