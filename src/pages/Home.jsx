@@ -24,9 +24,16 @@ export default function Home() {
       {/* Video Section */}
       {home.video && (
         <section className="home-video">
-          <video src={home.video.video} autoPlay loop muted playsInline />
+          <video
+            src={home.video.video}
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
         </section>
       )}
+
       {/* Swiper Section */}
       <section className="swiper-container">
         <Swiper

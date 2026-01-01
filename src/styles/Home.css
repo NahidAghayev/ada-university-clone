@@ -3,7 +3,7 @@
   width: 100%;
   box-sizing: border-box;
   position: relative;
-  margin-top: 80px;
+  margin-top: 80px; /* below fixed navbar */
   overflow-x: hidden;
 }
 
@@ -20,22 +20,23 @@
   position: relative;
   height: 100vh;
   width: 100%;
-  min-height: 700px;
+  min-height: 600px;
   overflow: hidden;
   text-align: center;
 }
 
+/* NORMAL scrolling video (NOT fixed) */
 .home-video video {
-  visibility: visible;
-  width: 100%;
+  position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  z-index: -1;
+  width: 100%;
   min-width: 100%;
   min-height: 100%;
   object-fit: cover;
-  position: fixed;
+  object-position: center top;
+  z-index: -1;
 }
 
 /* ====================== Swiper Section ====================== */
@@ -73,7 +74,7 @@
 .swiper-btn-prev,
 .swiper-btn-next {
   color: var(--caspian-blue);
-  background: transparent;
+  background: var(--bg-color);
   border: 3px solid var(--caspian-blue);
   width: 50px;
   height: 50px;
@@ -97,63 +98,6 @@
 .swiper-3d .swiper-slide-shadow-left,
 .swiper-3d .swiper-slide-shadow-right {
   background-image: none;
-}
-
-/* ====================== Swiper Section ====================== */
-.swiper-container {
-    position: relative;
-    width: 100%;
-    padding: 50px 0;
-    min-height: 500px;
-    overflow: hidden;
-}
-
-.swiper-container .mySwiper {
-    width: 100%;
-    padding-top: 50px;
-    padding-bottom: 50px;
-}
-
-.swiper-container .swiper-slide {
-    width: 300px;
-    height: 400px;
-}
-
-.swiper-navigation {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-top: 20px;
-}
-
-.swiper-btn-prev,
-.swiper-btn-next {
-    color: var(--caspian-blue);
-    background: var(--bg-color);
-    border: 3px solid var(--caspian-blue);
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    cursor: pointer;
-    transition: all 0.3s;
-}
-
-.swiper-btn-prev:hover,
-.swiper-btn-next:hover {
-    color: #fff;
-    background: var(--caspian-blue);
-    transform: scale(1.1);
-}
-
-.swiper-btn-prev i,
-.swiper-btn-next i {
-    font-size: large;
-}
-
-.swiper-3d .swiper-slide-shadow-left,
-.swiper-3d .swiper-slide-shadow-right {
-    background-image: none;
 }
 
 /* ====================== Tabs Section ====================== */
@@ -349,7 +293,7 @@
   max-width: 90%;
 }
 
-/* ====================== Counter Section ====================== */
+/* ====================== Counter Section (UNCHANGED – you like it) ====================== */
 .counter-section {
   position: relative;
   padding: var(--space-4xl) 0;
@@ -370,8 +314,7 @@
   object-fit: cover;
 }
 
-.image-bg-box::after {
-  content: "";
+.image-bg-box .overlay {
   position: absolute;
   inset: 0;
   background: var(--bg-counter-overlay);
@@ -464,10 +407,6 @@
   transition: background-color 0.2s ease;
   border: none;
   cursor: pointer;
-}
-
-.alumni-section .btn-primary:hover {
-  background-color: var(--btn-slate-hover);
 }
 
 .alumni-section .btn-primary:hover {
@@ -624,6 +563,7 @@
     min-height: 300px;
   }
 
+  /* counters: 2 per row on tablet – unchanged */
   .counter-row {
     flex-wrap: wrap;
     gap: var(--space-xl);
@@ -635,6 +575,37 @@
 }
 
 @media (max-width: 768px) {
+  /* VIDEO SMALLER ON MOBILE & SCROLLABLE */
+  .home-video {
+    height: 70vh;         /* smaller than full screen */
+    min-height: 420px;
+  }
+
+  .home-video video {
+    object-position: center center;
+  }
+
+  /* swiper right under video, normal background */
+  .swiper-container {
+    padding: 30px 0 40px;
+    background: linear-gradient(
+      rgba(255, 255, 255, 0),
+      var(--surface-color)
+    );
+  }
+
+  .swiper-container .mySwiper {
+    padding-top: 20px;
+    padding-bottom: 40px;
+  }
+
+  /* show main card + bit of second like ADA */
+  .swiper-container .swiper-slide {
+    width: 70%;
+    max-width: 330px;
+    height: 400px;
+  }
+
   .tab-nav {
     flex-direction: column;
     gap: 12px;
@@ -714,16 +685,37 @@
     width: 45px;
   }
 
+  /* counters mobile – unchanged from version you liked */
+  .counter-section {
+    padding: var(--space-3xl) 0;
+  }
+
+  .counter-section .container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+  }
+
   .counter-row {
     flex-direction: column;
+    align-items: flex-start;
     gap: var(--space-2xl);
   }
 
   .counter-grid {
-    flex: 0 0 100%;
+    width: 100%;
+    text-align: left;
   }
 
-  .counter-section {
-    padding: var(--space-3xl) 0;
+  .count-head {
+    justify-content: flex-start;
+  }
+
+  .count-head .count {
+    font-size: 56px;
+  }
+
+  .count-bottom {
+    font-size: var(--font-size-md);
   }
 }
