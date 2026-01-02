@@ -141,7 +141,6 @@ export default function SchoolsSITE() {
       </section>
 
       {/* PROGRAMS SECTION */}
-      {/* PROGRAMS SECTION */}
       <section id="site-programs" className="site-programs">
         <div className="site-programs__container">
           <div className="site-programs__headline">

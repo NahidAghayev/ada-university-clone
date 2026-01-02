@@ -1,7 +1,7 @@
 import { useParams, NavLink } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
 import image from "../../assets/images/header_it.jpg";
-import "../../styles/SchoolSite.css";
+import "../../styles/GraduateSITE.css";
 
 export default function GraduateSITE() {
   const { id } = useParams();

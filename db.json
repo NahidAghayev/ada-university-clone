@@ -37891,5 +37891,1234 @@
         }
       ]
     }
+  },
+  "schoolSBPrograms": {
+    "SBPrograms": {
+      "undergraduate": [
+        {
+          "id": "business-administration",
+          "level": "Undergraduate",
+          "title": "Bachelor of Business Administration",
+          "url": "https://www.ada.edu.az/en/schools/sb/programs/business-administration",
+          "overview": {
+            "paragraphs": [
+              "Triggered by technological and digital advancements the world of business has never evolved with such rapid pace and unpredictability. These are exciting yet extremely challenging times that call for highly intellectual solution providers with innovative and agile thinking. The Bachelor of Business Administration (BBA) is a four-year program that will graduate young professionals who will be poised not just to pace up but push the boundaries in their professional careers searching for creative ideas as new ways of solution. Foundational and business knowledge, experiential study program, variety of electives and technical enablers will equip our graduates for continuous success in a field that they will choose to build career.",
+              "In addition to majoring in Business Administration, students may choose their free electives and course overloads carefully to get a second career track on any possible undergraduate area offered at ADA University. Second career track improves employability chances of students and allows to diversify student learning outcomes.",
+              "Want to learn more about admission process?",
+              "Contact us: (+99450) 274 95 52",
+              "Useful links:",
+              "Admission eventsApplication processView Brochure"
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "School Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Economics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Mathematics",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "University Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Mathematics",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Data & Computing Skills",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Global Perspectives",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Microeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Macroeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Business Administration & General Management",
+                    "COURSE TITLE": "Foundations in Learning Business",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Business Administration & General Management",
+                    "COURSE TITLE": "Organization & Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Business Administration & General Management",
+                    "COURSE TITLE": "Entrepreneurship & New Business Ventures",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Business Administration & General Management",
+                    "COURSE TITLE": "Business Writing & Communications",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Business Administration & General Management",
+                    "COURSE TITLE": "Fundamentals of International Business",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Business Administration & General Management",
+                    "COURSE TITLE": "Business Policy & Strategy - Capstone",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Accounting & Taxation",
+                    "COURSE TITLE": "Financial Accounting",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Accounting & Taxation",
+                    "COURSE TITLE": "Managerial Accounting",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance & Financial Management Services",
+                    "COURSE TITLE": "Principles of Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance & Financial Management Services",
+                    "COURSE TITLE": "Financial Investments",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance & Financial Management Services",
+                    "COURSE TITLE": "Financial Markets & Institutions",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Marketing",
+                    "COURSE TITLE": "Principles of Marketing",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Marketing",
+                    "COURSE TITLE": "Marketing Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Supply Chain Management",
+                    "COURSE TITLE": "Operations Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "MIS /Decision Sciences",
+                    "COURSE TITLE": "Management Information Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "MIS /Decision Sciences",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "MIS /Decision Sciences",
+                    "COURSE TITLE": "Business Statistics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "MIS /Decision Sciences",
+                    "COURSE TITLE": "Business Statistics: Application",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Legal Professions & Studies",
+                    "COURSE TITLE": "Business Law & Ethics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Law",
+                    "COURSE TITLE": "Business Law",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Accounting & Taxation",
+                    "COURSE TITLE": "Financial Reporting I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Accounting & Taxation",
+                    "COURSE TITLE": "Financial Reporting II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Operations & Supply Chain Management",
+                    "COURSE TITLE": "International Logistics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Operations & Supply Chain Management",
+                    "COURSE TITLE": "Procurement",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Marketing",
+                    "COURSE TITLE": "Digital Marketing",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Marketing",
+                    "COURSE TITLE": "Brand Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Valuation",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Banking",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Business",
+                    "COURSE TITLE": "Business Analytics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Business",
+                    "COURSE TITLE": "Risk Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Human Resource Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Project Management",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": "0"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "Top Skills in 2020",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Career Development",
+                    "COURSE TITLE": "Career Development Skills & Strategies",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "economics",
+          "level": "Undergraduate",
+          "title": "Bachelor of Science in Economics",
+          "url": "https://www.ada.edu.az/en/schools/sb/programs/economics",
+          "overview": {
+            "paragraphs": [
+              "The Bachelor of Science in Economics (BSE) is a four-year undergraduate degree program of theoretical and practical knowledge that attracts top talent to transform them into core manpower of economy. Always social responsibility at heart, these high-impact graduates will commit to solving real-life problems to enhance quality in all aspects of life. Solid theoretical background along with empirical skills acquired and refined throughout various courses and the Capstone project will open exciting career paths from banking to finance and government to private sector. Or they may choose to build up on depth by pursuing advanced studies.",
+              "In addition to majoring in Economics, students may choose their free electives and course overloads carefully to get a second career track on any possible undergraduate area offered at ADA University. Second career track improves employability chances of students and allows to diversify student learning outcomes.",
+              "Want to learn more about admission process?",
+              "Contact us: (+99450) 274 95 52",
+              "Useful links:",
+              "Admission eventsApplication processView Brochure"
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "School Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Economics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Mathematics",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "University Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Data & Computing Skills",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Global Perspectives",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Microeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Macroeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Intermediate Microeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Intermediate Macroeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Econometrics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "International Trade",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Econometrics II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Game Theory",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "International Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Public Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Money, Banking & Financial Markets",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Labor Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Azerbaijani Economy",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Economic Policy Analysis - Capstone",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Financial Accounting",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematical Statistics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematical Statistics II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Linear Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematics for Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Behavioral Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Topics is Macroeconomics: Growth & Development",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Topics in Macroeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Topics in International Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Topics in Applied Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Topics in Applied Economics: Economic Analysis of Law",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Health Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Topics in Microeconomics: Matching & Mechanism Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Topics in Microeconomics: Economics of Education",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": "0"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "Top Skills in 2020",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Career Development",
+                    "COURSE TITLE": "Career Development Skills & Strategies",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "finance",
+          "level": "Undergraduate",
+          "title": "Bachelor of Science in Finance",
+          "url": "https://www.ada.edu.az/en/schools/sb/programs/finance",
+          "overview": {
+            "paragraphs": [
+              "This program provides students with an opportunity to acquire a firm grasp of the financial theory and practice. Students will be able to apply financial analysis to practical issues, such as how individuals and organizations raise money and capital, and how to effectively allocate resources among various investment opportunities.",
+              "The curriculum is designed to equip students with foundational courses in mathematics, economics, and statistics and a broad overview of the main functional areas of business, such as management, operations, and marketing, before delving into the courses that develop students’ understanding of the factors that influence financial decision making and provide with opportunities to develop and implement their critical thinking skills to solve in-depth financial problems.",
+              "Future employment areas:",
+              "Program duration: 4 years",
+              "Program credits: 240 ECTS",
+              "Have questions? Contact us at bachelors@ada.edu.az or +994 51 201 15 11",
+              "Useful links:",
+              "Admission eventsApplication processView Brochure"
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "School Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Economics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Mathematics",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "University Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Data & Computing Skills",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Global Perspectives",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Financial Accounting",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Managerial Accounting",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Financial Reporting I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Microeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "kek",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Macroeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Intermediate Microeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Econometrics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Econometrics II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Principles of Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Financial Investments",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Financial Statement Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Corporate Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Financial Modelling",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "International Finance and Macroeconomy",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Equity Valuation",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "CAPSTONE",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Financial Derivatives",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematical Statistics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematical Statistics II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "International Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Major Core",
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Banking",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Bank Risk Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Banking Regulation",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Fintech",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Real Estate Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Behavioral Finance",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Private Equity",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Financial Reporting II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Auditing",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Taxation",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Intermediate Macroeconomics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Data Science",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "Top Skills in 2020",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Career Development",
+                    "COURSE TITLE": "Career Development Skills & Strategies",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "graduate": [
+        {
+          "id": "mba",
+          "level": "Graduate",
+          "title": "Master of Business Administration",
+          "url": "https://www.ada.edu.az/en/schools/sb/programs/mba",
+          "overview": {
+            "paragraphs": [
+              "The Master of Business Administration is a two-year program accredited by the Accreditation Council for Business Schools and Programs (ACBSP). The program is designed to equip students with the knowledge and skills necessary to succeed as business managers and business leaders. Students will gain expertise in essential subjects such as management, accounting, finance, economics, marketing, operations management, and research methods for business. They will refine their abilities for critical analysis, for self-learning, and for working independently while being thoroughly trained in collaboration and effective communication.",
+              "Graduates of the program will demonstrate a systematic understanding of the nature and context of business on a local and global level. They will critically evaluate the ethical and societal impacts of managerial challenges and develop appropriate solutions. Graduates will thus be prepared to assume managerial and leadership roles in a variety of business organizations and industries.",
+              "The program is delivered in the evenings and on weekends across two academic years, including a summer term between the first and second years. In addition to core courses, students take two elective courses. For their Final Project requirement, students may choose among a Business Plan, a Business Consultancy Project, or an Academic Paper.",
+              "We require minimum three years of work or internship experience in any field after graduation from the bachelor's degree. Graduates with no work or internship experience and students at the last year of their bachelor's degree are not eligible to apply for this program.",
+              "Please check graduate admissions webpage for the admission requirements, application process, and deadlines.",
+              "Annual tuition and fees for the citizens of Azerbaijan is 8500 AZN and for Internationals 10500 AZN.",
+              "Admission events",
+              "School faculty",
+              "Application process"
+            ]
+          },
+          "stats": [
+            {
+              "value": "18",
+              "label": "MBA Class of 2027"
+            },
+            {
+              "value": "56",
+              "label": "Female"
+            },
+            {
+              "value": "29",
+              "label": "Average age"
+            },
+            {
+              "value": "6",
+              "label": "Average work experience"
+            },
+            {
+              "value": "4",
+              "label": "Industries represented"
+            },
+            {
+              "value": "11",
+              "label": "Universities represented"
+            },
+            {
+              "value": "3",
+              "label": "Previous majors"
+            }
+          ],
+          "curriculum": []
+        },
+        {
+          "id": "mba-in-finance",
+          "level": "Graduate",
+          "title": "Master of Business Administration in Finance",
+          "url": "https://www.ada.edu.az/en/schools/sb/programs/mba-in-finance",
+          "overview": {
+            "paragraphs": [
+              "MBA in Finance is a dual-degree program offered by ADA University and MGIMO University. MBA covers essentials of the management discipline during the first year of the study and the specialization in Finance mainly during the second year. It aims to cultivate professionals for top finance positions such as Chief Finance Officers and Finance Managers in a wide range of industries.",
+              "Year 1",
+              "Fall and Spring terms: evening and weekend classes",
+              "Summer term: short-term modules",
+              "Year 2",
+              "Fall term: Online classes and visit to Moscow - combining classes at MGIMO by experienced practitioners in Finance and field visits to top companies.",
+              "Spring term: Final Project - applying learned knowledge and skills on a real company problem.",
+              "We require minimum three years of work or internship experience in any field after graduation from the bachelor's degree. Graduates with no work or internship experience and students at the last year of their bachelor's degree are not eligible to apply for this program.",
+              "Please check graduate admissions webpage for the admission requirements, application process, and deadlines.",
+              "Annual tuition and fees for the citizens of Azerbaijan is 8500 AZN and for Internationals 17000 AZN.",
+              "Admission events",
+              "School faculty",
+              "Application process"
+            ]
+          },
+          "stats": [],
+          "curriculum": []
+        },
+        {
+          "id": "global-management-and-politics-gmap",
+          "level": "Graduate",
+          "title": "Global Management and Politics",
+          "url": "https://www.ada.edu.az/en/schools/sb/programs/global-management-and-politics-gmap",
+          "overview": {
+            "paragraphs": [
+              "Global Management and Politics (GMAP) is a dual-degree master program jointly offered by ADA University and Luiss University. This interdisciplinary program offers students the chance to develop a deep understanding of the relationship between politics, economics, and business on a global scale.",
+              "The first year of the program features management and business-related courses taught in Azerbaijan in the evenings and weekends.",
+              "In the second year Fall semester, students travel to Italy for nine weeks to take credit-bearing courses at Luiss University and to participate in the Made in Italy component, which offers an in-depth exploration of industries where Italian companies maintain global leadership. Traditional lectures are complemented by case studies, company visits, and interactions with business executives.",
+              "The final semester takes place in Azerbaijan and centers on the Made in Azerbaijan component. Students deepen their understanding of the Made in Azerbaijan brand and enhance it through project-based learning, applying insights gained in Italy and working closely with industry and government representatives. During this semester, students also write their master’s thesis.",
+              "The program concludes with a thesis defense in Italy.",
+              "Please check graduate admissions webpage for the admission requirements, application process, and deadlines.",
+              "Admission events",
+              "School faculty",
+              "Application process",
+              "Estimation of the living costs in Italy."
+            ]
+          },
+          "stats": [
+            {
+              "value": "19",
+              "label": "GMAP Class of 2027"
+            },
+            {
+              "value": "74",
+              "label": "Female"
+            },
+            {
+              "value": "26",
+              "label": "Average age"
+            },
+            {
+              "value": "1",
+              "label": "Average work experience"
+            },
+            {
+              "value": "3",
+              "label": "Industries represented"
+            },
+            {
+              "value": "5",
+              "label": "University graduates represented"
+            },
+            {
+              "value": "3",
+              "label": "Previous majors"
+            }
+          ],
+          "curriculum": []
+        },
+        {
+          "id": "human-resource-management-hrm",
+          "level": "Graduate",
+          "title": "Master of Science in Human Resource Management",
+          "url": "https://www.ada.edu.az/en/schools/sb/programs/human-resource-management-hrm",
+          "overview": {
+            "paragraphs": [
+              "Master of Science in Human Resource Management is a two-year program, designed by ADA University faculty in collaboration with industry experts in human resource management, including members of the CHRO club, to cater to the needs of professionals at various career stages, including those entering the field and experienced professionals in human resource management.It prepares specialists who can assess the needs of the organization's human resources, and competencies of organizations and find appropriate ways to direct the ability of employees to promote the growth of intellectual capital of organizations and increase the added value created by the organization. It provides students with an opportunity to get acquainted with the most relevant HR theory and practice, to acquire technical and data management skills as well as to improve their interpersonal skills in a balanced manner. The program meets the needs of the modern labor market, as there is a high demand for HRM professionals who know how to work in international teams while considering the specifics and the context of the local market.",
+              "The program is taught in the evenings and weekends throughout 5 semesters, including one Summer term.",
+              "Please check graduate admissions webpage for the admission requirements, application process, and deadlines.",
+              "Annual tuition and fees for the citizens of Azerbaijan is 8500 AZN and for Internationals 10500 AZN.",
+              "Admission events",
+              "School faculty",
+              "Application process"
+            ]
+          },
+          "stats": [
+            {
+              "value": "27",
+              "label": "HRM Class of 2027"
+            },
+            {
+              "value": "81",
+              "label": "Female"
+            },
+            {
+              "value": "25",
+              "label": "Average age"
+            },
+            {
+              "value": "2",
+              "label": "Average work experience"
+            },
+            {
+              "value": "5",
+              "label": "Industries represented"
+            },
+            {
+              "value": "9",
+              "label": "University graduates represented"
+            },
+            {
+              "value": "2",
+              "label": "Previous majors"
+            }
+          ],
+          "curriculum": []
+        }
+      ]
+    }
   }
 }
