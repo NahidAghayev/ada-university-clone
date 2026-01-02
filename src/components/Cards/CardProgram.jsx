@@ -1,3 +1,4 @@
+import { NavLink } from "react-router-dom";
 import "../../styles/cards/CardProgram.css";
 
 export default function CardProgram({ program }) {
@@ -10,10 +11,14 @@ export default function CardProgram({ program }) {
       <h4 className="card-program__title">{program.level}</h4>
 
       {program.programs.map((p, idx) => (
-        <a key={idx} href={p.link} className="card-program__link">
+        <NavLink
+          key={idx}
+          to={`/schools/site/programs/undergraduate/${p.id}`}
+          className="card-program__link"
+        >
           {p.name}
           <i className="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        </a>
+        </NavLink>
       ))}
     </div>
   );

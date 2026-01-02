@@ -13,6 +13,7 @@ import Undergraduate from "./pages//Programs/Undergraduate";
 import Graduate from "./pages/Programs/Graduate";
 import Header from "./components/Header";
 import NotFound from "./pages/NotFound";
+import UndergraduateSITE from "./pages/Schools/UndergraduateSITE";
 
 // Admin imports
 import AdminLogin from "./admin/pages/Login";
@@ -22,7 +23,6 @@ import ManageNews from "./admin/pages/ManageNews";
 import ManageEvents from "./admin/pages/ManageEvents";
 import ProtectedRoute from "./admin/components/ProtectedRoute";
 import { AuthProvider } from "./admin/contexts/AuthContext";
-
 
 function App() {
   const location = useLocation();
@@ -50,6 +50,10 @@ function App() {
           <Route path="/schools/sb" element={<SchoolSB />} />
           <Route path="/programs/undergraduate" element={<Undergraduate />} />
           <Route path="/programs/graduate" element={<Graduate />} />
+          <Route
+            path="/schools/site/programs/undergraduate/:id"
+            element={<UndergraduateSITE />}
+          />
 
           {/* Admin Login (Public) */}
           <Route path="/admin/login" element={<AdminLogin />} />
@@ -67,10 +71,9 @@ function App() {
             <Route path="news" element={<ManageNews />} />
             <Route path="events" element={<ManageEvents />} />
           </Route>
-          
-          {/* 404 Route - must be last */}        
-          <Route path="*" element={<NotFound />} />
 
+          {/* 404 Route - must be last */}
+          <Route path="*" element={<NotFound />} />
         </Routes>
 
         {!isAdminRoute && <Footer />}

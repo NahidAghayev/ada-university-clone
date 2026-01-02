@@ -36220,5 +36220,1544 @@
       "name": "Admin User",
       "role": "admin"
     }
-  ]
+  ],
+  "schoolSITEPrograms": {
+    "SITEPrograms": {
+      "undergraduate": [
+        {
+          "id": "computer-science",
+          "level": "Undergraduate",
+          "title": "Bachelor of Science in Computer Science",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/computer-science",
+          "overview": {
+            "paragraphs": [
+              "Bachelor of Science in Computer Science (BSCS) is a four-year program that provides skills and knowledge in the conceptual foundations of computer science and complex software and hardware systems. Through rigorous and experiential learning which is closely integrated with industry, we graduate complex problem solvers. Skilled at programming languages, complex algorithms and operating systems, our graduates become high value workforce ready to deliver innovative solutions to real-life problems. They may also pursue their academic passions to advance their studies in more specific areas. Teamwork, enhanced communication, social responsibility and ethics are at the heart of this program.",
+              "In addition to majoring in Computer Science, students may choose their free electives and course overloads carefully to get a second career track on any possible undergraduate area offered at ADA University. Second career track improves employability chances of students and allows to diversify student learning outcomes.",
+              "Want to learn more about admission process?",
+              "Contact us: (+99450) 274 95 51",
+              "Useful links:",
+              "Admission eventsApplication processView Brochure"
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "School Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Fundamentals of Information Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Calculus",
+                    "COURSE TITLE": "Calculus I/Fundamentals of Physics for BSEEE",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "University Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Data & Computing Skills",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Global Perspectives",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Principles I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Principles of Information Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Principles II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Data Structures & Algorithms",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Computer Networks",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Computer Organization & Architecture",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Software Engineering",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Theory of Computation",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Principles of Operating Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Database Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Senior Design Project I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Computer Graphics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Senior Design Project II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Object Oriented Analysis & Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Discrete Structures",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Linear Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Probability & Statistics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I Lab",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Digital Logic Design",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Software Design & Patterns",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Artificial Intelligence",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Machine Learning",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Game Development Fundamentals",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Languages Theory",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Data Mining",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Principles of Distributed Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Cryptography & Network Security",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": "0"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "Top Skills in 2020",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Career Development",
+                    "COURSE TITLE": "Career Development Skills & Strategies",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "computer-engineering",
+          "level": "Undergraduate",
+          "title": "Bachelor of Science in Computer Engineering",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/computer-engineering",
+          "overview": {
+            "paragraphs": [
+              "Bachelor of Science in Computer Engineering (BSCE) is a four-year program focusing on design and engineering of computing systems from digital circuits to large distributed networks. In a stimulating learning environment complemented with real-world case projects our students will develop proficiency in electronic devices, microcontrollers, sensors, and telecommunication networks. Upon graduation these professionals will deliver integrated solutions by employing cutting-edge technological innovations and digital advancements. Educated in power of communication, collaboration and ethics and prepared for an indispensable career of our days, our high-impact graduates will thrive in job market.",
+              "In addition to majoring in Computer Engineering, students may choose their free electives and course overloads carefully to get a second career track on any possible undergraduate area offered at ADA University. Second career track improves employability chances of students and allows to diversify student learning outcomes.",
+              "Want to learn more about admission process?",
+              "Contact us: (+99450) 274 95 51",
+              "Useful links:",
+              "Admission eventsApplication processView Brochure"
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "School Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Economics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Mathematics",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "University Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Data & Computing Skills",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Global Perspectives",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Principles I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Principles II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Computer Organization & Architecture",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Computer Networks",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Senior Design Project I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Senior Design Project II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Embedded Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Principles of Information Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Discrete Structures",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Linear Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Probability & Statistics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I Lab",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics II Lab",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "General Chemistry Lab",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I Lab",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Digital Logic Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Electric Circuits Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Introduction to Electronics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Introduction to Embedded Systems",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Mobile Robotics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Microprocessor Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Microcontrollers: Interface & Programming",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Signal Processing",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Engineering",
+                    "COURSE TITLE": "Control Engineering",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": "0"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "Top Skills in 2020",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Career Development",
+                    "COURSE TITLE": "Career Development Skills & Strategies",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "information-technology",
+          "level": "Undergraduate",
+          "title": "Bachelor of Science in Information Technology",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/information-technology",
+          "overview": {
+            "paragraphs": [
+              "Bachelor of Science in Information Technology (BSIT) program provides students with a solid foundation in information technology (IT) theory and practice with emphasis on developing IT solutions. Combined with the math and science foundations, the program covers wide range of areas including computer architecture, web and mobile technologies, systems analysis and design, IT project management, and cyber-security fundamentals. Equipped with theoretical knowledge and hands-on experience, upon graduation our high-impact graduates will be ready to deliver data driven solutions which will challenge traditional ways of organizational behavior.",
+              "In addition to majoring in Information Technology, students may choose their free electives and course overloads carefully to get a second career track on any possible undergraduate area offered at ADA University. Second career track improves employability chances of students and allows to diversify student learning outcomes.",
+              "Want to learn more about admission process?",
+              "Contact us: (+99450) 274 95 51",
+              "Useful links:",
+              "Admission eventsApplication processView Brochure"
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "School Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Principles of Economics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "School Core",
+                    "DISCIPLINE": "Mathematics",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "University Core",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Data & Computing Skills",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Global Perspectives",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Humanities",
+                    "COURSE TITLE": "Azerbaijani Studies:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Heritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "University Core",
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Linear Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I Lab",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Principles I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Principles II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Discrete Structures",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "IT Systems: Hardware & Software",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Probability & Statistics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Data Structures & Algorithms",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Database System",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Computer Networks",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "System Analysis & Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Web & Mobile I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Web & Mobile II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Cyber Security Fundamentals",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "IT Project Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Business Process Modeling for IT Solutions",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Production & Operations Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "Senior Design Project I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "Senior Design Project I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Software Engineering",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Object Oriented Analysis & Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Artificial Intelligence",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Sofware Design & Patterns",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to FPGA Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Foundations of Mobile & Ubiquitous Computing",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Principles of Distributed Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Advanced Computer Networks",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Cyrptography & Network Security",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Advanced Database Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Big Data Analytics",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": "0"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Career Development",
+                    "COURSE TITLE": "Career Development Skills & Strategies",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mathematics",
+          "level": "Undergraduate",
+          "title": "Bachelor of Science in Mathematics",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/mathematics",
+          "overview": {
+            "paragraphs": [
+              "Student receives a rigorous mathematical background that includes the classical topics of mathematical analysis, theory of functions of real and complex variables, algebra, topology, differential geometry, functional analysis, probability and statistics, differential equations, numerical analysis, optimization theory, and other classical areas of mathematics. Choosing career track, you will be able to work not only as a math researcher, but also as a software developer in a variety of areas of IT applications, data analysts, and teachers in educational institutions. The market demand for all directions listed constantly grows.",
+              "Program duration: 4 years",
+              "Program credits: 242 ECTS",
+              "Have questions? Contact us at bachelors@ada.edu.az or +994 51 274 95 51",
+              "Useful links:",
+              "Admission eventsApplication processView Brochure"
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "School Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Principles of Information Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "University Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Social Sciences",
+                    "COURSE TITLE": "Azerbaijani Studies I:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Herritage of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Pre-Calculus",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "Social Sciences",
+                    "COURSE TITLE": "Azerbaijani Studies II:History of AzerbaijanLiterature of AzerbaijanAzerbaijani StudiesArchitectural Herritage of Azerbaijan",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "Professional Development",
+                    "COURSE TITLE": "Data & Computing Skills",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "Social Sciences",
+                    "COURSE TITLE": "Global Perspectives",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "Writing & Information Literacy",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": ""
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Calculus II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Discrete Structures",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I Lab",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Programming Principles I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Abstract Algebra I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Introduction to Topology",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Linear Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Introduction to Real Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Abstract Algebra II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Ordinary Differential Equations",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Probability & Statistics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Complex Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Introduction to Number Theory",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Partial Differential Equations",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Combinatorial Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Differential Geometry & Topology",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Functional Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Senior Design Project",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Numerical Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Optimization Methods",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Applied Linear Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Combinatorial Optimization",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Discrete Geometry",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Foundations of Geometry",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Introduction to Homological Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Linear Differential Operators",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematical Foundations of Data Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematical Modelling",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Number Fields",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Stochastic Optimization",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Introduction to Algebraic Topology",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Mathematical Foundations of Cryptography",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Internship",
+                    "COURSE TITLE": "Career Development Skills & Strategies or Pre-Practicum in Teaching",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "electrical-and-electronics-engineering",
+          "level": "Undergraduate",
+          "title": "",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/electrical-and-electronics-engineering",
+          "overview": {
+            "paragraphs": [
+              "ADA University, in partnership with Politecnico di Torino in Italy, offers a dual-degree undergraduate program in Electrical and Electronics Engineering. Admitted students have the unique opportunity to study one semester at Politecnico di Torino, Italy, and earn upon successful graduation two bachelor’s degrees from both ADA University and Politecnico di Torino. By following this dual-path approach, students gain interdisciplinary expertise, enhance their employability, and secure a competitive edge in both local and international job markets. The program curriculum was created to equip graduates to be in-demand labor market professionals. Students who enroll will get hands-on technical skills in ADA University's high-tech laboratories. Taking into account recent technical and economic advancements in this industry, this program will provide secure and long-term employment prospects.",
+              "Note: All students admitted to the dual degree program are required to take an Internal exam and meet the minimum passing criteria. The exam consists of 42 questions to be completed within 90 minutes. The questions are divided into four sections, each focusing on a different discipline, with the following structure:",
+              "Students have 1 hour and a half to answer 42 questions.",
+              "Questions are divided into 4 sections covering 4 different disciplines. The number of questions and the time limits are organized as follows:",
+              "16 Mathematics questions - 36 minutes",
+              "10 Reading comprehension and logical reasoning questions - 20 minutes",
+              "10 Physics questions - 22 minutes",
+              "6 Basic technical knowledge questions – 12 minutes",
+              "Each question has 5 possible answers (marked with letters A,B,C,D,E), only one of which is correct.",
+              "The score is based on the following criteria:",
+              "+1 point for each correct answer",
+              "-0.25 points for each incorrect answer",
+              "0 points for unanswered questions",
+              "The exam ensures that only students who meet the program's rigor are accepted, maintaining high academic standards. The minimum passing score will be determined by the faculty."
+            ]
+          },
+          "curriculum": [
+            {
+              "category": "General Education",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Calculus I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Writing & Information Literacy I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Introduction to Environmental Science",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Public Speaking & Persuasion",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Civilizations & Cultures or Azerbaijani Studies",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Fundamentals of Philosophy or Perspectives on Ethics & Values",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "History of Azerbaijan or Literature of Azerbaijan",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Introduction to Sociology or Introduction to Social Psychology",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "General Education",
+                    "COURSE TITLE": "Writing & Information Literacy II",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Principles of Information Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Linear Algebra",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Statistics",
+                    "COURSE TITLE": "Calculus II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Chemistry",
+                    "COURSE TITLE": "General Chemistry",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Chemistry",
+                    "COURSE TITLE": "General Chemistry Lab",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Natural Sciences",
+                    "COURSE TITLE": "Physics I Lab",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Statistics",
+                    "COURSE TITLE": "Ordinary Differential Equations",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Electric Circuit Analysis",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computer & Information Sciences",
+                    "COURSE TITLE": "Data Structures & Algorithms",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Physics",
+                    "COURSE TITLE": "Physics II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Physics",
+                    "COURSE TITLE": "Physics II Lab",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Electric Circuits Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Introduction to Electronics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Applied Electronics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Computer Networks",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Control Engineering",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Digital Transmission",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Electromagnetic Waves & Antennas",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computer & Information Sciences",
+                    "COURSE TITLE": "Introduction to Embedded Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Senior Design Project I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Senior Design Project II",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Electronic Design Optimization",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Testing & Certification -\"Instrumentation\" (P/F)",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Digital Logic Design",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Electronic Measurements",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Applied Signal Processing laboratory",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Electronic Systems Engineering",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Mobile Robotics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computer & Information Sciences",
+                    "COURSE TITLE": "Computer Organization & Architecture",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computer & Information Sciences",
+                    "COURSE TITLE": "Principles of Operating Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Microprocessor Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Computer Engineering",
+                    "COURSE TITLE": "Signal Processing",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Technical Elective",
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Guiding Electromagnetic Systems",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Functional Enabler",
+              "table": {
+                "headers": [
+                  "AREA OF STUDY",
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "My ADA",
+                    "ECTS": "0"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Leadership & Communication",
+                    "COURSE TITLE": "Top Skills in 2020",
+                    "ECTS": "6"
+                  },
+                  {
+                    "AREA OF STUDY": "Functional Enabler",
+                    "DISCIPLINE": "Career Development",
+                    "COURSE TITLE": "Career Development Skills & Strategies",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
 }

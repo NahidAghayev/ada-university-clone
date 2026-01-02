@@ -180,7 +180,8 @@
 }
 
 .site-stats-item {
-    flex: 1 1 calc(33.333% - 50px); /* 3 items: (75px * 2) / 3 = 50px */
+    flex: 1 1 calc(33.333% - 50px);
+    /* 3 items: (75px * 2) / 3 = 50px */
     min-width: 280px;
     text-align: left;
     position: relative;
@@ -283,7 +284,7 @@
     font-size: var(--font-size-5xl);
     font-weight: var(--font-weight-bold);
     line-height: 120%;
-    color: #ffffff;
+    color: var(--caspian-blue);
 }
 
 /* DESKTOP / DEFAULT: 2 program cards side-by-side */
@@ -296,7 +297,7 @@
     width: 100%;
 }
 
-.site-programs__items > * {
+.site-programs__items>* {
     flex: 1 1 0;
 }
 
@@ -489,13 +490,15 @@
 
 /* ========= TABLET LAYOUT (768px - 1024px) ========= */
 @media (min-width: 768px) and (max-width: 1024px) {
+
     /* Stats: 2 items per row */
     .site-stats-list {
         gap: 50px;
     }
 
     .site-stats-list .site-stats-item {
-        flex: 1 1 calc(50% - 25px); /* 2 items: (50px * 1) / 2 = 25px */
+        flex: 1 1 calc(50% - 25px);
+        /* 2 items: (50px * 1) / 2 = 25px */
     }
 
     /* Faculty & Staff: 2 cards per row */
@@ -513,6 +516,7 @@
 
 /* ========= MOBILE LAYOUT (< 768px) ========= */
 @media (max-width: 767px) {
+
     /* Stats: stack vertically, full width */
     .site-stats-list {
         flex-direction: column;
@@ -531,7 +535,7 @@
         align-items: stretch;
     }
 
-    .site-programs__items > * {
+    .site-programs__items>* {
         width: 100%;
         max-width: 100%;
     }
@@ -544,8 +548,8 @@
         margin: 0;
     }
 
-    .site-faculty__row > *:not(.site-faculty__header),
-    .site-staff__row > *:not(.site-staff__header) {
+    .site-faculty__row>*:not(.site-faculty__header),
+    .site-staff__row>*:not(.site-staff__header) {
         width: 100%;
         max-width: 480px;
     }
