@@ -14,6 +14,7 @@ import Graduate from "./pages/Programs/Graduate";
 import Header from "./components/Header";
 import NotFound from "./pages/NotFound";
 import UndergraduateSITE from "./pages/Schools/UndergraduateSITE";
+import GraduateSITE from "./pages/Schools/GraduateSITE";
 
 // Admin imports
 import AdminLogin from "./admin/pages/Login";
@@ -53,6 +54,10 @@ function App() {
           <Route
             path="/schools/site/programs/undergraduate/:id"
             element={<UndergraduateSITE />}
+          />
+          <Route
+            path="/schools/site/programs/graduate/:id"
+            element={<GraduateSITE />}
           />
 
           {/* Admin Login (Public) */}

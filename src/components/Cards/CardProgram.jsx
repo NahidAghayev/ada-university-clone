@@ -13,7 +13,7 @@ export default function CardProgram({ program }) {
       {program.programs.map((p, idx) => (
         <NavLink
           key={idx}
-          to={`/schools/site/programs/undergraduate/${p.id}`}
+          to={`/schools/site/programs/${program.level.toLowerCase()}/${p.id}`}
           className="card-program__link"
         >
           {p.name}

@@ -37757,6 +37757,138 @@
             }
           ]
         }
+      ],
+      "graduate": [
+        {
+          "id": "computer-science-and-data-analytics",
+          "level": "Graduate",
+          "title": "Master of Science in Computer Science and Data Analytics",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/computer-science-and-data-analytics",
+          "overview": {
+            "paragraphs": [
+              "The Master of Science in Computer Science and Data Analytics (MSCS/DA) is a joint program offered by ADA University and George Washington University (GWU). Designed for aspiring data professionals, the program combines advanced technical training with research experience, preparing graduates for careers in both industry and academia.",
+              "The program spans five semesters: three semesters are completed at ADA University in Baku, and two semesters at GWU in Washington, D.C. While at GWU, students have access to state-of-the-art laboratories and research centers, gaining hands-on experience in real-world projects. The program concludes with a master’s thesis, enabling students to explore a research or professional topic in depth."
+            ]
+          },
+          "stats": [
+            {
+              "value": "17",
+              "label": "MSCS/DA Class of 2025"
+            },
+            {
+              "value": "24",
+              "label": "Female"
+            },
+            {
+              "value": "53",
+              "label": "Employed"
+            },
+            {
+              "value": "22",
+              "label": "Avarage Age"
+            },
+            {
+              "value": "5",
+              "label": "Universities Represented"
+            },
+            {
+              "value": "4",
+              "label": "Previous Majors"
+            },
+            {
+              "value": "82",
+              "label": "Fresh Graduates"
+            }
+          ]
+        },
+        {
+          "id": "electrical-and-power-engineering",
+          "level": "Graduate",
+          "title": "Master of Science in Electrical and Power Engineering",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/electrical-and-power-engineering",
+          "overview": {
+            "paragraphs": [
+              "The Master of Science in Electrical and Power Engineering (MSEE/PE) is a dual degree program jointly offered by ADA University in Baku, Azerbaijan, and The George Washington University (GWU) in Washington, D.C.",
+              "This two-year program equips students with advanced knowledge in modern electrical and power engineering, emphasizing renewable energy, smart grids, and sustainable power systems. It is designed for both recent engineering graduates and industry professionals seeking to deepen their technical and research expertise in the power sector.",
+              "Throughout the program, students develop a comprehensive understanding of the entire electric power value chain—from generation and transmission to distribution and energy markets—while gaining strong analytical and problem-solving skills for real-world challenges.",
+              "The program spans five semesters: four semesters are completed at ADA University in Baku, and one semester at GWU in Washington, D.C. While at GWU, students have access to state-of-the-art laboratories and research centers, gaining hands-on experience in real-world projects",
+              "The final semester includes a research-driven master’s thesis focused on emerging topics in power and electrical engineering."
+            ]
+          },
+          "stats": [
+            {
+              "value": "15",
+              "label": "MSEE/PE Class of 2025"
+            },
+            {
+              "value": "7",
+              "label": "Female"
+            },
+            {
+              "value": "53",
+              "label": "Employed"
+            },
+            {
+              "value": "25",
+              "label": "Average Age"
+            },
+            {
+              "value": "6",
+              "label": "Universities Represented"
+            },
+            {
+              "value": "7",
+              "label": "Previous Majors"
+            },
+            {
+              "value": "67",
+              "label": "Fresh Graduates"
+            }
+          ]
+        },
+        {
+          "id": "computer-engineering-and-high-performance-computing",
+          "level": "Graduate",
+          "title": "Master of Science in Computer Engineering and High Performance Computing",
+          "url": "https://www.ada.edu.az/en/schools/site/programs/computer-engineering-and-high-performance-computing",
+          "overview": {
+            "paragraphs": [
+              "The Master of Science in Computer Engineering and High-Performance Computing (MSCE/HPC) is a joint program offered by ADA University and George Washington University (GWU).",
+              "Designed for students aspiring to become leaders in high-performance computing, cloud systems, and big data analytics, the program provides an advanced curriculum that blends computing theory with hands-on research and innovation. The program covers a wide range of cutting-edge topics, including parallel computer architectures, cloud computing, big data, and machine learning, and prepares graduates for advanced roles in engineering, research, and academia.",
+              "The program spans five semesters: three semesters are completed at ADA University in Baku, and two semesters at GWU in Washington, D.C. At GWU, students benefit from access to state-of-the-art research laboratories and high-performance computing facilities, working under the joint supervision of ADA and GW faculty on a research project or master’s thesis that builds a strong foundation for doctoral study or R&D careers."
+            ]
+          },
+          "stats": [
+            {
+              "value": "12",
+              "label": "MSCE/HPC CLASS OF 2025"
+            },
+            {
+              "value": "42",
+              "label": "Female"
+            },
+            {
+              "value": "50",
+              "label": "Employed"
+            },
+            {
+              "value": "22",
+              "label": "Avarage Age"
+            },
+            {
+              "value": "5",
+              "label": "Universities Represented"
+            },
+            {
+              "value": "4",
+              "label": "Previous Majors"
+            },
+            {
+              "value": "83",
+              "label": "Fresh Graduates"
+            }
+          ]
+        }
       ]
     }
   }

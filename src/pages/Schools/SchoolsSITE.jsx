@@ -141,6 +141,7 @@ export default function SchoolsSITE() {
       </section>
 
       {/* PROGRAMS SECTION */}
+      {/* PROGRAMS SECTION */}
       <section id="site-programs" className="site-programs">
         <div className="site-programs__container">
           <div className="site-programs__headline">
@@ -149,15 +150,20 @@ export default function SchoolsSITE() {
 
           <div className="site-programs__items">
             {schoolSITE.programs.slice(0, 2).map((program, idx) => {
-              // Add `id` to each subprogram using the same index
+              // Add `id` to each subprogram depending on level
               const programWithId = {
                 ...program,
                 programs: program.programs.map((p, pIdx) => {
-                  const found =
-                    sitePrograms?.SITEPrograms?.undergraduate?.[pIdx];
+                  let found;
+                  if (program.level.toLowerCase() === "undergraduate") {
+                    found = sitePrograms?.SITEPrograms?.undergraduate?.[pIdx];
+                  } else if (program.level.toLowerCase() === "graduate") {
+                    found = sitePrograms?.SITEPrograms?.graduate?.[pIdx];
+                  }
+
                   return {
                     ...p,
-                    id: found?.id || pIdx.toString(), // fallback id if not found
+                    id: found?.id || pIdx.toString(),
                   };
                 }),
               };
