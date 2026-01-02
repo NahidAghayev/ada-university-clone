@@ -1,3 +1,4 @@
+/* src/styles/Graduate.css */
 /* Scoped styles for the Graduate page (Programs -> Graduate) */
 
 .graduate-page-container {
@@ -130,7 +131,7 @@
 
 .graduate-sidebar {
   position: sticky;
-  top: 95px; /* navbar height + spacing */
+  top: 95px;
   align-self: start;
   border: 1px solid var(--border-color);
   background: var(--bg-color);
@@ -145,10 +146,6 @@
   margin: 0;
 }
 
-.graduate-sidebar li {
-  margin: 0;
-}
-
 .graduate-sidebar a {
   display: block;
   padding: 10px 12px;
@@ -158,8 +155,7 @@
   line-height: var(--line-height-base);
   border-left: 3px solid transparent;
   border-radius: var(--radius-sm);
-  transition: background-color var(--transition-fast),
-    border-color var(--transition-fast);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .graduate-sidebar a:hover {
@@ -177,7 +173,7 @@
 }
 
 .graduate-section {
-  scroll-margin-top: 110px; /* keep anchors visible under navbar */
+  scroll-margin-top: 110px;
 }
 
 .graduate-section + .graduate-section {
@@ -222,42 +218,91 @@
   text-decoration: underline;
 }
 
-/* ====================== Programs Table ====================== */
-.graduate-table-wrapper {
+/* ====================== Programs Matrix Table ====================== */
+.graduate-programs-matrix-wrapper {
   width: 100%;
-  overflow-x: auto;
-  margin-top: var(--space-md);
-  margin-bottom: var(--space-md);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+
+  margin-top: 18px;
+  margin-bottom: 18px;
+
+  border: 2px solid #2f667a;
+  border-radius: 3px;
+  background: #fff;
+
+  max-height: 420px;
 }
 
-.graduate-table {
+.graduate-programs-matrix {
   width: 100%;
-  border-collapse: collapse;
-  min-width: 640px;
-  background: var(--bg-color);
+  min-width: 1100px;
+  border-collapse: separate;
+  border-spacing: 0;
 }
 
-.graduate-table th,
-.graduate-table td {
-  border-bottom: 1px solid var(--border-color);
-  padding: 12px 14px;
+.graduate-programs-matrix th,
+.graduate-programs-matrix td {
+  padding: 12px 16px;
   text-align: left;
   vertical-align: top;
+  font-size: 13px;
 }
 
-.graduate-table th {
-  background: var(--surface-accent);
-  color: var(--text-color);
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-semibold);
+.graduate-programs-matrix thead th {
+  border: 0 !important;
+}
+
+.graduate-programs-matrix thead .programs-super-header th {
+  background: #2f667a;
+  color: #ffffff;
   text-transform: uppercase;
-  letter-spacing: 0.3px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-align: center;
+
+  height: 44px;
+  line-height: 44px;
+  padding: 0 16px;
+
+  position: sticky;
+  top: 0;
+  z-index: 6;
 }
 
-.graduate-table td {
-  font-size: var(--font-size-base);
+.graduate-programs-matrix thead .programs-column-header th {
+  background: #4f7f91;
+  color: #ffffff;
+  font-weight: 700;
+
+  height: 52px;
+  padding: 0 14px;
+  vertical-align: middle;
+
+  position: sticky;
+  top: 44px;
+  z-index: 5;
+}
+
+.graduate-programs-matrix tbody td {
+  border: 1px solid #e5e5e5;
+  background: #ffffff;
+  color: #2a2a2a;
+}
+
+.graduate-programs-matrix tbody a {
+  color: #2f667a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.graduate-programs-matrix tbody a:hover {
+  text-decoration: underline;
+}
+
+.cell-empty {
+  display: inline-block;
+  width: 100%;
 }
 
 /* ====================== Video ====================== */
@@ -279,6 +324,156 @@
   display: block;
 }
 
+/* ====================== Mobile Submenu (same as Undergraduate) ====================== */
+.graduate-mobile-submenu {
+  display: none;
+}
+
+:root {
+  --mobile-navbar-safe-top: 72px; /* adjust if your navbar height differs */
+}
+
+.graduate-mobile-submenu-handle {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 300; /* keep under navbar overlay */
+
+  height: 130px;
+  width: 46px;
+
+  border: 1px solid #d9d9d9;
+  border-left: 0;
+  background: #ffffff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+
+  border-radius: 0 10px 10px 0;
+  padding: 10px 6px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: transform 240ms ease;
+}
+
+/* Move handle with drawer */
+.graduate-mobile-submenu-handle.open {
+  transform: translateY(-50%) translateX(min(320px, 82vw));
+}
+
+/* Dots right of "Sub menu" */
+.submenu-handle-inner {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.submenu-handle-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2a2a2a;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.submenu-handle-dots {
+  font-size: 16px;
+  color: #444;
+  line-height: 1;
+}
+
+/* Backdrop starts below navbar so navbar isn't blocked */
+.graduate-mobile-submenu-backdrop {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: var(--mobile-navbar-safe-top);
+  bottom: 0;
+
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 250;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.graduate-mobile-submenu-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Drawer starts below navbar so header is visible */
+.graduate-mobile-submenu-drawer {
+  position: fixed;
+  left: 0;
+  top: var(--mobile-navbar-safe-top);
+  height: calc(100vh - var(--mobile-navbar-safe-top));
+  width: min(320px, 82vw);
+
+  background: #fff;
+  z-index: 280;
+
+  border-right: 1px solid #e5e5e5;
+  box-shadow: 10px 0 24px rgba(0, 0, 0, 0.12);
+
+  transform: translateX(-105%);
+  transition: transform 240ms ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.graduate-mobile-submenu-drawer.open {
+  transform: translateX(0);
+}
+
+/* "On this page" header + line (NO X) */
+.drawer-header {
+  height: 56px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #ffffff;
+  border-bottom: 1px solid #e9ecef;
+
+  font-weight: 700;
+  font-size: 16px;
+  color: #2a2a2a;
+  flex: 0 0 auto;
+}
+
+.drawer-list {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+  overflow: auto;
+  flex: 1 1 auto;
+}
+
+.drawer-list li {
+  margin: 0;
+}
+
+.drawer-list a {
+  display: block;
+  padding: 10px 12px;
+  color: #2a2a2a;
+  text-decoration: none;
+  border-radius: 8px;
+  border-left: 3px solid transparent;
+}
+
+.drawer-list a:hover {
+  background: #f5f7f8;
+  border-left-color: var(--pomegranate);
+}
+
 /* ====================== Responsive ====================== */
 @media (max-width: 992px) {
   .graduate-layout {
@@ -286,10 +481,57 @@
   }
 
   .graduate-sidebar {
+    display: none;
     position: static;
+  }
+
+  .graduate-mobile-submenu {
+    display: block;
   }
 
   .graduate-page-heading {
     height: 360px;
+  }
+
+  /* Move handle a bit lower so it doesn't touch navbar area */
+  .graduate-mobile-submenu-handle {
+    top: calc(50% + 36px);
+  }
+
+  /* Mobile-friendly programs table */
+  .graduate-programs-matrix-wrapper {
+    max-height: 360px;
+    border-width: 1px;
+    margin-left: -12px;
+    margin-right: -12px;
+    border-radius: 2px;
+  }
+
+  .graduate-programs-matrix {
+    min-width: 820px;
+  }
+
+  .graduate-programs-matrix th,
+  .graduate-programs-matrix td {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .graduate-programs-matrix thead .programs-super-header th {
+    height: 38px;
+    line-height: 38px;
+    padding: 0 10px;
+    font-size: 13px;
+  }
+
+  .graduate-programs-matrix thead .programs-column-header th {
+    height: 46px;
+    padding: 0 10px;
+    font-size: 12px;
+    top: 38px;
+  }
+
+  .graduate-mobile-submenu-handle.open {
+    transform: translateY(-50%) translateX(min(320px, 82vw));
   }
 }
