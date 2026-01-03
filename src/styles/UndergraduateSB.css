@@ -1,0 +1,172 @@
+/* UndergraduateSB.css
+   Same accordion + table look as UndergraduateSITE.css,
+   but using the SB classnames (sb-*) */
+
+:root {
+  --ug-text: #1f2a37;
+  --ug-muted: #6b7280;
+
+  --ug-blue: #2f6f86;          /* closed accordion text */
+  --ug-blue-dark: #2f6577;     /* table top header bar */
+  --ug-red: #b33a3a;           /* opened accordion text */
+
+  --ug-border: #c9d3dc;
+  --ug-border-dark: #2f6577;
+  --ug-head-bg: #f2f3f5;
+  --ug-row-border: #b9c4ce;
+}
+
+/* ---- Curriculum section layout ---- */
+.sb-curriculum {
+  padding: 60px 0;
+  background: #fff;
+}
+
+.sb-curriculum-container {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+.sb-curriculum-headline {
+  margin-bottom: 28px;
+}
+
+.sb-curriculum-title {
+  font-size: clamp(34px, 4vw, 54px);
+  line-height: 1.05;
+  font-weight: 800;
+  color: var(--ug-blue);
+  letter-spacing: -0.02em;
+}
+
+/* ---- Accordion ---- */
+.sb-curriculum-accordion {
+  margin-top: 10px;
+}
+
+.sb-accordion-item {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* remove default triangle marker */
+.sb-accordion-item > summary {
+  list-style: none;
+}
+.sb-accordion-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.sb-accordion-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 0;
+  cursor: pointer;
+  user-select: none;
+
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ug-blue);
+}
+
+/* Chevron */
+.sb-accordion-title::before {
+  content: "›";
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+  line-height: 1;
+  transform: translateY(-1px);
+  color: currentColor;
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+/* Open state: red text + rotated chevron */
+.sb-accordion-item[open] > .sb-accordion-title {
+  color: var(--ug-red);
+}
+.sb-accordion-item[open] > .sb-accordion-title::before {
+  transform: rotate(90deg) translateY(-1px);
+}
+
+/* Accordion content spacing */
+.sb-accordion-content {
+  padding: 8px 0 26px 0;
+}
+
+/* ---- Table ---- */
+.sb-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 3px;
+}
+
+.sb-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+
+  border: 2px solid var(--ug-border-dark);
+  border-radius: 3px;
+  background: #fff;
+}
+
+/* Column headers row (your SB markup only has 1 THEAD row) */
+.sb-table thead th {
+  background: var(--ug-head-bg);
+  color: #111827;
+
+  text-align: left;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--ug-row-border);
+  border-right: 1px solid var(--ug-row-border);
+}
+
+.sb-table thead th:last-child {
+  border-right: 0;
+}
+
+.sb-table tbody td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--ug-row-border);
+  border-right: 1px solid var(--ug-row-border);
+
+  font-size: 14px;
+  color: #111827;
+  vertical-align: top;
+}
+
+.sb-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.sb-table tbody td:last-child {
+  border-right: 0;
+}
+
+/* subtle row hover */
+.sb-table tbody tr:hover td {
+  background: #fbfcfd;
+}
+
+/* Mobile tweaks */
+@media (max-width: 640px) {
+  .sb-curriculum {
+    padding: 44px 0;
+  }
+
+  .sb-accordion-title {
+    font-size: 20px;
+  }
+}

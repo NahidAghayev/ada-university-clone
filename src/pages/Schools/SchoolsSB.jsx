@@ -1,7 +1,7 @@
 import useFetch from "../../hooks/useFetch";
 import { NavLink } from "react-router-dom";
 import CardMember from "../../components/Cards/CardMember";
-import CardProgram from "../../components/Cards/CardProgram";
+import CardProgramSB from "../../components/Cards/CardProgramSB";
 import image from "../../assets/images/header_business.jpg";
 import "../../styles/SchoolSb.css";
 
@@ -12,7 +12,13 @@ export default function SchoolsSB() {
     error,
   } = useFetch("http://localhost:3001/schoolSB");
 
-  if (loading)
+  const {
+    data: sbPrograms,
+    loading: programsLoading,
+    error: programsError,
+  } = useFetch("http://localhost:3001/schoolSBPrograms");
+
+  if (loading || programsLoading)
     return (
       <div
         style={{
@@ -25,7 +31,8 @@ export default function SchoolsSB() {
         <p style={{ fontSize: "30px" }}>Loading...</p>
       </div>
     );
-  if (error)
+
+  if (error || programsError)
     return (
       <div
         style={{
@@ -49,7 +56,7 @@ export default function SchoolsSB() {
           <img
             className="sb-heading-image"
             src={image}
-            alt="Italy-Azerbaijan University"
+            alt="School of Business"
           />
         </div>
 
@@ -72,10 +79,7 @@ export default function SchoolsSB() {
                   </span>
                 </li>
                 <li>
-                  <NavLink
-                    to="/about/italy-azerbaijan-university"
-                    className="sb-current-link"
-                  >
+                  <NavLink to="/about/sb-school" className="sb-current-link">
                     School of Business
                   </NavLink>
                 </li>
@@ -133,9 +137,27 @@ export default function SchoolsSB() {
           </div>
 
           <div className="sb-programs__items">
-            {schoolSB.programs.map((program, idx) => (
-              <CardProgram key={idx} program={program} />
-            ))}
+            {schoolSB.programs.map((program, idx) => {
+              // Add `id` to each subprogram depending on level
+              const programWithId = {
+                ...program,
+                programs: program.programs.map((p, pIdx) => {
+                  let found;
+                  if (program.level.toLowerCase() === "undergraduate") {
+                    found = sbPrograms?.SBPrograms?.undergraduate?.[pIdx];
+                  } else if (program.level.toLowerCase() === "graduate") {
+                    found = sbPrograms?.SBPrograms?.graduate?.[pIdx];
+                  }
+
+                  return {
+                    ...p,
+                    id: found?.id || pIdx.toString(),
+                  };
+                }),
+              };
+
+              return <CardProgramSB key={idx} program={programWithId} />;
+            })}
           </div>
         </div>
       </section>
@@ -168,9 +190,7 @@ export default function SchoolsSB() {
       {/* FACULTY SECTION */}
       <section id="faculty" className="sb-faculty">
         <div className="sb-faculty__container">
-          {/* Row wrapper contains both header and cards */}
           <div className="sb-faculty__row">
-            {/* Headline */}
             <div className="sb-faculty__header">
               <div className="sb-headline-border">
                 <i className="line-left"></i>
@@ -188,7 +208,6 @@ export default function SchoolsSB() {
               </div>
             </div>
 
-            {/* Faculty Cards */}
             {schoolSB.faculty.map((member, idx) => (
               <CardMember key={idx} item={member} />
             ))}
@@ -199,9 +218,7 @@ export default function SchoolsSB() {
       {/* STAFF SECTION */}
       <section id="staff" className="sb-staff">
         <div className="sb-staff__container">
-          {/* Row wrapper contains both header and cards */}
           <div className="sb-staff__row">
-            {/* Headline */}
             <div className="sb-staff__header">
               <div className="sb-headline-border">
                 <i className="line-left"></i>
@@ -210,7 +227,6 @@ export default function SchoolsSB() {
               </div>
             </div>
 
-            {/* Staff Cards */}
             {schoolSB.staff.map((member, idx) => (
               <CardMember key={idx} item={member} />
             ))}
