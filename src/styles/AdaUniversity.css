@@ -558,3 +558,90 @@
 .brandassets-color:nth-child(3) .brandassets-color-hex {
     background-color: var(--pomegranate);
 }
+
+/* ====================== RESPONSIVE ====================== */
+
+/* Tablet: loosen grids a bit */
+@media (max-width: 1024px) {
+    /* Mission & Vision: still two columns, but more breathable */
+    .missionvision-panel {
+        padding: var(--space-lg);
+    }
+
+    /* Checking lists: 2 columns instead of 4 */
+    .checkinglist-row {
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .checkinglist-col {
+        width: 50%;
+        padding-right: var(--space-lg);
+        padding-left: var(--space-lg);
+        margin-bottom: var(--space-2xl);
+    }
+
+    /* Brand assets: 2 columns */
+    .brandassets-item-col,
+    .brandassets-colors-col {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* Mobile: everything on separate lines */
+@media (max-width: 768px) {
+    /* Heading height a bit smaller on phones */
+    .ada-page-heading {
+        height: 260px;
+    }
+
+    /* Mission & Vision stack */
+    .missionvision-row {
+        flex-direction: column;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    .missionvision-col {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding-right: 0;
+        padding-left: 0;
+        margin-bottom: var(--space-xl);
+    }
+
+    .missionvision-panel {
+        padding: var(--space-lg);
+    }
+
+    .missionvision-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    /* Checking lists: one column per block (Core Values, Schools, Students, Alumni) */
+    .checkinglist-col {
+        width: 100%;
+        padding-right: 0;
+        padding-left: 0;
+        margin-bottom: var(--space-xl);
+    }
+
+    .checkinglist-panel {
+        padding: var(--space-2xl) var(--space-lg);
+    }
+
+    /* Brand assets: each item on its own line */
+    .brandassets-item-col,
+    .brandassets-colors-col {
+        flex: 0 0 100%;
+        max-width: 100%;
+        padding: 0;
+        margin-bottom: var(--space-2xl);
+    }
+
+    .brandassets-item-image {
+        min-height: 160px;
+        padding: 1.5rem;
+    }
+}

@@ -1,0 +1,236 @@
+/* UndergraduateSITE.css
+   Shared curriculum accordion + table styling (used by multiple faculties)
+   UPDATED: uses index.css theme tokens instead of static hex colors. */
+
+/* ---------- Component tokens (aliases to index.css tokens) ---------- */
+:root {
+  /* Text */
+  --ug-text: var(--text-color, #1f2a37);
+  --ug-muted: var(--text-secondary-color, #6b7280);
+
+  /* Accents */
+  --ug-blue: var(--caspian-blue, #336178);               /* title + closed accordion text */
+  --ug-blue-dark: var(--caspian-blue-dark, #28566b);     /* top bar title row */
+  --ug-red: var(--pomegranate, #ae485e);                 /* opened accordion text */
+
+  /* Surfaces (match BODY look, not footer) */
+  --ug-surface: var(--surface-color, #ffffff);
+  --ug-surface-accent: var(--surface-accent, #e0e0e0);   /* header row bg / accents */
+  --ug-row-hover: var(--surface-accent, #e0e0e0);
+
+  /* Borders */
+  --ug-border: var(--border-color, #c9d3dc);             /* table/box borders */
+  --ug-border-dark: var(--caspian-blue-dark, #28566b);   /* outer table border + header divider */
+  --ug-row-border: var(--border-color, #d9d9d9);
+
+  /* Table header background */
+  --ug-head-bg: var(--ug-surface-accent);
+}
+
+/* ---- Curriculum section layout ---- */
+.site-curriculum {
+  padding: 60px 0;
+  background: var(--ug-surface);
+  color: var(--ug-text);
+}
+
+.site-curriculum-container {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+.site-curriculum-headline {
+  margin-bottom: 28px;
+}
+
+.site-curriculum-title {
+  font-size: clamp(34px, 4vw, 54px);
+  line-height: 1.05;
+  font-weight: 800;
+  color: var(--ug-blue);
+  letter-spacing: -0.02em;
+}
+
+/* ---- Accordion ---- */
+.site-curriculum-accordion {
+  margin-top: 10px;
+}
+
+.site-accordion-item {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* remove default triangle marker */
+.site-accordion-item > summary {
+  list-style: none;
+}
+.site-accordion-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-accordion-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 0;
+  cursor: pointer;
+  user-select: none;
+
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ug-blue);
+}
+
+/* Chevron */
+.site-accordion-title::before {
+  content: "›";
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+  line-height: 1;
+  transform: translateY(-1px);
+  color: currentColor;
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+/* Open state: red text + rotated chevron */
+.site-accordion-item[open] > .site-accordion-title {
+  color: var(--ug-red);
+}
+.site-accordion-item[open] > .site-accordion-title::before {
+  transform: rotate(90deg) translateY(-1px);
+}
+
+/* Accordion content spacing */
+.site-accordion-content {
+  padding: 8px 0 26px 0;
+}
+
+/* ---- Table ---- */
+.site-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 3px;
+}
+
+/* main table */
+.site-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+
+  border: 2px solid var(--ug-border-dark);
+  border-radius: 3px;
+  background: var(--ug-surface);
+}
+
+/* Top bar title row (uses the first THEAD row in your markup) */
+.site-table thead tr:first-child th {
+  background: var(--ug-blue-dark);
+  color: var(--white, #ffffff);
+  text-align: center;
+
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+
+  padding: 12px 14px;
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Column headers row */
+.site-table thead tr:last-child th {
+  background: var(--ug-head-bg);
+  color: var(--ug-text);
+
+  text-align: left;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+
+  padding: 12px 14px;
+  border-top: 1px solid var(--ug-border-dark);
+  border-bottom: 1px solid var(--ug-row-border);
+  border-right: 1px solid var(--ug-row-border);
+}
+
+.site-table thead tr:last-child th:last-child {
+  border-right: 0;
+}
+
+.site-table tbody td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--ug-row-border);
+  border-right: 1px solid var(--ug-row-border);
+
+  font-size: 14px;
+  color: var(--ug-text);
+  vertical-align: top;
+}
+
+.site-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.site-table tbody td:last-child {
+  border-right: 0;
+}
+
+/* subtle row hover */
+.site-table tbody tr:hover td {
+  background: var(--ug-row-hover);
+}
+
+/* Mobile tweaks */
+@media (max-width: 640px) {
+  .site-curriculum {
+    padding: 44px 0;
+  }
+
+  .site-accordion-title {
+    font-size: 20px;
+  }
+}
+
+/* --- Make SITE tables fully visible on mobile (no horizontal cut off) --- */
+@media (max-width: 640px) {
+  .site-table-wrapper {
+    overflow-x: visible;         /* no sideways scroll */
+  }
+
+  .site-table {
+    min-width: 0;                /* allow shrinking */
+    width: 100%;
+    table-layout: fixed;         /* force columns to fit the screen */
+  }
+
+  .site-table thead tr:last-child th,
+  .site-table tbody td {
+    padding: 10px 10px;          /* tighter spacing */
+    font-size: 12px;             /* smaller text to fit */
+    line-height: 1.25;
+    white-space: normal;         /* allow wrapping */
+    overflow-wrap: anywhere;     /* wrap long words */
+    word-break: break-word;
+  }
+
+  /* Keep the top title bar neat */
+  .site-table thead tr:first-child th {
+    padding: 10px 10px;
+    font-size: 12px;
+  }
+
+  /* Make last column (ECTS) narrow */
+  .site-table thead tr:last-child th:last-child,
+  .site-table tbody td:last-child {
+    width: 56px;
+    text-align: center;
+  }
+}

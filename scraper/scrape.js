@@ -6,8 +6,10 @@ import { scrapeNews } from "./scrapeNews.js";
 import { scrapeEvents } from "./scrapeEvents.js";
 import { scrapeSchoolSITE } from "./scrapeSchoolSITE.js";
 import { scrapeSchoolSB } from "./scrapeSchoolSB.js";
-import { scrapeUndergraduate } from "./scrapeUndergraduate.js"
+import { scrapeUndergraduate } from "./scrapeUndergraduate.js";
 import { scrapeGraduate } from "./scrapeGraduate.js";
+import { scrapeProgramsSITE } from "./scrapeProgramsSITE.js";
+import { scrapeProgramsSB } from "./scrapeProgramsSB.js";
 
 async function main() {
     try {
@@ -29,15 +31,20 @@ async function main() {
         // Scrape School of IT and Engineering (SITE)
         const siteData = await scrapeSchoolSITE();
 
+        // Scrape SITE Programs
+        const siteProgramsData = await scrapeProgramsSITE();
+
         // Scrape School of Business
         const sbData = await scrapeSchoolSB();
+
+        // Scrape SB Programs
+        const sbProgramsData = await scrapeProgramsSB();
 
         // Scrape Undergraduate
         const undergraduateData = await scrapeUndergraduate();
 
         // Scrape Graduate
         const graduateData = await scrapeGraduate();
-
 
         // Read existing db.json
         const dbPath = "db.json";
@@ -50,7 +57,9 @@ async function main() {
         db.news = newsData;
         db.events = eventsData;
         db.schoolSITE = siteData;
+        db.schoolSITEPrograms = siteProgramsData;
         db.schoolSB = sbData;
+        db.schoolSBPrograms = sbProgramsData;
         db.undergraduate = undergraduateData;
         db.graduate = graduateData;
 

@@ -92,6 +92,9 @@ export async function scrapeSchoolSITE() {
         // Faculty members
         const faculty = [];
         $(".main-team-anchor .grid-item-style-2").each((i, el) => {
+            const sectionTitle = $(el).closest(".main-team-anchor").find(".headline .title").text().trim();
+            if (sectionTitle !== "Meet Our Faculty") return;
+
             const name = $(el).find(".grid-title").text().trim();
             const fullDesc = $(el).find(".grid-description").text().trim();
             const position = $(el).find(".grid-description b").text().trim();

@@ -9,8 +9,34 @@ export default function ItalyAzerbaijanUniversity() {
     error,
   } = useFetch("http://localhost:3001/aboutItalyAzerbaijanUniversity");
 
-  if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading data</p>;
+  if (loading)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px" }}>Loading...</p>
+      </div>
+    );
+  if (error)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px", color: "red" }}>
+          Error Load the About IAU Page
+        </p>
+      </div>
+    );
 
   return (
     <div className="aboutiau-container">

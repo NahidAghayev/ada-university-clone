@@ -284,8 +284,100 @@
     display: inline-block;
 }
 
+/* ====================== LARGE SCREEN TWEAK ====================== */
 @media only screen and (max-width: 1600px) {
     .aboutiau-page-heading {
         height: 450px;
+    }
+}
+
+/* ====================== TABLET ====================== */
+@media (max-width: 1024px) {
+    /* About headline stacks nicer */
+    .iau-aboutus-headline {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Campus panels: keep side-by-side or stack? we keep them side-by-side here */
+    .iau-campus-row {
+        gap: var(--space-lg);
+    }
+
+    /* Checking lists: 2 columns */
+    .iau-checkinglist-row {
+        margin: 0;
+    }
+
+    .iau-checkinglist-col {
+        width: 50%;
+        padding: 0 var(--space-lg);
+        margin-bottom: var(--space-2xl);
+    }
+
+    .iau-checkinglist-panel {
+        padding: var(--space-2xl) var(--space-xl);
+    }
+}
+
+/* ====================== MOBILE ====================== */
+@media (max-width: 768px) {
+    .aboutiau-page-heading {
+        height: 260px;
+    }
+
+    .aboutiau-title-container {
+        padding: 10px var(--container-padding);
+    }
+
+    .aboutiau-title {
+        font-size: 1.5rem;
+    }
+
+    .iau-aboutus-container,
+    .iau-campus-container,
+    .iau-checkinglist-container {
+        padding: 0 var(--space-md);
+    }
+
+    .iau-aboutus-headline {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-sm);
+    }
+
+    /* Campus: stack panels */
+    .iau-campus-row {
+        flex-direction: column;
+        gap: var(--space-xl);
+    }
+
+    .iau-campus-col {
+        width: 100%;
+    }
+
+    .iau-campus-panel {
+        padding: var(--space-lg);
+    }
+
+    .iau-campus-title {
+        font-size: var(--font-size-3xl);
+    }
+
+    /* Checking list: 1 column */
+    .iau-checkinglist-row {
+        flex-direction: column;
+        margin: 0;
+        row-gap: var(--space-xl);
+    }
+
+    .iau-checkinglist-col {
+        width: 100%;
+        padding: 0;
+        margin-bottom: var(--space-md);
+    }
+
+    .iau-checkinglist-panel {
+        padding: var(--space-2xl) var(--space-lg);
     }
 }

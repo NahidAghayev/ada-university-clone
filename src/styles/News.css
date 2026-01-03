@@ -213,3 +213,15 @@
     min-width: 20px;
     color: var(--text-secondary-color);
 }
+
+/* ====================== MOBILE: 1 card per row ====================== */
+@media (max-width: 768px) {
+  .news-listing-main {
+    flex: 0 0 100%;
+  }
+
+  .card-news {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}

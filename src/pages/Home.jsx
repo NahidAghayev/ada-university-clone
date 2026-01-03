@@ -16,8 +16,34 @@ export default function Home() {
   const [activeTab, setActiveTab] = useState(0);
   const [currentAda4allIndex, setCurrentAda4allIndex] = useState(0);
 
-  if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading data</p>;
+  if (loading)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px" }}>Loading...</p>
+      </div>
+    );
+  if (error)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px", color: "red" }}>
+          Error Load the Home Page
+        </p>
+      </div>
+    );
 
   return (
     <div className="home-container">
@@ -27,6 +53,7 @@ export default function Home() {
           <video src={home.video.video} autoPlay loop muted playsInline />
         </section>
       )}
+
       {/* Swiper Section */}
       <section className="swiper-container">
         <Swiper

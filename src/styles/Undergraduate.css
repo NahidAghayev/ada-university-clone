@@ -1,5 +1,3 @@
-/* Scoped styles for the Undergraduate page (Programs -> Undergraduate) */
-
 .undergraduate-page-container {
   width: 100%;
   box-sizing: border-box;
@@ -177,7 +175,7 @@
 }
 
 .undergraduate-section {
-  scroll-margin-top: 110px; /* keep anchors visible under navbar */
+  scroll-margin-top: 110px;
 }
 
 .undergraduate-section + .undergraduate-section {
@@ -222,42 +220,93 @@
   text-decoration: underline;
 }
 
-/* ====================== Programs Table ====================== */
-.undergraduate-table-wrapper {
+/* ====================== Programs Matrix Table ====================== */
+/* Sticky header requires vertical scrolling inside wrapper */
+.undergraduate-programs-matrix-wrapper {
   width: 100%;
-  overflow-x: auto;
-  margin-top: var(--space-md);
-  margin-bottom: var(--space-md);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
-}
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
 
-.undergraduate-table {
-  width: 100%;
-  border-collapse: collapse;
-  min-width: 640px;
+  margin-top: 18px;
+  margin-bottom: 18px;
+
+  border: 2px solid var(--caspian-blue-dark);
+  border-radius: 3px;
   background: var(--bg-color);
+
+  max-height: 420px;
 }
 
-.undergraduate-table th,
-.undergraduate-table td {
-  border-bottom: 1px solid var(--border-color);
-  padding: 12px 14px;
+.undergraduate-programs-matrix {
+  width: 100%;
+  min-width: 1100px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.undergraduate-programs-matrix th,
+.undergraduate-programs-matrix td {
+  padding: 12px 16px;
   text-align: left;
   vertical-align: top;
+  font-size: 13px;
 }
 
-.undergraduate-table th {
-  background: var(--surface-accent);
-  color: var(--text-color);
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-semibold);
+.undergraduate-programs-matrix thead th {
+  border: 0 !important;
+}
+
+.undergraduate-programs-matrix thead .programs-super-header th {
+  background: var(--caspian-blue-dark);
+  color: var(--white, #ffffff);
   text-transform: uppercase;
-  letter-spacing: 0.3px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-align: center;
+
+  height: 44px;
+  line-height: 44px;
+  padding: 0 16px;
+
+  position: sticky;
+  top: 0;
+  z-index: 6;
 }
 
-.undergraduate-table td {
-  font-size: var(--font-size-base);
+.undergraduate-programs-matrix thead .programs-column-header th {
+  background: var(--caspian-blue);
+  color: var(--white, #ffffff);
+  font-weight: 700;
+
+  height: 52px;
+  padding: 0 14px;
+  vertical-align: middle;
+
+  position: sticky;
+  top: 44px;
+  z-index: 5;
+}
+
+.undergraduate-programs-matrix tbody td {
+  border: 1px solid var(--border-color);
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.undergraduate-programs-matrix tbody a {
+  color: var(--caspian-blue-dark);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.undergraduate-programs-matrix tbody a:hover {
+  text-decoration: underline;
+}
+
+.cell-empty {
+  display: inline-block;
+  width: 100%;
 }
 
 /* ====================== Video ====================== */
@@ -279,6 +328,189 @@
   display: block;
 }
 
+/* ====================== Mobile Submenu (side tab + drawer) ====================== */
+.undergraduate-mobile-submenu {
+  display: none;
+}
+
+/* ===== IMPORTANT NAVBAR COMPATIBILITY ===== */
+:root {
+  --mobile-navbar-safe-top: 72px; /* adjust if your navbar height is different */
+}
+
+/* Handle (moves with drawer when open) */
+.undergraduate-mobile-submenu-handle {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 300;
+
+  height: 130px;
+  width: 46px;
+
+  border: 1px solid var(--border-color);
+  background: var(--bg-color);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+
+  border-radius: 0 10px 10px 0;
+  padding: 10px 6px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: transform 240ms ease;
+}
+
+/* When drawer is open, move the handle with it */
+.undergraduate-mobile-submenu-handle.open {
+  transform: translateY(-50%) translateX(min(320px, 82vw));
+}
+
+/* Dots to the RIGHT of "Sub menu" */
+.submenu-handle-inner {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.submenu-handle-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-color);
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.submenu-handle-dots {
+  font-size: 16px;
+  color: var(--text-color);
+  line-height: 1;
+}
+
+/* Backdrop (start BELOW navbar so it doesn't block it) */
+.undergraduate-mobile-submenu-backdrop {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: var(--mobile-navbar-safe-top);
+  bottom: 0;
+
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 250;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.undergraduate-mobile-submenu-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Drawer (also starts BELOW navbar so header + X are visible) */
+.undergraduate-mobile-submenu-drawer {
+  position: fixed;
+  left: 0;
+  top: var(--mobile-navbar-safe-top);
+  height: calc(100vh - var(--mobile-navbar-safe-top));
+  width: min(320px, 82vw);
+
+  background: var(--bg-color);
+  z-index: 280;
+
+  border-right: 1px solid var(--border-color);
+  box-shadow: 10px 0 24px rgba(0, 0, 0, 0.12);
+
+  transform: translateX(-105%);
+  transition: transform 240ms ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.undergraduate-mobile-submenu-drawer.open {
+  transform: translateX(0);
+}
+
+/* "On this page" + X */
+.drawer-header {
+  height: 56px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: var(--bg-color);
+  border-bottom: 1px solid var(--border-color);
+
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-color);
+
+  flex: 0 0 auto;
+}
+
+.drawer-close {
+  width: 40px;
+  height: 40px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+
+  font-size: 22px;
+  line-height: 1;
+  color: var(--text-color);
+
+  border-radius: 10px;
+}
+
+.drawer-close:hover {
+  background: var(--surface-color);
+}
+
+.drawer-list {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+  overflow: auto;
+  flex: 1 1 auto;
+}
+
+.drawer-list li {
+  margin: 0;
+}
+
+.drawer-list a {
+  display: block;
+  padding: 10px 12px;
+  color: var(--text-color);
+  text-decoration: none;
+  border-radius: 8px;
+  border-left: 3px solid transparent;
+}
+
+.drawer-list a:hover {
+  background: var(--surface-color);
+  border-left-color: var(--pomegranate);
+}
+
 /* ====================== Responsive ====================== */
 @media (max-width: 992px) {
   .undergraduate-layout {
@@ -286,10 +518,66 @@
   }
 
   .undergraduate-sidebar {
+    display: none;
     position: static;
+  }
+
+  .undergraduate-mobile-submenu {
+    display: block;
   }
 
   .undergraduate-page-heading {
     height: 360px;
   }
+
+  /* Move handle a bit lower so it never touches the navbar area */
+  .undergraduate-mobile-submenu-handle {
+    top: calc(50% + 36px);
+  }
+
+  /* Mobile-friendly programs table */
+  .undergraduate-programs-matrix-wrapper {
+    max-height: 360px;
+    border-width: 1px;
+    margin-left: -12px;
+    margin-right: -12px;
+    border-radius: 2px;
+  }
+
+  .undergraduate-programs-matrix {
+    min-width: 820px;
+  }
+
+  .undergraduate-programs-matrix th,
+  .undergraduate-programs-matrix td {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .undergraduate-programs-matrix thead .programs-super-header th {
+    height: 38px;
+    line-height: 38px;
+    padding: 0 10px;
+    font-size: 13px;
+  }
+
+  .undergraduate-programs-matrix thead .programs-column-header th {
+    height: 46px;
+    padding: 0 10px;
+    font-size: 12px;
+    top: 38px;
+  }
+
+  .undergraduate-mobile-submenu-handle.open {
+    transform: translateY(-50%) translateX(min(320px, 82vw));
+  }
+}
+
+/* ===================== Dark mode: matrix table BODY text white ===================== */
+[data-theme="dark"] .undergraduate-programs-matrix tbody td {
+  color: var(--dark-text);
+}
+
+[data-theme="dark"] .undergraduate-programs-matrix tbody a {
+  color: var(--dark-text);
 }

@@ -1,9 +1,126 @@
-import useFetch from "../../hooks/useFetch";
 import { NavLink } from "react-router-dom";
+import useFetch from "../../hooks/useFetch";
+import { useEffect, useRef, useState } from "react";
 import CardMember from "../../components/Cards/CardMember";
 import CardProgram from "../../components/Cards/CardProgram";
 import image from "../../assets/images/header_it.jpg";
 import "../../styles/SchoolSite.css";
+
+/* ---------------------------
+   Helpers: in-view + count up
+---------------------------- */
+
+function useInViewOnce(options = { threshold: 0.1 }) {
+  const ref = useRef(null);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    const obs = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setInView(true);
+        obs.disconnect();
+      }
+    }, options);
+
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [options]);
+
+  return [ref, inView];
+}
+
+function useCountUp(target, duration = 1400, startWhen = true) {
+  const [value, setValue] = useState(0);
+  const rafRef = useRef(null);
+
+  useEffect(() => {
+    if (!startWhen) return;
+
+    const end =
+      typeof target === "number"
+        ? target
+        : Number(String(target).replace(/[^\d.-]/g, ""));
+
+    if (!Number.isFinite(end)) {
+      setValue(0);
+      return;
+    }
+
+    let startTime = null;
+    const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+    const tick = (time) => {
+      if (!startTime) startTime = time;
+      const elapsed = time - startTime;
+      const t = Math.min(1, elapsed / duration);
+      const eased = easeOutCubic(t);
+      setValue(Math.round(end * eased));
+
+      if (t < 1) rafRef.current = requestAnimationFrame(tick);
+    };
+
+    setValue(0);
+    rafRef.current = requestAnimationFrame(tick);
+
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+    };
+  }, [target, duration, startWhen]);
+
+  return value;
+}
+
+/* ---------------------------
+   Animated stats components
+---------------------------- */
+
+function AnimatedStats({ stats }) {
+  const [wrapRef, inView] = useInViewOnce({ threshold: 0.1 });
+
+  return (
+    <div className="site-stats-container" ref={wrapRef}>
+      <div className="site-stats-list">
+        {stats?.map((stat, idx) => (
+          <AnimatedStat key={idx} stat={stat} start={inView} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function AnimatedStat({ stat, start }) {
+  const animatedValue = useCountUp(stat.value, 1400, start);
+
+  return (
+    <div className="site-stats-item">
+      <div className="site-stats-head">
+        <div className="site-stats-icon">
+          <img src={stat.image} alt={stat.title} />
+        </div>
+
+        <div className="site-stats-count">
+          {animatedValue}
+          {stat.percent && (
+            <span className="site-stats-percent">
+              {stat.percent === true ? "%" : stat.percent}
+            </span>
+          )}
+        </div>
+      </div>
+
+      <div className="site-stats-bottom">
+        <span>{stat.title}</span>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------------------
+   Page component
+---------------------------- */
 
 export default function SchoolsSITE() {
   const {
@@ -12,14 +129,46 @@ export default function SchoolsSITE() {
     error,
   } = useFetch("http://localhost:3001/schoolSITE");
 
-  if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading data</p>;
+  const {
+    data: sitePrograms,
+    loading: programsLoading,
+    error: programsError,
+  } = useFetch("http://localhost:3001/schoolSITEPrograms");
+
+  if (loading || programsLoading)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px" }}>Loading...</p>
+      </div>
+    );
+
+  if (error || programsError)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px", color: "red" }}>
+          Error Load the School of IT and Engineering Page
+        </p>
+      </div>
+    );
 
   return (
     <div className="site-container">
       {/* PAGE HEADING */}
       <section className="site-page-heading">
-        {/* Image Wrapper */}
         <div className="site-heading-image-wrapper">
           <img
             className="site-heading-image"
@@ -29,7 +178,6 @@ export default function SchoolsSITE() {
           />
         </div>
 
-        {/* Heading Content */}
         <div className="site-heading-content">
           <div className="site-heading-title">
             <h1>School Of Information Technologies And Engineering</h1>
@@ -67,14 +215,12 @@ export default function SchoolsSITE() {
       {/* SCHOOL DESCRIPTION */}
       <section id="site-description" className="site-description">
         <div className="site-description-container">
-          {/* Headline */}
           <div className="site-description-headline">
             <h2 className="site-description-title">
               School of IT and Engineering
             </h2>
           </div>
 
-          {/* Paragraphs */}
           {schoolSITE.description?.map((para, idx) => (
             <p className="site-description-paragraph" key={idx}>
               {para}
@@ -83,84 +229,54 @@ export default function SchoolsSITE() {
         </div>
       </section>
 
-      {/* STATS SECTION */}
+      {/* STATS SECTION (animated count up) */}
       <section id="site-stats" className="site-stats-section">
-        <div className="site-stats-container">
-          {/* Row 1 */}
-          <div className="site-stats-row">
-            {schoolSITE.stats.slice(0, 3).map((stat, idx) => (
-              <div key={idx} className="site-stats-item">
-                <div className="site-stats-head">
-                  <div className="site-stats-icon">
-                    <img src={stat.image} alt={stat.title} />
-                  </div>
-                  <div className="site-stats-count">
-                    {stat.value}
-                    {stat.percent && (
-                      <span className="site-stats-percent">{stat.percent}</span>
-                    )}
-                  </div>
-                </div>
-                <div className="site-stats-bottom">
-                  <span>{stat.title}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Row 2 */}
-          <div className="site-stats-row site-stats-row--spaced">
-            {schoolSITE.stats.slice(3, 6).map((stat, idx) => (
-              <div key={idx} className="site-stats-item">
-                <div className="site-stats-head">
-                  <div className="site-stats-icon">
-                    <img src={stat.image} alt={stat.title} />
-                  </div>
-                  <div className="site-stats-count">
-                    {stat.value}
-                    {stat.percent && (
-                      <span className="site-stats-percent">{stat.percent}</span>
-                    )}
-                  </div>
-                </div>
-                <div className="site-stats-bottom">
-                  <span>{stat.title}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+        <AnimatedStats stats={schoolSITE.stats} />
       </section>
 
       {/* PROGRAMS SECTION */}
       <section id="site-programs" className="site-programs">
         <div className="site-programs__container">
-          {/* Headline */}
           <div className="site-programs__headline">
             <h2 className="site-programs__title">Programs</h2>
           </div>
 
-          {/* Program Cards */}
           <div className="site-programs__items">
-            {schoolSITE.programs.slice(0, 2).map((program, idx) => (
-              <CardProgram key={idx} program={program} />
-            ))}
+            {schoolSITE.programs.slice(0, 2).map((program, idx) => {
+              // Add `id` to each subprogram depending on level
+              const programWithId = {
+                ...program,
+                programs: program.programs.map((p, pIdx) => {
+                  let found;
+                  if (program.level.toLowerCase() === "undergraduate") {
+                    found = sitePrograms?.SITEPrograms?.undergraduate?.[pIdx];
+                  } else if (program.level.toLowerCase() === "graduate") {
+                    found = sitePrograms?.SITEPrograms?.graduate?.[pIdx];
+                  }
+
+                  return {
+                    ...p,
+                    id: found?.id || pIdx.toString(),
+                  };
+                }),
+              };
+
+              return <CardProgram key={idx} program={programWithId} />;
+            })}
           </div>
         </div>
       </section>
 
-      {/* Dean Section */}
+      {/* DEAN SECTION */}
       <section id="site-dean" className="site-dean">
         {schoolSITE.dean.map((member, idx) => (
           <div key={idx} className="site-dean-container">
-            {/* Image Column */}
             <div className="site-dean-image-col">
               <div className="site-dean-image">
                 <img src={member.image} alt={member.name} />
               </div>
             </div>
 
-            {/* Quote Section */}
             <blockquote className="site-dean-quote">
               <p>
                 <i className="fa-solid fa-quote-left"></i>
@@ -182,9 +298,7 @@ export default function SchoolsSITE() {
       {/* FACULTY SECTION */}
       <section id="site-faculty" className="site-faculty">
         <div className="site-faculty__container">
-          {/* Row wrapper contains both header and cards */}
           <div className="site-faculty__row">
-            {/* Headline */}
             <div className="site-faculty__header">
               <div className="site-headline-border">
                 <i className="line-left"></i>
@@ -193,16 +307,15 @@ export default function SchoolsSITE() {
               </div>
               <div className="site-headline-content">
                 <p className="site-faculty__description">
-                  The School of it faculty members are recognized experts in
-                  their fields and are dedicated to the study and practice of it
-                  and economics. They possess an extensive scholarship and
-                  wide-ranging real-world experience, which brings breadth and
-                  depth to classroom discussions.
+                  The School of IT faculty members are recognized experts in
+                  their fields and are dedicated to the study and practice of IT
+                  and economics. They possess extensive scholarship and
+                  real-world experience, bringing depth to classroom
+                  discussions.
                 </p>
               </div>
             </div>
 
-            {/* Faculty Cards */}
             {schoolSITE.faculty.map((member, idx) => (
               <CardMember key={idx} item={member} />
             ))}
@@ -213,9 +326,7 @@ export default function SchoolsSITE() {
       {/* STAFF SECTION */}
       <section id="site-staff" className="site-staff">
         <div className="site-staff__container">
-          {/* Row wrapper contains both header and cards */}
           <div className="site-staff__row">
-            {/* Headline */}
             <div className="site-staff__header">
               <div className="site-headline-border">
                 <i className="line-left"></i>
@@ -224,7 +335,6 @@ export default function SchoolsSITE() {
               </div>
             </div>
 
-            {/* Staff Cards */}
             {schoolSITE.staff.map((member, idx) => (
               <CardMember key={idx} item={member} />
             ))}

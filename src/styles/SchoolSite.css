@@ -171,21 +171,17 @@
     padding: 0 var(--container-padding);
 }
 
-.site-stats-row {
+/* Default layout for stats (desktop: 3 per row) */
+.site-stats-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: stretch;
     gap: 75px;
-    margin: 0;
-}
-
-.site-stats-row--spaced {
-    margin-top: 5rem;
 }
 
 .site-stats-item {
-    flex: 0 1 auto;
+    flex: 1 1 calc(33.333% - 50px);
+    /* 3 items: (75px * 2) / 3 = 50px */
     min-width: 280px;
     text-align: left;
     position: relative;
@@ -214,6 +210,7 @@
     max-width: 100%;
     height: auto;
     display: block;
+    width: 100%;
     object-fit: contain;
 }
 
@@ -236,64 +233,26 @@
     letter-spacing: 0.05em;
 }
 
-/* Stats Color Scheme - First Row */
-.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-icon img {
+/* --- Stats Color Scheme (Pomegranate) --- */
+.site-stats-list .site-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .site-stats-icon img {
     filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
 }
 
-.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-count,
-.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-percent,
-.site-stats-row:first-child .site-stats-item:nth-child(1) .site-stats-bottom span {
+.site-stats-list .site-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .site-stats-count,
+.site-stats-list .site-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .site-stats-percent,
+.site-stats-list .site-stats-item:is(:nth-child(1), :nth-child(3), :nth-child(4), :nth-child(6)) .site-stats-bottom span {
     color: var(--pomegranate);
 }
 
-.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-icon img {
+/* --- Stats Color Scheme (Caspian Blue) --- */
+.site-stats-list .site-stats-item:is(:nth-child(2), :nth-child(5)) .site-stats-icon img {
     filter: invert(35%) sepia(25%) saturate(1500%) hue-rotate(160deg) brightness(90%) contrast(90%);
 }
 
-.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-count,
-.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-percent,
-.site-stats-row:first-child .site-stats-item:nth-child(2) .site-stats-bottom span {
+.site-stats-list .site-stats-item:is(:nth-child(2), :nth-child(5)) .site-stats-count,
+.site-stats-list .site-stats-item:is(:nth-child(2), :nth-child(5)) .site-stats-percent,
+.site-stats-list .site-stats-item:is(:nth-child(2), :nth-child(5)) .site-stats-bottom span {
     color: var(--caspian-blue);
-}
-
-.site-stats-row:first-child .site-stats-item:nth-child(3) .site-stats-icon img {
-    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
-}
-
-.site-stats-row:first-child .site-stats-item:nth-child(3) .site-stats-count,
-.site-stats-row:first-child .site-stats-item:nth-child(3) .site-stats-bottom span {
-    color: var(--pomegranate);
-}
-
-/* Stats Color Scheme - Second Row */
-.site-stats-row:last-child .site-stats-item:nth-child(1) .site-stats-icon img {
-    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
-}
-
-.site-stats-row:last-child .site-stats-item:nth-child(1) .site-stats-count,
-.site-stats-row:last-child .site-stats-item:nth-child(1) .site-stats-bottom span {
-    color: var(--pomegranate);
-}
-
-.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-icon img {
-    filter: invert(35%) sepia(25%) saturate(1500%) hue-rotate(160deg) brightness(90%) contrast(90%);
-}
-
-.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-count,
-.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-percent,
-.site-stats-row:last-child .site-stats-item:nth-child(2) .site-stats-bottom span {
-    color: var(--caspian-blue);
-}
-
-.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-icon img {
-    filter: invert(38%) sepia(28%) saturate(1200%) hue-rotate(310deg) brightness(90%) contrast(90%);
-}
-
-.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-count,
-.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-percent,
-.site-stats-row:last-child .site-stats-item:nth-child(3) .site-stats-bottom span {
-    color: var(--pomegranate);
 }
 
 /* ====================== Programs Section ====================== */
@@ -325,16 +284,21 @@
     font-size: var(--font-size-5xl);
     font-weight: var(--font-weight-bold);
     line-height: 120%;
-    color: #ffffff; /* Explicitly set to white */
+    color: var(--caspian-blue);
 }
 
+/* DESKTOP / DEFAULT: 2 program cards side-by-side */
 .site-programs__items {
     display: flex;
     flex-direction: row;
     gap: var(--space-xl);
-    color: #ffffff; /* Explicitly set to white */
+    color: #ffffff;
     margin-top: var(--space-md);
     width: 100%;
+}
+
+.site-programs__items>* {
+    flex: 1 1 0;
 }
 
 /* ====================== Dean Section ====================== */
@@ -518,4 +482,75 @@
     color: var(--text-color);
     margin-top: 0;
     font-size: var(--font-size-md);
+}
+
+/* ========================================================= */
+/* =================== RESPONSIVE LAYOUT =================== */
+/* ========================================================= */
+
+/* ========= TABLET LAYOUT (768px - 1024px) ========= */
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    /* Stats: 2 items per row */
+    .site-stats-list {
+        gap: 50px;
+    }
+
+    .site-stats-list .site-stats-item {
+        flex: 1 1 calc(50% - 25px);
+        /* 2 items: (50px * 1) / 2 = 25px */
+    }
+
+    /* Faculty & Staff: 2 cards per row */
+    .site-faculty__row,
+    .site-staff__row {
+        justify-content: center;
+    }
+
+    .site-faculty__row .card-member,
+    .site-staff__row .card-member {
+        flex: 0 1 calc(50% - 2rem);
+        max-width: calc(50% - 2rem);
+    }
+}
+
+/* ========= MOBILE LAYOUT (< 768px) ========= */
+@media (max-width: 767px) {
+
+    /* Stats: stack vertically, full width */
+    .site-stats-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2.5rem;
+    }
+
+    .site-stats-list .site-stats-item {
+        min-width: 100%;
+        flex-basis: auto;
+    }
+
+    /* Programs: stack vertically, full width */
+    .site-programs__items {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .site-programs__items>* {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Faculty & Staff: big centered cards */
+    .site-faculty__row,
+    .site-staff__row {
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+    }
+
+    .site-faculty__row>*:not(.site-faculty__header),
+    .site-staff__row>*:not(.site-staff__header) {
+        width: 100%;
+        max-width: 480px;
+    }
 }

@@ -1,9 +1,125 @@
 import useFetch from "../../hooks/useFetch";
 import { NavLink } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
 import CardMember from "../../components/Cards/CardMember";
-import CardProgram from "../../components/Cards/CardProgram";
+import CardProgramSB from "../../components/Cards/CardProgramSB";
 import image from "../../assets/images/header_business.jpg";
 import "../../styles/SchoolSb.css";
+
+/* ---------------------------
+   Helpers: in-view + count up
+---------------------------- */
+
+function useInViewOnce(options = { threshold: 0.03 }) {
+  const ref = useRef(null);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    const obs = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setInView(true);
+        obs.disconnect();
+      }
+    }, options);
+
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [options]);
+
+  return [ref, inView];
+}
+
+function useCountUp(target, duration = 900, startWhen = true) {
+  const [value, setValue] = useState(0);
+  const rafRef = useRef(null);
+
+  useEffect(() => {
+    if (!startWhen) return;
+
+    const end =
+      typeof target === "number"
+        ? target
+        : Number(String(target).replace(/[^\d.-]/g, ""));
+
+    if (!Number.isFinite(end)) {
+      setValue(0);
+      return;
+    }
+
+    let startTime = null;
+    const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+    const tick = (time) => {
+      if (!startTime) startTime = time;
+      const elapsed = time - startTime;
+      const t = Math.min(1, elapsed / duration);
+      const eased = easeOutCubic(t);
+      setValue(Math.round(end * eased));
+
+      if (t < 1) rafRef.current = requestAnimationFrame(tick);
+    };
+
+    setValue(0);
+    rafRef.current = requestAnimationFrame(tick);
+
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+    };
+  }, [target, duration, startWhen]);
+
+  return value;
+}
+
+/* ---------------------------
+   Animated stats components
+---------------------------- */
+
+function AnimatedStats({ stats }) {
+  const [wrapRef, inView] = useInViewOnce({ threshold: 0.03 });
+
+  return (
+    <div className="sb-stats-container" ref={wrapRef}>
+      <div className="sb-stats-list">
+        {stats?.map((stat, idx) => (
+          <AnimatedStat key={idx} stat={stat} start={inView} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function AnimatedStat({ stat, start }) {
+  const animatedValue = useCountUp(stat.value, 1500, start);
+
+  return (
+    <div className="sb-stats-item">
+      <div className="sb-stats-head">
+        <div className="sb-stats-icon">
+          <img src={stat.image} alt={stat.title} />
+        </div>
+
+        <div className="sb-stats-count">{animatedValue}</div>
+
+        {stat.percent && (
+          <div className="sb-stats-percent">
+            {stat.percent === true ? "%" : stat.percent}
+          </div>
+        )}
+      </div>
+
+      <div className="sb-stats-bottom">
+        <span>{stat.title}</span>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------------------
+   Page component
+---------------------------- */
 
 export default function SchoolsSB() {
   const {
@@ -12,8 +128,41 @@ export default function SchoolsSB() {
     error,
   } = useFetch("http://localhost:3001/schoolSB");
 
-  if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: "red" }}>Error loading data</p>;
+  const {
+    data: sbPrograms,
+    loading: programsLoading,
+    error: programsError,
+  } = useFetch("http://localhost:3001/schoolSBPrograms");
+
+  if (loading || programsLoading)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px" }}>Loading...</p>
+      </div>
+    );
+
+  if (error || programsError)
+    return (
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          marginTop: "80px",
+        }}
+      >
+        <p style={{ fontSize: "30px", color: "red" }}>
+          Error Load the School of Business Page
+        </p>
+      </div>
+    );
 
   return (
     <div className="sb-container">
@@ -23,7 +172,7 @@ export default function SchoolsSB() {
           <img
             className="sb-heading-image"
             src={image}
-            alt="Italy-Azerbaijan University"
+            alt="School of Business"
           />
         </div>
 
@@ -46,10 +195,7 @@ export default function SchoolsSB() {
                   </span>
                 </li>
                 <li>
-                  <NavLink
-                    to="/about/italy-azerbaijan-university"
-                    className="sb-current-link"
-                  >
+                  <NavLink to="/about/sb-school" className="sb-current-link">
                     School of Business
                   </NavLink>
                 </li>
@@ -73,49 +219,9 @@ export default function SchoolsSB() {
         </div>
       </section>
 
-      {/* STATS SECTION */}
+      {/* STATS SECTION (animated count up) */}
       <section id="stats" className="sb-stats-section">
-        <div className="sb-stats-container">
-          {/* Row 1 */}
-          <div className="sb-stats-row">
-            {schoolSB.stats.slice(0, 3).map((stat, idx) => (
-              <div key={idx} className="sb-stats-item">
-                <div className="sb-stats-head">
-                  <div className="sb-stats-icon">
-                    <img src={stat.image} alt={stat.title} />
-                  </div>
-                  <div className="sb-stats-count">{stat.value}</div>
-                  {stat.percent && <div className="sb-stats-percent">%</div>}
-                </div>
-
-                <div className="sb-stats-bottom">
-                  <span>{stat.title}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Row 2 */}
-          <div className="sb-stats-row sb-stats-row--spaced">
-            {schoolSB.stats.slice(3, 6).map((stat, idx) => (
-              <div key={idx} className="sb-stats-item">
-                <div className="sb-stats-head">
-                  <div className="sb-stats-icon">
-                    <img src={stat.image} alt={stat.title} />
-                  </div>
-                  <div className="sb-stats-count">{stat.value}</div>
-                  {stat.percent && (
-                    <div className="sb-stats-percent">{stat.percent}</div>
-                  )}
-                </div>
-
-                <div className="sb-stats-bottom">
-                  <span>{stat.title}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+        <AnimatedStats stats={schoolSB.stats} />
       </section>
 
       {/* PROGRAMS SECTION */}
@@ -126,9 +232,27 @@ export default function SchoolsSB() {
           </div>
 
           <div className="sb-programs__items">
-            {schoolSB.programs.map((program, idx) => (
-              <CardProgram key={idx} program={program} />
-            ))}
+            {schoolSB.programs.map((program, idx) => {
+              // Add `id` to each subprogram depending on level
+              const programWithId = {
+                ...program,
+                programs: program.programs.map((p, pIdx) => {
+                  let found;
+                  if (program.level.toLowerCase() === "undergraduate") {
+                    found = sbPrograms?.SBPrograms?.undergraduate?.[pIdx];
+                  } else if (program.level.toLowerCase() === "graduate") {
+                    found = sbPrograms?.SBPrograms?.graduate?.[pIdx];
+                  }
+
+                  return {
+                    ...p,
+                    id: found?.id || pIdx.toString(),
+                  };
+                }),
+              };
+
+              return <CardProgramSB key={idx} program={programWithId} />;
+            })}
           </div>
         </div>
       </section>
@@ -161,14 +285,12 @@ export default function SchoolsSB() {
       {/* FACULTY SECTION */}
       <section id="faculty" className="sb-faculty">
         <div className="sb-faculty__container">
-          {/* Row wrapper contains both header and cards */}
           <div className="sb-faculty__row">
-            {/* Headline */}
             <div className="sb-faculty__header">
               <div className="sb-headline-border">
-                <i class="line-left"></i>
+                <i className="line-left"></i>
                 <h2 className="sb-faculty__title">Meet Our Faculty</h2>
-                <i class="line-right"></i>
+                <i className="line-right"></i>
               </div>
               <div className="sb-headline-content">
                 <p className="sb-faculty__description">
@@ -181,7 +303,6 @@ export default function SchoolsSB() {
               </div>
             </div>
 
-            {/* Faculty Cards */}
             {schoolSB.faculty.map((member, idx) => (
               <CardMember key={idx} item={member} />
             ))}
@@ -192,9 +313,7 @@ export default function SchoolsSB() {
       {/* STAFF SECTION */}
       <section id="staff" className="sb-staff">
         <div className="sb-staff__container">
-          {/* Row wrapper contains both header and cards */}
           <div className="sb-staff__row">
-            {/* Headline */}
             <div className="sb-staff__header">
               <div className="sb-headline-border">
                 <i className="line-left"></i>
@@ -203,7 +322,6 @@ export default function SchoolsSB() {
               </div>
             </div>
 
-            {/* Staff Cards */}
             {schoolSB.staff.map((member, idx) => (
               <CardMember key={idx} item={member} />
             ))}

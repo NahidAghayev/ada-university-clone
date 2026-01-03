@@ -1,6 +1,6 @@
 import axios from "axios";
 
-// Default API URL (no Vite env usage)
+// Default API URL
 const DEFAULT_API_URL = "http://localhost:3001";
 
 const client = axios.create({ baseURL: DEFAULT_API_URL });
