@@ -1,25 +1,34 @@
-/* UndergraduateSB.css
-   Same accordion + table look as UndergraduateSITE.css,
-   but using the SB classnames (sb-*) */
-
+/* ---------- Component tokens (aliases to index.css tokens) ---------- */
 :root {
-  --ug-text: #1f2a37;
-  --ug-muted: #6b7280;
+  /* Text */
+  --ug-text: var(--text-color, #1f2a37);
+  --ug-muted: var(--text-secondary-color, #6b7280);
 
-  --ug-blue: #2f6f86;          /* closed accordion text */
-  --ug-blue-dark: #2f6577;     /* table top header bar */
-  --ug-red: #b33a3a;           /* opened accordion text */
+  /* Accents */
+  --ug-blue: var(--caspian-blue, #336178);               /* closed accordion text */
+  --ug-blue-dark: var(--caspian-blue-dark, #28566b);     /* table border/top tone */
+  --ug-red: var(--pomegranate, #ae485e);                 /* opened accordion text */
 
-  --ug-border: #c9d3dc;
-  --ug-border-dark: #2f6577;
-  --ug-head-bg: #f2f3f5;
-  --ug-row-border: #b9c4ce;
+  /* Surfaces */
+  --ug-surface: var(--surface-color, #ffffff);           /* section/table background (BODY-like) */
+  --ug-surface-alt: var(--surface-accent, #e0e0e0);      /* subtle alt bg */
+  --ug-surface-accent: var(--surface-accent, #e0e0e0);   /* headers/hover */
+
+  /* Borders */
+  --ug-border: var(--border-color, #c9d3dc);
+  --ug-border-strong: var(--caspian-blue-dark, #28566b);
+
+  /* Table specific */
+  --ug-head-bg: var(--ug-surface-accent);
+  --ug-row-border: var(--ug-border);
+  --ug-row-hover: var(--ug-surface-alt);
 }
 
 /* ---- Curriculum section layout ---- */
 .sb-curriculum {
   padding: 60px 0;
-  background: #fff;
+  background: var(--ug-surface);   /* BODY surface, not footer */
+  color: var(--ug-text);
 }
 
 .sb-curriculum-container {
@@ -88,7 +97,7 @@
   transition: transform 180ms ease, color 180ms ease;
 }
 
-/* Open state: red text + rotated chevron */
+/* Open state: accent text + rotated chevron */
 .sb-accordion-item[open] > .sb-accordion-title {
   color: var(--ug-red);
 }
@@ -113,15 +122,15 @@
   border-collapse: collapse;
   min-width: 780px;
 
-  border: 2px solid var(--ug-border-dark);
+  border: 2px solid var(--ug-border-strong);
   border-radius: 3px;
-  background: #fff;
+  background: var(--ug-surface);
 }
 
-/* Column headers row (your SB markup only has 1 THEAD row) */
+/* Column headers row */
 .sb-table thead th {
   background: var(--ug-head-bg);
-  color: #111827;
+  color: var(--ug-text);
 
   text-align: left;
   font-size: 13px;
@@ -143,7 +152,7 @@
   border-right: 1px solid var(--ug-row-border);
 
   font-size: 14px;
-  color: #111827;
+  color: var(--ug-text);
   vertical-align: top;
 }
 
@@ -157,7 +166,7 @@
 
 /* subtle row hover */
 .sb-table tbody tr:hover td {
-  background: #fbfcfd;
+  background: var(--ug-row-hover);
 }
 
 /* Mobile tweaks */
@@ -178,7 +187,7 @@
   }
 
   .sb-table {
-    min-width: 0;                 /* IMPORTANT: allow shrinking */
+    min-width: 0;                 /* allow shrinking */
     width: 100%;
     table-layout: fixed;          /* force columns to fit the screen */
   }
@@ -193,7 +202,7 @@
     word-break: break-word;
   }
 
-  /* Make last column (ECTS) narrow like your example */
+  /* Make last column (ECTS) narrow */
   .sb-table thead th:last-child,
   .sb-table tbody td:last-child {
     width: 56px;

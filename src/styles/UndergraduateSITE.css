@@ -1,24 +1,37 @@
 /* UndergraduateSITE.css
-   Shared curriculum accordion + table styling (used by multiple faculties) */
+   Shared curriculum accordion + table styling (used by multiple faculties)
+   UPDATED: uses index.css theme tokens instead of static hex colors. */
 
+/* ---------- Component tokens (aliases to index.css tokens) ---------- */
 :root {
-  --ug-text: #1f2a37;
-  --ug-muted: #6b7280;
+  /* Text */
+  --ug-text: var(--text-color, #1f2a37);
+  --ug-muted: var(--text-secondary-color, #6b7280);
 
-  --ug-blue: #2f6f86;          /* title + closed accordion text */
-  --ug-blue-dark: #2f6577;     /* table top header bar */
-  --ug-red: #b33a3a;           /* opened accordion text */
+  /* Accents */
+  --ug-blue: var(--caspian-blue, #336178);               /* title + closed accordion text */
+  --ug-blue-dark: var(--caspian-blue-dark, #28566b);     /* top bar title row */
+  --ug-red: var(--pomegranate, #ae485e);                 /* opened accordion text */
 
-  --ug-border: #c9d3dc;        /* table/box borders */
-  --ug-border-dark: #2f6577;   /* outer table border */
-  --ug-head-bg: #f2f3f5;       /* table column header row */
-  --ug-row-border: #b9c4ce;
+  /* Surfaces (match BODY look, not footer) */
+  --ug-surface: var(--surface-color, #ffffff);
+  --ug-surface-accent: var(--surface-accent, #e0e0e0);   /* header row bg / accents */
+  --ug-row-hover: var(--surface-accent, #e0e0e0);
+
+  /* Borders */
+  --ug-border: var(--border-color, #c9d3dc);             /* table/box borders */
+  --ug-border-dark: var(--caspian-blue-dark, #28566b);   /* outer table border + header divider */
+  --ug-row-border: var(--border-color, #d9d9d9);
+
+  /* Table header background */
+  --ug-head-bg: var(--ug-surface-accent);
 }
 
 /* ---- Curriculum section layout ---- */
 .site-curriculum {
   padding: 60px 0;
-  background: #fff;
+  background: var(--ug-surface);
+  color: var(--ug-text);
 }
 
 .site-curriculum-container {
@@ -115,13 +128,13 @@
 
   border: 2px solid var(--ug-border-dark);
   border-radius: 3px;
-  background: #fff;
+  background: var(--ug-surface);
 }
 
 /* Top bar title row (uses the first THEAD row in your markup) */
 .site-table thead tr:first-child th {
   background: var(--ug-blue-dark);
-  color: #fff;
+  color: var(--white, #ffffff);
   text-align: center;
 
   font-weight: 800;
@@ -135,7 +148,7 @@
 /* Column headers row */
 .site-table thead tr:last-child th {
   background: var(--ug-head-bg);
-  color: #111827;
+  color: var(--ug-text);
 
   text-align: left;
   font-size: 13px;
@@ -158,7 +171,7 @@
   border-right: 1px solid var(--ug-row-border);
 
   font-size: 14px;
-  color: #111827;
+  color: var(--ug-text);
   vertical-align: top;
 }
 
@@ -170,9 +183,9 @@
   border-right: 0;
 }
 
-/* subtle row hover (optional, matches modern UI but still clean) */
+/* subtle row hover */
 .site-table tbody tr:hover td {
-  background: #fbfcfd;
+  background: var(--ug-row-hover);
 }
 
 /* Mobile tweaks */
@@ -193,7 +206,7 @@
   }
 
   .site-table {
-    min-width: 0;                /* IMPORTANT: allow shrinking */
+    min-width: 0;                /* allow shrinking */
     width: 100%;
     table-layout: fixed;         /* force columns to fit the screen */
   }
@@ -214,7 +227,7 @@
     font-size: 12px;
   }
 
-  /* Make last column (ECTS) narrow like your example */
+  /* Make last column (ECTS) narrow */
   .site-table thead tr:last-child th:last-child,
   .site-table tbody td:last-child {
     width: 56px;
