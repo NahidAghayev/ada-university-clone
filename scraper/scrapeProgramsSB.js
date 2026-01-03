@@ -42,7 +42,11 @@ export async function scrapeProgramsSB() {
         );
 
     const graduatePrograms = schoolData.programs
-        .filter(p => p.level.toLowerCase().includes("graduate") && !p.level.toLowerCase().includes("undergraduate"))
+        .filter(
+            p =>
+                p.level.toLowerCase().includes("graduate") &&
+                !p.level.toLowerCase().includes("undergraduate")
+        )
         .flatMap(p =>
             p.programs.map(prg => ({ name: prg.name, url: prg.link }))
         );
@@ -61,7 +65,9 @@ export async function scrapeProgramsSB() {
             const $ = load(html);
 
             const overviewSection = $("section.text-content").first();
-            const title = cleanText(overviewSection.find("h2.title").first().text());
+            const title = cleanText(
+                overviewSection.find("h2.title").first().text()
+            );
             const paragraphs = overviewSection
                 .find("p")
                 .map((_, p) => cleanText($(p).text()))
@@ -74,11 +80,13 @@ export async function scrapeProgramsSB() {
                 .has("h2.title:contains('What you study')")
                 .find(".accordion ul > li")
                 .each((_, li) => {
-                    const category = cleanText($(li).find("h4.ac-title").text());
+                    const category = cleanText(
+                        $(li).find("h4.ac-title").text()
+                    );
                     const tableEl = $(li).find("table");
                     if (!tableEl.length) return;
-                    const table = extractTable(tableEl, $);
 
+                    const table = extractTable(tableEl, $);
                     curriculum.push({ category, table });
                 });
 
@@ -91,7 +99,10 @@ export async function scrapeProgramsSB() {
                 curriculum,
             });
         } catch (error) {
-            console.error(`Failed to scrape undergraduate SB program: ${program.url}`, error);
+            console.error(
+                `Failed to scrape undergraduate SB program: ${program.url}`,
+                error
+            );
         }
     }
 
@@ -102,19 +113,40 @@ export async function scrapeProgramsSB() {
             const $ = load(html);
 
             const overviewSection = $("section.text-content").first();
-            const title = cleanText(overviewSection.find("h2.title").first().text());
+            const title = cleanText(
+                overviewSection.find("h2.title").first().text()
+            );
             const paragraphs = overviewSection
                 .find("p")
                 .map((_, p) => cleanText($(p).text()))
                 .get()
                 .filter(Boolean);
 
-            // Stats Section
+            // Stats Section 
             const stats = [];
             $("section.countr-section .counter-grid").each((_, el) => {
-                const value = cleanText($(el).find(".count").first().text());
-                const label = cleanText($(el).find(".count-bottom span").text());
-                if (value || label) stats.push({ value, label });
+                const $el = $(el);
+
+                const value = cleanText(
+                    $el.find(".count-head .count").first().text()
+                );
+
+                const percentEl = $el.find(".count-head .count").eq(1);
+                const percent = percentEl.length
+                    ? cleanText(percentEl.text())
+                    : null;
+
+                const label = cleanText(
+                    $el.find(".count-bottom span").text()
+                );
+
+                if (value || label) {
+                    stats.push({
+                        value,
+                        percent, // "%" or null
+                        label,
+                    });
+                }
             });
 
             result.SBPrograms.graduate.push({
@@ -124,10 +156,13 @@ export async function scrapeProgramsSB() {
                 url: program.url,
                 overview: { paragraphs },
                 stats,
-                curriculum: [], // grad programs typically don't have curriculum tables
+                curriculum: [],
             });
         } catch (error) {
-            console.error(`Failed to scrape graduate SB program: ${program.url}`, error);
+            console.error(
+                `Failed to scrape graduate SB program: ${program.url}`,
+                error
+            );
         }
     }
 

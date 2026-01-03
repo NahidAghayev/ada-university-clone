@@ -51,10 +51,7 @@ export default function GraduateSITE() {
   );
 
   // Program not found
-  if (!program)
-    return (
-      <NotFound />
-    );
+  if (!program) return <NotFound />;
 
   return (
     <div className="site-container">
@@ -134,10 +131,13 @@ export default function GraduateSITE() {
             {program.stats?.map((stat, idx) => (
               <div key={idx} className="site-stats-item">
                 <div className="site-stats-head">
-                  <div className="site-stats-count">{stat.value}</div>
+                  <div className="site-stats-count">
+                    {stat.value}
+                    {stat.percent && <span>{stat.percent}</span>}
+                  </div>
                 </div>
                 <div className="site-stats-bottom">
-                  <span>{stat.title}</span>
+                  <span>{stat.label}</span>
                 </div>
               </div>
             ))}

@@ -49,10 +49,7 @@ export default function GraduateSB() {
   const program = sbPrograms?.SBPrograms?.graduate?.find((p) => p.id === id);
 
   // Program not found
-  if (!program)
-    return (
-      <NotFound />
-    );
+  if (!program) return <NotFound />;
 
   return (
     <div className="sb-container">
@@ -132,10 +129,13 @@ export default function GraduateSB() {
             {program.stats?.map((stat, idx) => (
               <div key={idx} className="sb-stats-item">
                 <div className="sb-stats-head">
-                  <div className="sb-stats-count">{stat.value}</div>
+                  <div className="sb-stats-count">
+                    {stat.value}
+                    {stat.percent && <span>{stat.percent}</span>}
+                  </div>
                 </div>
                 <div className="sb-stats-bottom">
-                  <span>{stat.label || stat.title}</span>
+                  <span>{stat.label}</span>
                 </div>
               </div>
             ))}

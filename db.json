@@ -37773,30 +37773,37 @@
           "stats": [
             {
               "value": "17",
+              "percent": null,
               "label": "MSCS/DA Class of 2025"
             },
             {
               "value": "24",
+              "percent": "%",
               "label": "Female"
             },
             {
               "value": "53",
+              "percent": "%",
               "label": "Employed"
             },
             {
               "value": "22",
+              "percent": null,
               "label": "Avarage Age"
             },
             {
               "value": "5",
+              "percent": null,
               "label": "Universities Represented"
             },
             {
               "value": "4",
+              "percent": null,
               "label": "Previous Majors"
             },
             {
               "value": "82",
+              "percent": "%",
               "label": "Fresh Graduates"
             }
           ]
@@ -37818,30 +37825,37 @@
           "stats": [
             {
               "value": "15",
+              "percent": null,
               "label": "MSEE/PE Class of 2025"
             },
             {
               "value": "7",
+              "percent": "%",
               "label": "Female"
             },
             {
               "value": "53",
+              "percent": "%",
               "label": "Employed"
             },
             {
               "value": "25",
+              "percent": null,
               "label": "Average Age"
             },
             {
               "value": "6",
+              "percent": null,
               "label": "Universities Represented"
             },
             {
               "value": "7",
+              "percent": null,
               "label": "Previous Majors"
             },
             {
               "value": "67",
+              "percent": "%",
               "label": "Fresh Graduates"
             }
           ]
@@ -37861,30 +37875,37 @@
           "stats": [
             {
               "value": "12",
+              "percent": null,
               "label": "MSCE/HPC CLASS OF 2025"
             },
             {
               "value": "42",
+              "percent": "%",
               "label": "Female"
             },
             {
               "value": "50",
+              "percent": "%",
               "label": "Employed"
             },
             {
               "value": "22",
+              "percent": null,
               "label": "Avarage Age"
             },
             {
               "value": "5",
+              "percent": null,
               "label": "Universities Represented"
             },
             {
               "value": "4",
+              "percent": null,
               "label": "Previous Majors"
             },
             {
               "value": "83",
+              "percent": "%",
               "label": "Fresh Graduates"
             }
           ]
@@ -38965,30 +38986,37 @@
           "stats": [
             {
               "value": "18",
+              "percent": null,
               "label": "MBA Class of 2027"
             },
             {
               "value": "56",
+              "percent": "%",
               "label": "Female"
             },
             {
               "value": "29",
+              "percent": null,
               "label": "Average age"
             },
             {
               "value": "6",
+              "percent": null,
               "label": "Average work experience"
             },
             {
               "value": "4",
+              "percent": null,
               "label": "Industries represented"
             },
             {
               "value": "11",
+              "percent": null,
               "label": "Universities represented"
             },
             {
               "value": "3",
+              "percent": null,
               "label": "Previous majors"
             }
           ],
@@ -39041,30 +39069,37 @@
           "stats": [
             {
               "value": "19",
+              "percent": null,
               "label": "GMAP Class of 2027"
             },
             {
               "value": "74",
+              "percent": "%",
               "label": "Female"
             },
             {
               "value": "26",
+              "percent": null,
               "label": "Average age"
             },
             {
               "value": "1",
+              "percent": null,
               "label": "Average work experience"
             },
             {
               "value": "3",
+              "percent": null,
               "label": "Industries represented"
             },
             {
               "value": "5",
+              "percent": null,
               "label": "University graduates represented"
             },
             {
               "value": "3",
+              "percent": null,
               "label": "Previous majors"
             }
           ],
@@ -39089,30 +39124,37 @@
           "stats": [
             {
               "value": "27",
+              "percent": null,
               "label": "HRM Class of 2027"
             },
             {
               "value": "81",
+              "percent": "%",
               "label": "Female"
             },
             {
               "value": "25",
+              "percent": null,
               "label": "Average age"
             },
             {
               "value": "2",
+              "percent": null,
               "label": "Average work experience"
             },
             {
               "value": "5",
+              "percent": null,
               "label": "Industries represented"
             },
             {
               "value": "9",
+              "percent": null,
               "label": "University graduates represented"
             },
             {
               "value": "2",
+              "percent": null,
               "label": "Previous majors"
             }
           ],
