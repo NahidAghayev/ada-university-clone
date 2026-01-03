@@ -3,6 +3,112 @@ import useFetch from "../../hooks/useFetch";
 import image from "../../assets/images/header_it.jpg";
 import "../../styles/GraduateSITE.css";
 import NotFound from "../NotFound";
+import { useEffect, useRef, useState } from "react";
+
+/* ---------------------------
+   Helpers: in-view + count up
+---------------------------- */
+
+function useInViewOnce(options = { threshold: 0.03 }) {
+  const ref = useRef(null);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    const obs = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setInView(true);
+        obs.disconnect();
+      }
+    }, options);
+
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [options]);
+
+  return [ref, inView];
+}
+
+function useCountUp(target, duration = 900, startWhen = true) {
+  const [value, setValue] = useState(0);
+  const rafRef = useRef(null);
+
+  useEffect(() => {
+    if (!startWhen) return;
+
+    const end =
+      typeof target === "number"
+        ? target
+        : Number(String(target).replace(/[^\d.-]/g, ""));
+
+    if (!Number.isFinite(end)) {
+      setValue(0);
+      return;
+    }
+
+    let startTime = null;
+    const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+    const tick = (time) => {
+      if (!startTime) startTime = time;
+      const elapsed = time - startTime;
+      const t = Math.min(1, elapsed / duration);
+      const eased = easeOutCubic(t);
+
+      setValue(Math.round(end * eased));
+
+      if (t < 1) rafRef.current = requestAnimationFrame(tick);
+    };
+
+    setValue(0);
+    rafRef.current = requestAnimationFrame(tick);
+
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+    };
+  }, [target, duration, startWhen]);
+
+  return value;
+}
+
+/* ---------------------------
+   Animated stats components
+---------------------------- */
+
+function AnimatedStats({ stats }) {
+  const [wrapRef, inView] = useInViewOnce({ threshold: 0.03 });
+
+  return (
+    <div className="site-stats-container" ref={wrapRef}>
+      <div className="site-stats-list">
+        {stats?.map((stat, idx) => (
+          <AnimatedStat key={idx} stat={stat} start={inView} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function AnimatedStat({ stat, start }) {
+  const animatedValue = useCountUp(stat.value, 1500, start);
+
+  return (
+    <div className="site-stats-item">
+      <div className="site-stats-head">
+        <div className="site-stats-count">
+          {animatedValue}
+          {stat.percent && <span>{stat.percent === true ? "%" : stat.percent}</span>}
+        </div>
+      </div>
+
+      <div className="site-stats-bottom">
+        <span>{stat.label}</span>
+      </div>
+    </div>
+  );
+}
 
 export default function GraduateSITE() {
   const { id } = useParams();
@@ -46,9 +152,7 @@ export default function GraduateSITE() {
     );
 
   // Find program by id
-  const program = sitePrograms?.SITEPrograms?.graduate?.find(
-    (p) => p.id === id
-  );
+  const program = sitePrograms?.SITEPrograms?.graduate?.find((p) => p.id === id);
 
   // Program not found
   if (!program) return <NotFound />;
@@ -110,25 +214,9 @@ export default function GraduateSITE() {
         </div>
       </section>
 
-      {/* STATS SECTION */}
+      {/* STATS SECTION (animated count up) */}
       <section className="site-stats-section">
-        <div className="site-stats-container">
-          <div className="site-stats-list">
-            {program.stats?.map((stat, idx) => (
-              <div key={idx} className="site-stats-item">
-                <div className="site-stats-head">
-                  <div className="site-stats-count">
-                    {stat.value}
-                    {stat.percent && <span>{stat.percent}</span>}
-                  </div>
-                </div>
-                <div className="site-stats-bottom">
-                  <span>{stat.label}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+        <AnimatedStats stats={program.stats} />
       </section>
 
       {/* CURRICULUM SECTION */}

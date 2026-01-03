@@ -10,7 +10,7 @@ import "../../styles/SchoolSb.css";
    Helpers: in-view + count up
 ---------------------------- */
 
-function useInViewOnce(options = { threshold: 0.1 }) {
+function useInViewOnce(options = { threshold: 0.03 }) {
   const ref = useRef(null);
   const [inView, setInView] = useState(false);
 
@@ -78,7 +78,7 @@ function useCountUp(target, duration = 900, startWhen = true) {
 ---------------------------- */
 
 function AnimatedStats({ stats }) {
-  const [wrapRef, inView] = useInViewOnce({ threshold: 0.1 });
+  const [wrapRef, inView] = useInViewOnce({ threshold: 0.03 });
 
   return (
     <div className="sb-stats-container" ref={wrapRef}>
