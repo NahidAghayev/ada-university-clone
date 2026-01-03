@@ -170,3 +170,33 @@
     font-size: 20px;
   }
 }
+
+/* --- Make SB tables fully visible on mobile (no horizontal cut off) --- */
+@media (max-width: 640px) {
+  .sb-table-wrapper {
+    overflow-x: visible;          /* no sideways scroll */
+  }
+
+  .sb-table {
+    min-width: 0;                 /* IMPORTANT: allow shrinking */
+    width: 100%;
+    table-layout: fixed;          /* force columns to fit the screen */
+  }
+
+  .sb-table thead th,
+  .sb-table tbody td {
+    padding: 10px 10px;           /* tighter spacing */
+    font-size: 12px;              /* smaller text to fit */
+    line-height: 1.25;
+    white-space: normal;          /* allow wrapping */
+    overflow-wrap: anywhere;      /* wrap long words */
+    word-break: break-word;
+  }
+
+  /* Make last column (ECTS) narrow like your example */
+  .sb-table thead th:last-child,
+  .sb-table tbody td:last-child {
+    width: 56px;
+    text-align: center;
+  }
+}

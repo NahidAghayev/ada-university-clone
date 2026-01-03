@@ -185,3 +185,39 @@
     font-size: 20px;
   }
 }
+
+/* --- Make SITE tables fully visible on mobile (no horizontal cut off) --- */
+@media (max-width: 640px) {
+  .site-table-wrapper {
+    overflow-x: visible;         /* no sideways scroll */
+  }
+
+  .site-table {
+    min-width: 0;                /* IMPORTANT: allow shrinking */
+    width: 100%;
+    table-layout: fixed;         /* force columns to fit the screen */
+  }
+
+  .site-table thead tr:last-child th,
+  .site-table tbody td {
+    padding: 10px 10px;          /* tighter spacing */
+    font-size: 12px;             /* smaller text to fit */
+    line-height: 1.25;
+    white-space: normal;         /* allow wrapping */
+    overflow-wrap: anywhere;     /* wrap long words */
+    word-break: break-word;
+  }
+
+  /* Keep the top title bar neat */
+  .site-table thead tr:first-child th {
+    padding: 10px 10px;
+    font-size: 12px;
+  }
+
+  /* Make last column (ECTS) narrow like your example */
+  .site-table thead tr:last-child th:last-child,
+  .site-table tbody td:last-child {
+    width: 56px;
+    text-align: center;
+  }
+}
