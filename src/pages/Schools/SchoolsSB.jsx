@@ -1,9 +1,125 @@
 import useFetch from "../../hooks/useFetch";
 import { NavLink } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
 import CardMember from "../../components/Cards/CardMember";
 import CardProgramSB from "../../components/Cards/CardProgramSB";
 import image from "../../assets/images/header_business.jpg";
 import "../../styles/SchoolSb.css";
+
+/* ---------------------------
+   Helpers: in-view + count up
+---------------------------- */
+
+function useInViewOnce(options = { threshold: 0.2 }) {
+  const ref = useRef(null);
+  const [inView, setInView] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    const obs = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setInView(true);
+        obs.disconnect();
+      }
+    }, options);
+
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [options]);
+
+  return [ref, inView];
+}
+
+function useCountUp(target, duration = 900, startWhen = true) {
+  const [value, setValue] = useState(0);
+  const rafRef = useRef(null);
+
+  useEffect(() => {
+    if (!startWhen) return;
+
+    const end =
+      typeof target === "number"
+        ? target
+        : Number(String(target).replace(/[^\d.-]/g, ""));
+
+    if (!Number.isFinite(end)) {
+      setValue(0);
+      return;
+    }
+
+    let startTime = null;
+    const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+
+    const tick = (time) => {
+      if (!startTime) startTime = time;
+      const elapsed = time - startTime;
+      const t = Math.min(1, elapsed / duration);
+      const eased = easeOutCubic(t);
+      setValue(Math.round(end * eased));
+
+      if (t < 1) rafRef.current = requestAnimationFrame(tick);
+    };
+
+    setValue(0);
+    rafRef.current = requestAnimationFrame(tick);
+
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+    };
+  }, [target, duration, startWhen]);
+
+  return value;
+}
+
+/* ---------------------------
+   Animated stats components
+---------------------------- */
+
+function AnimatedStats({ stats }) {
+  const [wrapRef, inView] = useInViewOnce({ threshold: 0.2 });
+
+  return (
+    <div className="sb-stats-container" ref={wrapRef}>
+      <div className="sb-stats-list">
+        {stats?.map((stat, idx) => (
+          <AnimatedStat key={idx} stat={stat} start={inView} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function AnimatedStat({ stat, start }) {
+  const animatedValue = useCountUp(stat.value, 1500, start);
+
+  return (
+    <div className="sb-stats-item">
+      <div className="sb-stats-head">
+        <div className="sb-stats-icon">
+          <img src={stat.image} alt={stat.title} />
+        </div>
+
+        <div className="sb-stats-count">{animatedValue}</div>
+
+        {stat.percent && (
+          <div className="sb-stats-percent">
+            {stat.percent === true ? "%" : stat.percent}
+          </div>
+        )}
+      </div>
+
+      <div className="sb-stats-bottom">
+        <span>{stat.title}</span>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------------------
+   Page component
+---------------------------- */
 
 export default function SchoolsSB() {
   const {
@@ -103,30 +219,9 @@ export default function SchoolsSB() {
         </div>
       </section>
 
-      {/* STATS SECTION */}
+      {/* STATS SECTION (animated count up) */}
       <section id="stats" className="sb-stats-section">
-        <div className="sb-stats-container">
-          <div className="sb-stats-list">
-            {schoolSB.stats?.map((stat, idx) => (
-              <div key={idx} className="sb-stats-item">
-                <div className="sb-stats-head">
-                  <div className="sb-stats-icon">
-                    <img src={stat.image} alt={stat.title} />
-                  </div>
-                  <div className="sb-stats-count">{stat.value}</div>
-                  {stat.percent && (
-                    <div className="sb-stats-percent">
-                      {stat.percent === true ? "%" : stat.percent}
-                    </div>
-                  )}
-                </div>
-                <div className="sb-stats-bottom">
-                  <span>{stat.title}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+        <AnimatedStats stats={schoolSB.stats} />
       </section>
 
       {/* PROGRAMS SECTION */}
