@@ -108,20 +108,6 @@ export default function GraduateSB() {
         </div>
       </section>
 
-      {/* ELIGIBILITY SECTION */}
-      <section className="sb-description">
-        <div className="sb-description-container">
-          <div className="sb-description-headline">
-            <h2 className="sb-description-title">Eligibility Criteria</h2>
-          </div>
-          <ul>
-            {program.eligibility?.map((item, idx) => (
-              <li key={idx}>{item}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       {/* STATS SECTION */}
       <section className="sb-stats-section">
         <div className="sb-stats-container">

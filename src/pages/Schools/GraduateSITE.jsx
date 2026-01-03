@@ -110,20 +110,6 @@ export default function GraduateSITE() {
         </div>
       </section>
 
-      {/* ELIGIBILITY SECTION */}
-      <section className="site-description">
-        <div className="site-description-container">
-          <div className="site-description-headline">
-            <h2 className="site-description-title">Eligibility Criteria</h2>
-          </div>
-          <ul>
-            {program.eligibility?.map((item, idx) => (
-              <li key={idx}>{item}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       {/* STATS SECTION */}
       <section className="site-stats-section">
         <div className="site-stats-container">
