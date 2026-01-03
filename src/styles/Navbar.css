@@ -35,7 +35,6 @@ ul {
     position: relative;
 }
 
-/* header inside each dropdown (text + arrow inline) */
 .dropdown-header {
     display: inline-flex;
     align-items: center;
@@ -61,7 +60,6 @@ ul {
     color: var(--pomegranate);
 }
 
-/* arrow icon (same place as original) */
 .dropdown-arrow {
     font-size: 12px;
     margin-left: 4px;
@@ -69,7 +67,7 @@ ul {
     transition: transform 0.2s ease;
 }
 
-/* rotate caret on hover */
+
 .navbar-list>li:hover .dropdown-arrow {
     transform: rotate(180deg);
 }
@@ -87,7 +85,6 @@ ul {
     color: var(--pomegranate);
 }
 
-/* top-level active links (About, Schools, Programs, Events, News) */
 .navbar-list>li>a.active {
     color: var(--pomegranate);
 }
@@ -113,7 +110,6 @@ ul {
         padding: 25px 0;
     }
 
-    /* open on hover */
     .navbar-list>li:hover .about-list,
     .navbar-list>li:hover .schools-list,
     .navbar-list>li:hover .programs-list {
@@ -147,7 +143,6 @@ ul {
     color: var(--pomegranate);
 }
 
-/* === FIX: dropdown links stay dark even when active === */
 .navbar .about-list li a.active,
 .navbar .schools-list li a.active,
 .navbar .programs-list li a.active {
@@ -234,7 +229,6 @@ input:checked+.slider:before {
 
 .hamburger {
     display: none;
-    /* visible only on mobile via media query */
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -289,7 +283,6 @@ input:checked+.slider:before {
     .navbar-list {
         position: fixed;
         top: 80px;
-        /* under navbar */
         left: 8px;
         right: 8px;
         flex-direction: column;
@@ -323,7 +316,6 @@ input:checked+.slider:before {
         border-top: 1px solid rgba(0, 0, 0, 0.04);
     }
 
-    /* ADA-style: all caps on mobile */
     .about-span,
     .schools-span,
     .programs-span,
@@ -355,7 +347,6 @@ input:checked+.slider:before {
         padding: 4px 0 8px;
     }
 
-    /* Rotate arrow on mobile when dropdown is open */
     .dropdown-arrow.open {
         transform: rotate(180deg);
     }

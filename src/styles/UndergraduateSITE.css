@@ -1,26 +1,22 @@
-/* UndergraduateSITE.css
-   Shared curriculum accordion + table styling (used by multiple faculties)
-   UPDATED: uses index.css theme tokens instead of static hex colors. */
-
-/* ---------- Component tokens (aliases to index.css tokens) ---------- */
+/* ---------- Component tokens ---------- */
 :root {
   /* Text */
   --ug-text: var(--text-color, #1f2a37);
   --ug-muted: var(--text-secondary-color, #6b7280);
 
   /* Accents */
-  --ug-blue: var(--caspian-blue, #336178);               /* title + closed accordion text */
-  --ug-blue-dark: var(--caspian-blue-dark, #28566b);     /* top bar title row */
-  --ug-red: var(--pomegranate, #ae485e);                 /* opened accordion text */
+  --ug-blue: var(--caspian-blue, #336178);
+  --ug-blue-dark: var(--caspian-blue-dark, #28566b);
+  --ug-red: var(--pomegranate, #ae485e);
 
   /* Surfaces (match BODY look, not footer) */
   --ug-surface: var(--surface-color, #ffffff);
-  --ug-surface-accent: var(--surface-accent, #e0e0e0);   /* header row bg / accents */
+  --ug-surface-accent: var(--surface-accent, #e0e0e0);
   --ug-row-hover: var(--surface-accent, #e0e0e0);
 
   /* Borders */
-  --ug-border: var(--border-color, #c9d3dc);             /* table/box borders */
-  --ug-border-dark: var(--caspian-blue-dark, #28566b);   /* outer table border + header divider */
+  --ug-border: var(--border-color, #c9d3dc);
+  --ug-border-dark: var(--caspian-blue-dark, #28566b);
   --ug-row-border: var(--border-color, #d9d9d9);
 
   /* Table header background */
@@ -62,11 +58,12 @@
   margin: 0;
 }
 
-/* remove default triangle marker */
-.site-accordion-item > summary {
+
+.site-accordion-item>summary {
   list-style: none;
 }
-.site-accordion-item > summary::-webkit-details-marker {
+
+.site-accordion-item>summary::-webkit-details-marker {
   display: none;
 }
 
@@ -100,15 +97,16 @@
   transition: transform 180ms ease, color 180ms ease;
 }
 
-/* Open state: red text + rotated chevron */
-.site-accordion-item[open] > .site-accordion-title {
+
+.site-accordion-item[open]>.site-accordion-title {
   color: var(--ug-red);
 }
-.site-accordion-item[open] > .site-accordion-title::before {
+
+.site-accordion-item[open]>.site-accordion-title::before {
   transform: rotate(90deg) translateY(-1px);
 }
 
-/* Accordion content spacing */
+
 .site-accordion-content {
   padding: 8px 0 26px 0;
 }
@@ -131,7 +129,7 @@
   background: var(--ug-surface);
 }
 
-/* Top bar title row (uses the first THEAD row in your markup) */
+
 .site-table thead tr:first-child th {
   background: var(--ug-blue-dark);
   color: var(--white, #ffffff);
@@ -199,35 +197,33 @@
   }
 }
 
-/* --- Make SITE tables fully visible on mobile (no horizontal cut off) --- */
 @media (max-width: 640px) {
   .site-table-wrapper {
-    overflow-x: visible;         /* no sideways scroll */
+    overflow-x: visible;
   }
 
   .site-table {
-    min-width: 0;                /* allow shrinking */
+    min-width: 0;
     width: 100%;
-    table-layout: fixed;         /* force columns to fit the screen */
+    table-layout: fixed;
   }
 
   .site-table thead tr:last-child th,
   .site-table tbody td {
-    padding: 10px 10px;          /* tighter spacing */
-    font-size: 12px;             /* smaller text to fit */
+    padding: 10px 10px;
+    font-size: 12px;
     line-height: 1.25;
-    white-space: normal;         /* allow wrapping */
-    overflow-wrap: anywhere;     /* wrap long words */
+    white-space: normal;
+    overflow-wrap: anywhere;
     word-break: break-word;
   }
 
-  /* Keep the top title bar neat */
+
   .site-table thead tr:first-child th {
     padding: 10px 10px;
     font-size: 12px;
   }
 
-  /* Make last column (ECTS) narrow */
   .site-table thead tr:last-child th:last-child,
   .site-table tbody td:last-child {
     width: 56px;

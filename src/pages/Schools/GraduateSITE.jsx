@@ -1,7 +1,6 @@
 import { useParams, NavLink } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
 import image from "../../assets/images/header_it.jpg";
-import "../../styles/GraduateSITE.css";
 import NotFound from "../NotFound";
 import { useEffect, useRef, useState } from "react";
 
@@ -99,7 +98,9 @@ function AnimatedStat({ stat, start }) {
       <div className="site-stats-head">
         <div className="site-stats-count">
           {animatedValue}
-          {stat.percent && <span>{stat.percent === true ? "%" : stat.percent}</span>}
+          {stat.percent && (
+            <span>{stat.percent === true ? "%" : stat.percent}</span>
+          )}
         </div>
       </div>
 
@@ -152,7 +153,9 @@ export default function GraduateSITE() {
     );
 
   // Find program by id
-  const program = sitePrograms?.SITEPrograms?.graduate?.find((p) => p.id === id);
+  const program = sitePrograms?.SITEPrograms?.graduate?.find(
+    (p) => p.id === id
+  );
 
   // Program not found
   if (!program) return <NotFound />;

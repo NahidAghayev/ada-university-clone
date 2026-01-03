@@ -2,7 +2,7 @@
   width: 100%;
   box-sizing: border-box;
   position: relative;
-  margin-top: 80px; /* account for fixed navbar */
+  margin-top: 80px;
 }
 
 /* ====================== Page Heading (Hero) ====================== */
@@ -128,7 +128,7 @@
 
 .undergraduate-sidebar {
   position: sticky;
-  top: 95px; /* navbar height + spacing */
+  top: 95px;
   align-self: start;
   border: 1px solid var(--border-color);
   background: var(--bg-color);
@@ -178,7 +178,7 @@
   scroll-margin-top: 110px;
 }
 
-.undergraduate-section + .undergraduate-section {
+.undergraduate-section+.undergraduate-section {
   margin-top: var(--space-3xl);
   padding-top: var(--space-3xl);
   border-top: 1px solid var(--border-color);
@@ -221,7 +221,6 @@
 }
 
 /* ====================== Programs Matrix Table ====================== */
-/* Sticky header requires vertical scrolling inside wrapper */
 .undergraduate-programs-matrix-wrapper {
   width: 100%;
   overflow: auto;
@@ -333,12 +332,10 @@
   display: none;
 }
 
-/* ===== IMPORTANT NAVBAR COMPATIBILITY ===== */
 :root {
-  --mobile-navbar-safe-top: 72px; /* adjust if your navbar height is different */
+  --mobile-navbar-safe-top: 72px;
 }
 
-/* Handle (moves with drawer when open) */
 .undergraduate-mobile-submenu-handle {
   position: fixed;
   left: 0;
@@ -365,12 +362,11 @@
   transition: transform 240ms ease;
 }
 
-/* When drawer is open, move the handle with it */
+
 .undergraduate-mobile-submenu-handle.open {
   transform: translateY(-50%) translateX(min(320px, 82vw));
 }
 
-/* Dots to the RIGHT of "Sub menu" */
 .submenu-handle-inner {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
@@ -400,7 +396,6 @@
   line-height: 1;
 }
 
-/* Backdrop (start BELOW navbar so it doesn't block it) */
 .undergraduate-mobile-submenu-backdrop {
   position: fixed;
   left: 0;
@@ -420,7 +415,6 @@
   pointer-events: auto;
 }
 
-/* Drawer (also starts BELOW navbar so header + X are visible) */
 .undergraduate-mobile-submenu-drawer {
   position: fixed;
   left: 0;
@@ -444,7 +438,6 @@
   transform: translateX(0);
 }
 
-/* "On this page" + X */
 .drawer-header {
   height: 56px;
   padding: 0 16px;
@@ -530,12 +523,10 @@
     height: 360px;
   }
 
-  /* Move handle a bit lower so it never touches the navbar area */
   .undergraduate-mobile-submenu-handle {
     top: calc(50% + 36px);
   }
 
-  /* Mobile-friendly programs table */
   .undergraduate-programs-matrix-wrapper {
     max-height: 360px;
     border-width: 1px;

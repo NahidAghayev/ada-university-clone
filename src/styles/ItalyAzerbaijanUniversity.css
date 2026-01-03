@@ -293,18 +293,15 @@
 
 /* ====================== TABLET ====================== */
 @media (max-width: 1024px) {
-    /* About headline stacks nicer */
     .iau-aboutus-headline {
         flex-direction: column;
         align-items: flex-start;
     }
 
-    /* Campus panels: keep side-by-side or stack? we keep them side-by-side here */
     .iau-campus-row {
         gap: var(--space-lg);
     }
 
-    /* Checking lists: 2 columns */
     .iau-checkinglist-row {
         margin: 0;
     }
@@ -346,7 +343,7 @@
         gap: var(--space-sm);
     }
 
-    /* Campus: stack panels */
+
     .iau-campus-row {
         flex-direction: column;
         gap: var(--space-xl);
@@ -363,8 +360,7 @@
     .iau-campus-title {
         font-size: var(--font-size-3xl);
     }
-
-    /* Checking list: 1 column */
+    
     .iau-checkinglist-row {
         flex-direction: column;
         margin: 0;

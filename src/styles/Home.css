@@ -559,7 +559,7 @@
     min-height: 300px;
   }
 
-  /* counters: 2 per row on tablet – unchanged */
+  /* counters: 2 per row on tablet */
   .counter-row {
     flex-wrap: wrap;
     gap: var(--space-xl);
@@ -571,9 +571,8 @@
 }
 
 @media (max-width: 768px) {
-  /* VIDEO SMALLER ON MOBILE & SCROLLABLE */
   .home-video {
-    height: 70vh;         /* smaller than full screen */
+    height: 70vh;        
     min-height: 420px;
   }
 
@@ -581,7 +580,6 @@
     object-position: center center;
   }
 
-  /* swiper right under video, normal background */
   .swiper-container {
     padding: 30px 0 40px;
     background: linear-gradient(
@@ -595,7 +593,6 @@
     padding-bottom: 40px;
   }
 
-  /* show main card + bit of second like ADA */
   .swiper-container .swiper-slide {
     width: 70%;
     max-width: 330px;

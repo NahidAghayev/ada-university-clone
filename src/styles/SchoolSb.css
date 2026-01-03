@@ -171,7 +171,6 @@
     padding: 0 var(--container-padding);
 }
 
-/* Default layout for stats (desktop: 3 per row) */
 .sb-stats-list {
     display: flex;
     flex-wrap: wrap;
@@ -180,7 +179,7 @@
 }
 
 .sb-stats-item {
-    flex: 1 1 calc(33.333% - 50px); /* 3 items: (75px * 2) / 3 = 50px */
+    flex: 1 1 calc(33.333% - 50px);
     min-width: 280px;
     text-align: left;
     position: relative;
@@ -285,17 +284,16 @@
     line-height: 120%;
 }
 
-/* DESKTOP / DEFAULT: 2 cards next to each other */
 .sb-programs__items {
     display: flex;
     flex-direction: row;
     gap: var(--space-xl);
-    color: #ffffff; /* Explicitly set to white */
+    color: #ffffff;
     margin-top: var(--space-md);
     width: 100%;
 }
 
-.sb-programs__items > * {
+.sb-programs__items>* {
     flex: 1 1 0;
 }
 
@@ -488,16 +486,15 @@
 
 /* ========= TABLET LAYOUT (768px - 1024px) ========= */
 @media (min-width: 768px) and (max-width: 1024px) {
-    /* Stats: 2 items per row */
+
     .sb-stats-list {
         gap: 50px;
     }
 
     .sb-stats-list .sb-stats-item {
-        flex: 1 1 calc(50% - 25px); /* 2 items: (50px * 1) / 2 = 25px */
+        flex: 1 1 calc(50% - 25px);
     }
 
-    /* Faculty & Staff: 2 cards per row */
     .sb-faculty__row,
     .sb-staff__row {
         justify-content: center;
@@ -512,7 +509,6 @@
 
 /* ========= MOBILE LAYOUT (< 768px) ========= */
 @media (max-width: 767px) {
-    /* Stats: stack vertically, full width */
     .sb-stats-list {
         flex-direction: column;
         align-items: stretch;
@@ -524,18 +520,17 @@
         flex-basis: auto;
     }
 
-    /* Programs: stack vertically, full width */
+
     .sb-programs__items {
         flex-direction: column;
         align-items: stretch;
     }
 
-    .sb-programs__items > * {
+    .sb-programs__items>* {
         width: 100%;
         max-width: 100%;
     }
 
-    /* Faculty & Staff: big centered cards like reference site */
     .sb-faculty__row,
     .sb-staff__row {
         flex-direction: column;
@@ -543,8 +538,8 @@
         margin: 0;
     }
 
-    .sb-faculty__row > *:not(.sb-faculty__header),
-    .sb-staff__row > *:not(.sb-staff__header) {
+    .sb-faculty__row>*:not(.sb-faculty__header),
+    .sb-staff__row>*:not(.sb-staff__header) {
         width: 100%;
         max-width: 480px;
     }

@@ -5,14 +5,14 @@
   --ug-muted: var(--text-secondary-color, #6b7280);
 
   /* Accents */
-  --ug-blue: var(--caspian-blue, #336178);               /* closed accordion text */
-  --ug-blue-dark: var(--caspian-blue-dark, #28566b);     /* table border/top tone */
-  --ug-red: var(--pomegranate, #ae485e);                 /* opened accordion text */
+  --ug-blue: var(--caspian-blue, #336178);
+  --ug-blue-dark: var(--caspian-blue-dark, #28566b);
+  --ug-red: var(--pomegranate, #ae485e);
 
   /* Surfaces */
-  --ug-surface: var(--surface-color, #ffffff);           /* section/table background (BODY-like) */
-  --ug-surface-alt: var(--surface-accent, #e0e0e0);      /* subtle alt bg */
-  --ug-surface-accent: var(--surface-accent, #e0e0e0);   /* headers/hover */
+  --ug-surface: var(--surface-color, #ffffff);
+  --ug-surface-alt: var(--surface-accent, #e0e0e0);
+  --ug-surface-accent: var(--surface-accent, #e0e0e0);
 
   /* Borders */
   --ug-border: var(--border-color, #c9d3dc);
@@ -27,7 +27,7 @@
 /* ---- Curriculum section layout ---- */
 .sb-curriculum {
   padding: 60px 0;
-  background: var(--ug-surface);   /* BODY surface, not footer */
+  background: var(--ug-surface);
   color: var(--ug-text);
 }
 
@@ -59,11 +59,11 @@
   margin: 0;
 }
 
-/* remove default triangle marker */
-.sb-accordion-item > summary {
+.sb-accordion-item>summary {
   list-style: none;
 }
-.sb-accordion-item > summary::-webkit-details-marker {
+
+.sb-accordion-item>summary::-webkit-details-marker {
   display: none;
 }
 
@@ -97,15 +97,16 @@
   transition: transform 180ms ease, color 180ms ease;
 }
 
-/* Open state: accent text + rotated chevron */
-.sb-accordion-item[open] > .sb-accordion-title {
+
+.sb-accordion-item[open]>.sb-accordion-title {
   color: var(--ug-red);
 }
-.sb-accordion-item[open] > .sb-accordion-title::before {
+
+.sb-accordion-item[open]>.sb-accordion-title::before {
   transform: rotate(90deg) translateY(-1px);
 }
 
-/* Accordion content spacing */
+
 .sb-accordion-content {
   padding: 8px 0 26px 0;
 }
@@ -180,29 +181,27 @@
   }
 }
 
-/* --- Make SB tables fully visible on mobile (no horizontal cut off) --- */
 @media (max-width: 640px) {
   .sb-table-wrapper {
-    overflow-x: visible;          /* no sideways scroll */
+    overflow-x: visible;
   }
 
   .sb-table {
-    min-width: 0;                 /* allow shrinking */
+    min-width: 0;
     width: 100%;
-    table-layout: fixed;          /* force columns to fit the screen */
+    table-layout: fixed;
   }
 
   .sb-table thead th,
   .sb-table tbody td {
-    padding: 10px 10px;           /* tighter spacing */
-    font-size: 12px;              /* smaller text to fit */
+    padding: 10px 10px;
+    font-size: 12px;
     line-height: 1.25;
-    white-space: normal;          /* allow wrapping */
-    overflow-wrap: anywhere;      /* wrap long words */
+    white-space: normal;
+    overflow-wrap: anywhere;
     word-break: break-word;
   }
 
-  /* Make last column (ECTS) narrow */
   .sb-table thead th:last-child,
   .sb-table tbody td:last-child {
     width: 56px;

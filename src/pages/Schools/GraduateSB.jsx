@@ -1,7 +1,6 @@
 import { useParams, NavLink } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
 import image from "../../assets/images/header_business.jpg";
-import "../../styles/GraduateSB.css";
 import NotFound from "../NotFound";
 import { useEffect, useRef, useState } from "react";
 
@@ -99,7 +98,9 @@ function AnimatedStat({ stat, start }) {
       <div className="sb-stats-head">
         <div className="sb-stats-count">
           {animatedValue}
-          {stat.percent && <span>{stat.percent === true ? "%" : stat.percent}</span>}
+          {stat.percent && (
+            <span>{stat.percent === true ? "%" : stat.percent}</span>
+          )}
         </div>
       </div>
 

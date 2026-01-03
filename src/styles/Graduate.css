@@ -2,7 +2,7 @@
   width: 100%;
   box-sizing: border-box;
   position: relative;
-  margin-top: 80px; /* account for fixed navbar */
+  margin-top: 80px;
 }
 
 /* ====================== Page Heading (Hero) ====================== */
@@ -328,7 +328,7 @@
 }
 
 :root {
-  --mobile-navbar-safe-top: 72px; /* adjust if your navbar height differs */
+  --mobile-navbar-safe-top: 72px; 
 }
 
 .graduate-mobile-submenu-handle {
