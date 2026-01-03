@@ -2,6 +2,7 @@ import { useParams, NavLink } from "react-router-dom";
 import useFetch from "../../hooks/useFetch";
 import image from "../../assets/images/header_it.jpg";
 import "../../styles/UndergraduateSITE.css";
+import NotFound from "../NotFound";
 
 export default function UndergraduateSITE() {
   const { id } = useParams();
@@ -48,16 +49,7 @@ export default function UndergraduateSITE() {
 
   if (!program)
     return (
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "center",
-          alignItems: "center",
-          marginTop: "80px",
-        }}
-      >
-        <p style={{ fontSize: "30px", color: "red" }}>Program not found</p>
-      </div>
+      <NotFound />
     );
 
   return (
