@@ -23,21 +23,17 @@ The objective is to recreate major sections of the ADA website using React for t
 - About
   - ADA University
   - Italy–Azerbaijan University
-- Schools / Faculties
+- Schools
 - Programs (Bachelor and Master)
 - News
 - Events
-- Admissions
 
 ### Additional Features
 
 - Search functionality (e.g., for programs or news)
 - Dark/Light mode with persistence using localStorage
-- Optional: Pagination for news or events
-- Optional: Admin panel for editing JSON data
-
-### Bonus (Optional)
-
+- Pagination for news or events
+- Admin panel for editing JSON data
 - Automated data scraping using Axios and Cheerio
 - Improved and modernized UI/UX
 
@@ -49,13 +45,14 @@ The objective is to recreate major sections of the ADA website using React for t
 - React Router
 - Axios
 - Custom CSS
+- Swiper
 
 ### Backend
 
 - JSON-Server
 - db.json for mock API data
 
-### Scraping (Optional)
+### Scraping
 
 - Axios
 - Cheerio
@@ -65,15 +62,6 @@ The objective is to recreate major sections of the ADA website using React for t
 - Git and GitHub
 - ESLint
 - Vite Development Server
-
-## Current Status
-
-- Vite project initialized
-- Folder structure created (components, pages, hooks, services, styles)
-- Basic components added (Navbar, Footer)
-- JSON-Server and db.json added to root
-- Scraper directory prepared with scrape.js
-- All core dependencies installed and configured
 
 ## Running the Frontend and JSON-Server
 
@@ -103,7 +91,7 @@ Open your browser and navigate to http://localhost:5173.You can browse all the p
 
 - Ensure both JSON-Server and the frontend are running simultaneously so the frontend can fetch data correctly.
 - If you change the backend port, update the API URLs in the frontend accordingly.
-- 
+
 ### API Endpoints (json-server)
 
 The mock backend is served by `json-server` at `http://localhost:3001`. The endpoints directly correspond to the top-level keys in `db.json`.
@@ -133,3 +121,15 @@ The mock backend is served by `json-server` at `http://localhost:3001`. The endp
 *   **GET /events_search**: Used for searching events, typically with query parameters (e.g., `?q=keyword`).
 
 All endpoints support standard RESTful operations (GET, POST, PUT, DELETE) where applicable, especially for `news` and `events`. Query parameters can be used for filtering, sorting, and pagination (e.g., `?_sort=date&_order=desc&_limit=10&_page=1`).
+
+![theme-change-button](./public/screenshots/theme-change-button.png)![theme-change-code](./public/screenshots/theme-change-code.png)
+
+
+![swiper-section](./public/screenshots/swiper-section.png) ![swiper-section-code](./public/screenshots/swiper-section-code.png)
+
+![pagination-buttons](./public/screenshots/pagination-buttons.png) ![pagination-code](./public/screenshots/pagination-code.png)
+
+![admin-panel](./public/screenshots/admin-panel.png) ![api-service-code](./public/screenshots/api-service-code.png)
+![auth-service-code](./public/screenshots/auth-service-code.png) ![auth-context-code](./public/screenshots/auth-context-code.png)
+
+![responsive-navbar](./public/screenshots/responsive-navbar.png)

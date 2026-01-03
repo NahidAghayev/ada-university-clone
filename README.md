@@ -200,20 +200,20 @@ using **React** for the frontend and **json-server** for a mock backend.
 ---
 
 ## **Week 4 — Final Polish**
-- [ ] Fully responsive UI  
-- [ ] All pages functional  
-- [ ] 404 page added  
-- [ ] Final `db.json` prepared  
-- [ ] Final PROJECT-INSTRUCTIONS written  
-- [ ] Project builds cleanly  
-- [ ] Demo video prepared 
-- [ ] Final commits pushed  
+- [x] Fully responsive UI  
+- [x] All pages functional  
+- [x] 404 page added  
+- [x] Final `db.json` prepared  
+- [x] Final PROJECT-INSTRUCTIONS written  
+- [x] Project builds cleanly  
+- [x] Demo video prepared 
+- [x] Final commits pushed  
 
 ---
 
 # **Extra Objectives**
-- [ ] Automated scraping script  
-- [ ] Enhanced UI/UX  
-- [ ] Dark/Light theme with persistence  
-- [ ] Admin panel for JSON-server data  
+- [x] Automated scraping script  
+- [x] Enhanced UI/UX  
+- [x] Dark/Light theme with persistence  
+- [x] Admin panel for JSON-server data  
 
