@@ -144,6 +144,52 @@ export default function GraduateSITE() {
           </div>
         </div>
       </section>
+
+      {/* CURRICULUM SECTION */}
+      {program.curriculum && program.curriculum.length > 0 && (
+        <section className="site-curriculum">
+          <div className="site-curriculum-container">
+            <div className="site-curriculum-headline">
+              <h2 className="site-curriculum-title">
+                What you study at {program.title}
+              </h2>
+            </div>
+
+            <div className="site-curriculum-accordion">
+              {program.curriculum.map((block, idx) => (
+                <details key={idx} className="site-accordion-item">
+                  <summary className="site-accordion-title">
+                    {block.category}
+                  </summary>
+
+                  <div className="site-accordion-content">
+                    <div className="site-table-wrapper">
+                      <table className="site-table">
+                        <thead>
+                          <tr>
+                            {block.table.headers.map((head, i) => (
+                              <th key={i}>{head}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {block.table.rows.map((row, rIdx) => (
+                            <tr key={rIdx}>
+                              {block.table.headers.map((key, cIdx) => (
+                                <td key={cIdx}>{row[key]}</td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
     </div>
   );
 }

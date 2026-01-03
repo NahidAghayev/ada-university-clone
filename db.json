@@ -37806,6 +37806,117 @@
               "percent": "%",
               "label": "Fresh Graduates"
             }
+          ],
+          "curriculum": [
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Advanced Software Paradigms",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Computer Systems Architecture",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Design & Analysis of Algorithms",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Big Data & Analytics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Applied Data Analytics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Master's Thesis I",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Master's Thesis I",
+                    "ECTS": "12"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Advanced Topic",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Artificial Intelligence",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Data Mining",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Information Retrieval Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Special Topic",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Database Management Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Distributed & Cluster Computing",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Machine Learning",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Natural Language Understanding",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Computing",
+                    "COURSE TITLE": "Introduction to Computer Vision",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
           ]
         },
         {
@@ -37858,6 +37969,107 @@
               "percent": "%",
               "label": "Fresh Graduates"
             }
+          ],
+          "curriculum": [
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Electrical Power Systems",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Linear Systems Theory",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Signals & Transforms in Engineering",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Electric Power Generation",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Power Distribution Grids",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Power Electronics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Power System Protection",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Power Systems Reliability",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Power Systems Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Artificial Intelligence in Smart Grids",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Automation & Control in Power Engineering",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Research",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Master’s Thesis",
+                    "ECTS": "12"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Technical Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Energy & Sustainability",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "Electrical Engineering",
+                    "COURSE TITLE": "Smart Power Grids",
+                    "ECTS": "6"
+                  }
+                ]
+              }
+            }
           ]
         },
         {
@@ -37908,7 +38120,8 @@
               "percent": "%",
               "label": "Fresh Graduates"
             }
-          ]
+          ],
+          "curriculum": []
         }
       ]
     }
@@ -39020,7 +39233,147 @@
               "label": "Previous majors"
             }
           ],
-          "curriculum": []
+          "curriculum": [
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Global Corporate Strategy",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Accounting for Managers",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Decision Making Tools",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Leadership & Organizational Behaviour",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Corporate Responsibility & Ethics",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Corporate Finance",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Economics for Managers",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Marketing",
+                    "COURSE TITLE": "Marketing in a Global Context",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Change Management",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Technical Elective",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Business",
+                    "COURSE TITLE": "Entrepreneurship",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Social Sciences",
+                    "COURSE TITLE": "Research Methods",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Operations & Supply Chain Management",
+                    "COURSE TITLE": "Operations Management",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "",
+                    "COURSE TITLE": "Technical Elective",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Management Information Systems",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Business",
+                    "COURSE TITLE": "International Business Studies",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Final Project",
+                    "ECTS": "18"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major Elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Mathematics & Decision Sciences",
+                    "COURSE TITLE": "Business Intelligence & Analytics",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Operations and Supply Chain Management",
+                    "COURSE TITLE": "Project Management",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Portfolio Management",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Human Resources Management",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Marketing",
+                    "COURSE TITLE": "Digital Marketing",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Topics in Finance",
+                    "ECTS": "5"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "mba-in-finance",
@@ -39045,7 +39398,135 @@
             ]
           },
           "stats": [],
-          "curriculum": []
+          "curriculum": [
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "Accounting",
+                    "COURSE TITLE": "Accounting for Managers",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Business",
+                    "COURSE TITLE": "Digital Transformation",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Economics",
+                    "COURSE TITLE": "Economics for Managers",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Corporate Finance",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Principles and Practice of Islamic Finance",
+                    "ECTS": "3"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Internal Control, Audit and Compliance",
+                    "ECTS": "3"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Financial Markets and Institutions",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Advanced Corporate Finance",
+                    "ECTS": "3"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Corporate Governance and Investor Relations",
+                    "ECTS": "1"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Financial Risk Management",
+                    "ECTS": "3"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Investments and Portfolio Management",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Private Equity",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Business Valuation and Corporate Restructuring",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Finance",
+                    "COURSE TITLE": "Digital Finance and FinTech",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Management Studies",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Leadership",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "In-company Case Studies (I)",
+                    "ECTS": "-"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "In-company Case Studies (II)",
+                    "ECTS": "3"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Business Strategy (modular)",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Management",
+                    "COURSE TITLE": "Final Project (incl. Research Methods)",
+                    "ECTS": "11"
+                  },
+                  {
+                    "DISCIPLINE": "Marketing",
+                    "COURSE TITLE": "Marketing",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "MIS / Decision Sciences",
+                    "COURSE TITLE": "Quantitive Methods for Business",
+                    "ECTS": "4"
+                  },
+                  {
+                    "DISCIPLINE": "Operations & Supply Chain Management",
+                    "COURSE TITLE": "Project Management (modular)",
+                    "ECTS": "3"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "global-management-and-politics-gmap",
@@ -39103,7 +39584,105 @@
               "label": "Previous majors"
             }
           ],
-          "curriculum": []
+          "curriculum": [
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Quantitative and Qualitative Methodologies for social sciences",
+                    "ECTS": "8"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Financial Reporting and Performance Measurement",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Managerial Economics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Global Politics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Corporate Strategy",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Business Ethics",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Political Economy of Globalization",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Global Organization Design and HRM",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "International Trade Law",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "International Business",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Cross-Cultural Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Global History",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Made in Italy (Winter School)",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Elective",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Elective",
+                    "ECTS": "2"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Made in Azerbaijan module",
+                    "ECTS": "16"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Final Work",
+                    "ECTS": "16"
+                  }
+                ]
+              }
+            }
+          ]
         },
         {
           "id": "human-resource-management-hrm",
@@ -39158,7 +39737,132 @@
               "label": "Previous majors"
             }
           ],
-          "curriculum": []
+          "curriculum": [
+            {
+              "category": "Major Core",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Business Strategy",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Finance",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Organizational Behavior",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Research Methods for HR Management",
+                    "ECTS": "6"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Talent acquisition (Planning, Recruitment and Selection)",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Human Resource Development (Learning and Development)",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Performance Management",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Reward Management",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Employment Law",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Corporate Communication",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Organizational Design",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "HR analytics",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "International HR Management",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Business and Innovation",
+                    "ECTS": "5"
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Final Project",
+                    "ECTS": "14"
+                  }
+                ]
+              }
+            },
+            {
+              "category": "Major elective",
+              "table": {
+                "headers": [
+                  "DISCIPLINE",
+                  "COURSE TITLE",
+                  "ECTS"
+                ],
+                "rows": [
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Advanced Reward Management",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Project Management",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Employee Wellbeing",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Enterprise Risk Management",
+                    "ECTS": ""
+                  },
+                  {
+                    "DISCIPLINE": "***",
+                    "COURSE TITLE": "Any course from other MBA programs",
+                    "ECTS": ""
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     }

@@ -142,6 +142,50 @@ export default function GraduateSB() {
           </div>
         </div>
       </section>
+
+      {/* CURRICULUM SECTION */}
+      <section className="sb-curriculum">
+        <div className="sb-curriculum-container">
+          <div className="sb-curriculum-headline">
+            <h2 className="sb-curriculum-title">
+              What you study at {program.title}
+            </h2>
+          </div>
+
+          <div className="sb-curriculum-accordion">
+            {program.curriculum.map((block, idx) => (
+              <details key={idx} className="sb-accordion-item">
+                <summary className="sb-accordion-title">
+                  {block.category}
+                </summary>
+
+                <div className="sb-accordion-content">
+                  <div className="sb-table-wrapper">
+                    <table className="sb-table">
+                      <thead>
+                        <tr>
+                          {block.table.headers.map((head, i) => (
+                            <th key={i}>{head}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {block.table.rows.map((row, rIdx) => (
+                          <tr key={rIdx}>
+                            {block.table.headers.map((key, cIdx) => (
+                              <td key={cIdx}>{row[key]}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

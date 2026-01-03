@@ -34,35 +34,17 @@ export async function scrapeProgramsSITE() {
     const schoolData = await scrapeSchoolSITE();
     if (!schoolData?.programs) return {};
 
-    /* ===============================
-       UNDERGRADUATE PROGRAMS
-    =============================== */
     const undergraduatePrograms = schoolData.programs
         .filter((p) => p.level.toLowerCase().includes("undergraduate"))
-        .flatMap((p) =>
-            p.programs.map((prg) => ({
-                name: prg.name,
-                url: prg.link,
-            }))
-        );
+        .flatMap((p) => p.programs.map((prg) => ({ name: prg.name, url: prg.link })));
 
-    /* ===============================
-       GRADUATE PROGRAMS
-       Only include programs explicitly graduate
-       Exclude any undergraduates
-    =============================== */
     const graduatePrograms = schoolData.programs
         .filter(
             (p) =>
                 p.level.toLowerCase().includes("graduate") &&
                 !p.level.toLowerCase().includes("undergraduate")
         )
-        .flatMap((p) =>
-            p.programs.map((prg) => ({
-                name: prg.name,
-                url: prg.link,
-            }))
-        );
+        .flatMap((p) => p.programs.map((prg) => ({ name: prg.name, url: prg.link })));
 
     const result = {
         SITEPrograms: {
@@ -71,19 +53,14 @@ export async function scrapeProgramsSITE() {
         },
     };
 
-    /* ===============================
-       SCRAPE UNDERGRADUATE PROGRAMS
-    =============================== */
+    // ===== SCRAPE UNDERGRADUATE PROGRAMS =====
     for (const program of undergraduatePrograms) {
         try {
             const { data: html } = await axios.get(program.url);
             const $ = load(html);
 
-            // Program Overview
             const overviewSection = $("section.text-content").first();
-            const title = cleanText(
-                overviewSection.find("h2.title").first().text()
-            );
+            const title = cleanText(overviewSection.find("h2.title").first().text());
             const paragraphs = overviewSection
                 .find("p")
                 .map((_, p) => cleanText($(p).text()))
@@ -96,18 +73,12 @@ export async function scrapeProgramsSITE() {
                 .has("h2.title:contains('What you study')")
                 .find(".accordion ul > li")
                 .each((_, li) => {
-                    const category = cleanText(
-                        $(li).find("h4.ac-title").text()
-                    );
+                    const category = cleanText($(li).find("h4.ac-title").text());
                     const tableEl = $(li).find("table");
                     if (!tableEl.length) return;
 
                     const table = extractTable(tableEl, $);
-
-                    curriculum.push({
-                        category,
-                        table,
-                    });
+                    curriculum.push({ category, table });
                 });
 
             result.SITEPrograms.undergraduate.push({
@@ -119,26 +90,18 @@ export async function scrapeProgramsSITE() {
                 curriculum,
             });
         } catch (error) {
-            console.error(
-                `Failed to scrape undergraduate program: ${program.url}`,
-                error
-            );
+            console.error(`Failed to scrape undergraduate program: ${program.url}`, error);
         }
     }
 
-    /* ===============================
-       SCRAPE GRADUATE PROGRAMS
-    =============================== */
+    // ===== SCRAPE GRADUATE PROGRAMS =====
     for (const program of graduatePrograms) {
         try {
             const { data: html } = await axios.get(program.url);
             const $ = load(html);
 
-            // Program Overview
             const overviewSection = $("section.text-content").first();
-            const title = cleanText(
-                overviewSection.find("h2.title").first().text()
-            );
+            const title = cleanText(overviewSection.find("h2.title").first().text());
             const paragraphs = overviewSection
                 .find("p")
                 .map((_, p) => cleanText($(p).text()))
@@ -149,26 +112,29 @@ export async function scrapeProgramsSITE() {
             const stats = [];
             $("section.countr-section .counter-grid").each((_, el) => {
                 const $el = $(el);
-
-                const value = cleanText(
-                    $el.find(".count-head .count").first().text()
-                );
-
+                const value = cleanText($el.find(".count-head .count").first().text());
                 const percentEl = $el.find(".count-head .count").eq(1);
-                const percent = percentEl.length
-                    ? cleanText(percentEl.text())
-                    : null;
+                const percent = percentEl.length ? cleanText(percentEl.text()) : null;
+                const label = cleanText($el.find(".count-bottom span").text());
 
-                const label = cleanText(
-                    $el.find(".count-bottom span").text()
-                );
-
-                stats.push({
-                    value,
-                    percent,
-                    label,
-                });
+                if (value || label) {
+                    stats.push({ value, percent, label });
+                }
             });
+
+            // ===== Graduate Curriculum (if exists) =====
+            const curriculum = [];
+            $("section")
+                .has("h2.title:contains('What you study')")
+                .find(".accordion ul > li")
+                .each((_, li) => {
+                    const category = cleanText($(li).find("h4.ac-title").text());
+                    const tableEl = $(li).find("table");
+                    if (!tableEl.length) return;
+
+                    const table = extractTable(tableEl, $);
+                    curriculum.push({ category, table });
+                });
 
             result.SITEPrograms.graduate.push({
                 id: slugFromUrl(program.url),
@@ -177,12 +143,10 @@ export async function scrapeProgramsSITE() {
                 url: program.url,
                 overview: { paragraphs },
                 stats,
+                curriculum,
             });
         } catch (error) {
-            console.error(
-                `Failed to scrape graduate program: ${program.url}`,
-                error
-            );
+            console.error(`Failed to scrape graduate program: ${program.url}`, error);
         }
     }
 

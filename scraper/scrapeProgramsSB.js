@@ -149,6 +149,20 @@ export async function scrapeProgramsSB() {
                 }
             });
 
+            // ===== Graduate Curriculum (if exists) =====
+            const curriculum = [];
+            $("section")
+                .has("h2.title:contains('What you study')")
+                .find(".accordion ul > li")
+                .each((_, li) => {
+                    const category = cleanText($(li).find("h4.ac-title").text());
+                    const tableEl = $(li).find("table");
+                    if (!tableEl.length) return;
+
+                    const table = extractTable(tableEl, $);
+                    curriculum.push({ category, table });
+                });
+
             result.SBPrograms.graduate.push({
                 id: slugFromUrl(program.url),
                 level: "Graduate",
@@ -156,7 +170,7 @@ export async function scrapeProgramsSB() {
                 url: program.url,
                 overview: { paragraphs },
                 stats,
-                curriculum: [],
+                curriculum,
             });
         } catch (error) {
             console.error(
@@ -165,6 +179,7 @@ export async function scrapeProgramsSB() {
             );
         }
     }
+
 
     return result;
 }

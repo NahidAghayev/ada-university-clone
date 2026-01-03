@@ -31,14 +31,14 @@ async function main() {
         // // Scrape School of IT and Engineering (SITE)
         // const siteData = await scrapeSchoolSITE();
 
-        // // Scrape SITE Programs
-        // const siteProgramsData = await scrapeProgramsSITE();
+        // Scrape SITE Programs
+        const siteProgramsData = await scrapeProgramsSITE();
 
         // // Scrape School of Business
         // const sbData = await scrapeSchoolSB();
 
-        // Scrape SB Programs
-        const sbProgramsData = await scrapeProgramsSB();
+        // // Scrape SB Programs
+        // const sbProgramsData = await scrapeProgramsSB();
 
         // // Scrape Undergraduate
         // const undergraduateData = await scrapeUndergraduate();
@@ -57,9 +57,9 @@ async function main() {
         // db.news = newsData;
         // db.events = eventsData;
         // db.schoolSITE = siteData;
-        // db.schoolSITEPrograms = siteProgramsData;
+        db.schoolSITEPrograms = siteProgramsData;
         // db.schoolSB = sbData;
-        db.schoolSBPrograms = sbProgramsData;
+        // db.schoolSBPrograms = sbProgramsData;
         // db.undergraduate = undergraduateData;
         // db.graduate = graduateData;
 
