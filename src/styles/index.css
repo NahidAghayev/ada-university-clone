@@ -118,6 +118,7 @@
 /* ==================== Theme Switcher ==================== */
 [data-theme="light"] {
   --bg-color: var(--light-bg);
+  --bg-color-transparent: var(rgba(240, 242, 244, 0));
   --text-color: var(--light-text);
   --surface-color: var(--light-surface);
   --border-color: var(--light-border);
@@ -129,6 +130,7 @@
 
 [data-theme="dark"] {
   --bg-color: var(--dark-bg);
+  --bg-color-transparent: var(rgba(15, 23, 42, 0));
   --text-color: var(--dark-text);
   --surface-color: var(--dark-surface);
   --border-color: var(--dark-border);
