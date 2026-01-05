@@ -27,15 +27,18 @@ import ManageEvents from "./admin/pages/ManageEvents";
 import ProtectedRoute from "./admin/components/ProtectedRoute";
 import { AuthProvider } from "./admin/contexts/AuthContext";
 
+import useTheme from "./hooks/useTheme";
+
 function App() {
   const location = useLocation();
+  const { theme } = useTheme();
 
   // Check if current route is an admin route
   const isAdminRoute = location.pathname.startsWith("/admin");
 
   return (
     <AuthProvider>
-      <div className="App">
+      <div className={`App ${theme}`}>
         {!isAdminRoute && <Header />}
         <Routes>
           {/* Public Routes */}

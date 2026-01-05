@@ -5,24 +5,16 @@ import NotFound from "../NotFound";
 
 export default function NewsDetail() {
   const { id } = useParams();
-  const {
-    data: news,
-    loading,
-    error,
-  } = useFetch("http://localhost:3001/news");
+  const { data: news, loading, error } = useFetch("http://localhost:3001/news");
 
   if (loading) return <p>Loading...</p>;
 
-  // If fetch failed, show 404 page
   if (error) return <NotFound />;
 
-  // Be safe in case `news` isn't an array
   if (!Array.isArray(news)) return <NotFound />;
 
-  // Route param id is a string; normalize both sides
   const newsItem = news.find((item) => String(item.id) === String(id));
 
-  // If nothing matches, show your 404 page
   if (!newsItem) return <NotFound />;
 
   return (

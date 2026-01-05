@@ -3,7 +3,7 @@ import useFetch from "../../hooks/useFetch";
 import { NavLink } from "react-router-dom";
 import "../../styles/EventDetail.css";
 import eventImage from "../../assets/images/events-detail.jpg";
-import NotFound from "../NotFound"; // ⬅️ import your 404 page
+import NotFound from "../NotFound";
 
 export default function EventDetail() {
   const { id } = useParams();
@@ -16,16 +16,12 @@ export default function EventDetail() {
 
   if (loading) return <p>Loading...</p>;
 
-  // If the fetch itself fails, show the 404 page
   if (error) return <NotFound />;
 
-  // Be safe in case events is not an array
   if (!Array.isArray(events)) return <NotFound />;
 
-  // Route param `id` is a string, so we normalize the event id to string too
   const eventItem = events.find((event) => String(event.id) === String(id));
 
-  // If no event matches, show your 404 page
   if (!eventItem) return <NotFound />;
 
   const { title, image, detail } = eventItem;
@@ -80,9 +76,7 @@ export default function EventDetail() {
                         <span className="category">{category}</span>
                         <span className="event-date">{date}</span>
                         {time && <span className="event-time">{time}</span>}
-                        {openTo && (
-                          <span className="event-open">{openTo}</span>
-                        )}
+                        {openTo && <span className="event-open">{openTo}</span>}
                       </div>
                     </div>
                   </div>

@@ -22,31 +22,24 @@
   border-radius: var(--radius-md, 8px);
   box-shadow: var(--shadow-md, 0px 5px 10px 0px rgba(0, 0, 0, 0.15));
   text-align: center;
-  color: var(--white);
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-.stat-card:nth-child(odd) {
-  background-color: var(--caspian-blue, #336178);
-}
-
-.stat-card:nth-child(even) {
-  background-color: var(--pomegranate, #ae485e);
-}
-
 .stat-card h2 {
   font-size: var(--font-size-xl, 24px);
-  color: inherit;
+  color: var(--text-color);
   margin-bottom: var(--space-md, 20px);
 }
 
 .stat-card .stat-count {
   font-size: var(--font-size-6xl, 5rem);
   font-weight: var(--font-weight-bold, 700);
-  color: inherit;
+  color: var(--text-color);
 }
 
 @media (max-width: 768px) {

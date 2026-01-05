@@ -3,12 +3,12 @@
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: linear-gradient(135deg, var(--caspian-blue) 0%, var(--caspian-blue-dark) 100%);
+    background: var(--bg-color);
     padding: 1rem;
 }
 
 .login-box {
-    background: var(--bg-white);
+    background: var(--surface-color);
     padding: 2.5rem;
     border-radius: 12px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
@@ -23,17 +23,17 @@
 
 .login-header h2 {
     margin: 0 0 0.5rem 0;
-    color: var(--text-secondary);
+    color: var(--text-color);
     font-size: 1.75rem;
 }
 
 .error-message {
-    background-color: #fee;
-    color: #c33;
+    background-color: rgba(174, 72, 94, 0.1);
+    color: var(--pomegranate);
     padding: 0.75rem 1rem;
     border-radius: 6px;
     margin-bottom: 1.5rem;
-    border: 1px solid #fcc;
+    border: 1px solid rgba(174, 72, 94, 0.2);
     font-size: 0.9rem;
 }
 
@@ -48,7 +48,7 @@
 .form-group label {
     display: block;
     margin-bottom: 0.5rem;
-    color: var(--text-secondary);
+    color: var(--text-secondary-color);
     font-weight: 500;
     font-size: 0.95rem;
 }
@@ -56,11 +56,13 @@
 .form-group input {
     width: 100%;
     padding: 0.75rem;
-    border: 1px solid var(--border-gray);
+    border: 1px solid var(--border-color);
     border-radius: 6px;
     font-size: 1rem;
     transition: border-color 0.3s;
     box-sizing: border-box;
+    background-color: var(--surface-color);
+    color: var(--text-color);
 }
 
 .form-group input:focus {
@@ -70,7 +72,7 @@
 }
 
 .form-group input:disabled {
-    background-color: var(--bg-gray-light);
+    background-color: var(--surface-accent);
     cursor: not-allowed;
 }
 
@@ -78,7 +80,7 @@
     width: 100%;
     padding: 0.875rem;
     background: linear-gradient(135deg, var(--caspian-blue) 0%, var(--caspian-blue-dark) 100%);
-    color: white;
+    color: var(--white);
     border: none;
     border-radius: 6px;
     font-size: 1rem;
@@ -102,12 +104,12 @@
 }
 
 .login-footer {
-    border-top: 1px solid var(--border-light);
+    border-top: 1px solid var(--border-color);
     padding-top: 1.5rem;
 }
 
 .test-credentials {
-    background-color: var(--bg-gray-light);
+    background-color: var(--surface-accent);
     padding: 1rem;
     border-radius: 6px;
     font-size: 0.85rem;
@@ -115,11 +117,11 @@
 
 .test-credentials p {
     margin: 0.25rem 0;
-    color: #555;
+    color: var(--text-secondary-color);
 }
 
 .test-credentials p:first-child {
     font-weight: 600;
     margin-bottom: 0.5rem;
-    color: var(--text-secondary);
+    color: var(--text-color);
 }

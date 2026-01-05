@@ -9,7 +9,10 @@ export default function AdminSidebar({ isSidebarOpen, toggleSidebar }) {
     <aside className={`admin-sidebar ${isSidebarOpen ? "is-open" : ""}`}>
       <div className="sidebar-header">
         <div className="sidebar-brand">Admin Panel</div>
-        <i className="fas fa-times close-sidebar-icon" onClick={toggleSidebar}></i>
+        <i
+          className="fas fa-times close-sidebar-icon"
+          onClick={toggleSidebar}
+        ></i>
       </div>
       <nav>
         <ul>

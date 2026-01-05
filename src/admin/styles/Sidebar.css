@@ -1,7 +1,7 @@
 .admin-sidebar {
   width: 250px;
-  background-color: var(--caspian-blue-dark, #28566b);
-  color: var(--white, #ffffff);
+  background-color: var(--bg-color);
+  color: var(--text-color);
   display: flex;
   flex-direction: column;
   padding: var(--space-lg, 25px);
@@ -12,6 +12,7 @@
   box-shadow: var(--shadow-md, 0px 5px 10px 0px rgba(0, 0, 0, 0.15));
   transition: transform 0.3s ease;
   z-index: 1000;
+  border-right: 1px solid var(--border-color);
 }
 
 .sidebar-header {
@@ -25,7 +26,7 @@
   font-size: var(--font-size-xl, 24px);
   font-weight: var(--font-weight-bold, 700);
   text-align: center;
-  color: var(--white, #ffffff);
+  color: var(--text-color);
 }
 
 .admin-sidebar nav {
@@ -38,7 +39,7 @@
 }
 
 .admin-sidebar nav a {
-  color: var(--white, #ffffff);
+  color: var(--text-color);
   text-decoration: none;
   display: block;
   padding: var(--space-sm, 15px);
@@ -48,12 +49,13 @@
 }
 
 .admin-sidebar nav a:hover {
-  background-color: var(--caspian-blue, #336178);
+  background-color: var(--surface-accent);
 }
 
 .admin-sidebar nav a.active {
   background-color: var(--pomegranate, #ae485e);
   font-weight: var(--font-weight-semibold, 600);
+  color: var(--white);
 }
 
 .sidebar-footer {
@@ -64,7 +66,7 @@
 .sidebar-footer .user-email {
   font-size: var(--font-size-sm, 14px);
   margin-bottom: var(--space-md, 20px);
-  color: var(--border-gray, #d9d9d9);
+  color: var(--text-secondary-color);
 }
 
 .logout-btn {
@@ -84,7 +86,7 @@
 }
 
 .close-sidebar-icon {
-  color: var(--white);
+  color: var(--text-color);
   font-size: var(--font-size-xl);
   cursor: pointer;
   display: none;

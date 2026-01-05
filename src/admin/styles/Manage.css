@@ -4,17 +4,18 @@
 
 .manage-container h1 {
   margin-bottom: var(--space-xl, 30px);
+  color: var(--text-color);
 }
 
 .manage-layout {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: minmax(300px, 1fr) 3fr;
   gap: var(--space-2xl, 40px);
 }
 
 .form-section,
 .list-section {
-  background-color: var(--bg-white, #fff);
+  background-color: var(--surface-color);
   padding: var(--space-xl, 30px);
   border-radius: var(--radius-md, 8px);
   box-shadow: var(--shadow-sm, 0 2px 4px 0 rgba(0, 0, 0, 0.03));
@@ -29,9 +30,11 @@
 .manage-form textarea {
   width: 100%;
   padding: var(--space-sm, 15px);
-  border: 1px solid var(--border-gray, #d9d9d9);
+  border: 1px solid var(--border-color);
   border-radius: var(--radius-sm, 4px);
   font-size: var(--font-size-base, 16px);
+  background-color: var(--surface-color);
+  color: var(--text-color);
 }
 
 .manage-form textarea {
@@ -66,8 +69,10 @@
 .search-bar input {
   flex-grow: 1;
   padding: var(--space-sm, 15px);
-  border: 1px solid var(--border-gray, #d9d9d9);
+  border: 1px solid var(--border-color);
   border-radius: var(--radius-sm, 4px);
+  background-color: var(--surface-color);
+  color: var(--text-color);
 }
 
 .item-list {
@@ -76,7 +81,7 @@
 }
 
 .item-card {
-  border: 1px solid var(--border-light, #e0e0e0);
+  border: 1px solid var(--border-color);
   padding: var(--space-lg, 25px);
   margin-bottom: var(--space-md, 20px);
   border-radius: var(--radius-md, 8px);
@@ -84,6 +89,7 @@
   justify-content: space-between;
   align-items: flex-start;
   box-shadow: var(--shadow-sm, 0 2px 4px 0 rgba(0, 0, 0, 0.03));
+  background-color: var(--bg-color);
 }
 
 .item-details {
@@ -92,11 +98,12 @@
 
 .item-details strong {
   font-size: var(--font-size-lg, 20px);
+  color: var(--text-color);
 }
 
 .item-link {
   font-size: var(--font-size-sm, 14px);
-  color: var(--text-light, rgba(41, 41, 41, 0.7));
+  color: var(--text-secondary-color);
   margin: 4px 0;
 }
 
@@ -104,6 +111,7 @@
   font-size: var(--font-size-sm, 14px);
   font-weight: var(--font-weight-medium, 500);
   margin-top: var(--space-sm, 15px);
+  color: var(--text-secondary-color);
 }
 
 .item-gallery {
@@ -136,6 +144,7 @@
 .no-items-message {
   text-align: center;
   padding: var(--space-2xl, 40px);
+  color: var(--text-color);
 }
 
 @media (max-width: 992px) {

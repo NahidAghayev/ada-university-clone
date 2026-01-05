@@ -13,30 +13,28 @@ export default function Navbar() {
   const toggleMenu = () => {
     setIsOpen((prev) => !prev);
     if (isOpen) {
-      setOpenDropdown(null); // Reset dropdowns when closing menu
+      setOpenDropdown(null);
     }
   };
 
   const closeMenu = () => {
     setIsOpen(false);
-    setOpenDropdown(null); // Also reset dropdowns
+    setOpenDropdown(null);
   };
 
   const handleDropdownToggle = (dropdownName) => {
-    // Only allow dropdown toggle on mobile
     if (window.innerWidth <= 992) {
       setOpenDropdown((prev) => (prev === dropdownName ? null : dropdownName));
     }
   };
 
-  // Lock scroll when menu is open & reset on desktop resize
   useEffect(() => {
     document.body.style.overflow = isOpen ? "hidden" : "";
 
     const handleResize = () => {
       if (window.innerWidth > 992) {
         setIsOpen(false);
-        setOpenDropdown(null); // Reset on resize to desktop
+        setOpenDropdown(null);
       }
     };
 
@@ -53,7 +51,7 @@ export default function Navbar() {
         <img src={logo} alt="ADA Logo" />
       </NavLink>
 
-      {/* Hamburger button (mobile only via CSS) */}
+      {/* Hamburger button */}
       <button
         type="button"
         className={`hamburger ${isOpen ? "is-active" : ""}`}
@@ -118,9 +116,7 @@ export default function Navbar() {
               <NavLink to="/schools/sb">School of Business</NavLink>
             </li>
             <li>
-              <NavLink to="/schools/site">
-                School of IT and Engineering
-              </NavLink>
+              <NavLink to="/schools/site">School of IT and Engineering</NavLink>
             </li>
           </ul>
         </li>

@@ -10,10 +10,10 @@
 
 @media (max-width: 768px) {
   .admin-content-wrapper {
-    margin-left: 0; /* Remove margin when sidebar is hidden */
+    margin-left: 0;
   }
 
   .admin-layout-container.sidebar-open .admin-content-wrapper {
-    margin-left: 250px; /* Push content when sidebar is open */
+    margin-left: 250px;
   }
 }
