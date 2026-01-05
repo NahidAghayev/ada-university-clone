@@ -79,7 +79,7 @@ Open a separate terminal and run `npm run dev` to start the React frontend using
 
 ### 4\. Access the Website
 
-Open your browser and navigate to http://localhost:5173.You can browse all the pages, including Home, About, News, Events, Programs, Schools, and Admissions. All content is dynamically loaded from the backend.
+Open your browser and navigate to http://localhost:5173. You can browse all the pages, including Home, About, News, Events, Programs, Schools, and Admissions. All content is dynamically loaded from the backend.
 
 ### 5\. Optional Commands
 
@@ -100,30 +100,36 @@ The mock backend is served by `json-server` at `http://localhost:3001`. The endp
 
 **Endpoints:**
 
- **GET /home**: Retrieves comprehensive data for the homepage, including video links, swiper items, informational tabs, campus details, key statistics, alumni section, and ADA4ALL initiatives.
-*   **GET /aboutAdaUniversity**: Fetches detailed information about ADA University, such as introductory video, historical overview ("Our Story"), mission and vision statements, core values, a list of schools, student demographics, and brand assets.
-*   **GET /aboutItalyAzerbaijanUniversity**: Provides content specific to the Italy-Azerbaijan University, including a hero image, "About Us" sections, details on campuses and schools, partner universities, and lists of available degrees and certificate programs.
-*   **GET /news**: Retrieves an array of all news articles.
-    *   **GET /news/:id**: Retrieves a single news article based on its unique `id`.
-    *   **POST /news**: Creates a new news article.
-    *   **PUT /news/:id**: Updates an existing news article.
-    *   **DELETE /news/:id**: Deletes a news article.
-*   **GET /events**: Retrieves an array of all events.
-    *   **GET /events/:id**: Retrieves a single event based on its unique `id`.
-    *   **POST /events**: Creates a new event.
-    *   **PUT /events/:id**: Updates an existing event.
-    *   **DELETE /events/:id**: Deletes an event.
-*   **GET /schoolsSB**: Provides data for the School of Business, detailing programs, faculty, and other relevant information.
-*   **GET /schoolsSITE**: Provides data for the School of IT and Engineering, detailing programs, faculty, and other relevant information.
-*   **GET /undergraduate**: Retrieves information about all undergraduate programs offered.
-*   **GET /graduate**: Retrieves information about all graduate programs offered.
-*   **GET /news_search**: Used for searching news articles, typically with query parameters (e.g., `?q=keyword`).
-*   **GET /events_search**: Used for searching events, typically with query parameters (e.g., `?q=keyword`).
+**GET /home**: Retrieves comprehensive data for the homepage, including video links, swiper items, informational tabs, campus details, key statistics, alumni section, and ADA4ALL initiatives.
+
+- **GET /aboutAdaUniversity**: Fetches detailed information about ADA University, such as introductory video, historical overview ("Our Story"), mission and vision statements, core values, a list of schools, student demographics, and brand assets.
+- **GET /aboutItalyAzerbaijanUniversity**: Provides content specific to the Italy-Azerbaijan University, including a hero image, "About Us" sections, details on campuses and schools, partner universities, and lists of available degrees and certificate programs.
+- **GET /news**: Retrieves an array of all news articles.
+  - **GET /news/:id**: Retrieves a single news article based on its unique `id`.
+  - **POST /news**: Creates a new news article.
+  - **PUT /news/:id**: Updates an existing news article.
+  - **DELETE /news/:id**: Deletes a news article.
+- **GET /events**: Retrieves an array of all events.
+  - **GET /events/:id**: Retrieves a single event based on its unique `id`.
+  - **POST /events**: Creates a new event.
+  - **PUT /events/:id**: Updates an existing event.
+  - **DELETE /events/:id**: Deletes an event.
+- **GET /schoolsSB**: Provides data for the School of Business, detailing programs, faculty, and other relevant information.
+- **GET /schoolsSITE**: Provides data for the School of IT and Engineering, detailing programs, faculty, and other relevant information.
+- **GET /undergraduate**: Retrieves information about all undergraduate programs offered.
+- **GET /graduate**: Retrieves information about all graduate programs offered.
+- **GET /news_search**: Used for searching news articles, typically with query parameters (e.g., `?q=keyword`).
+- **GET /events_search**: Used for searching events, typically with query parameters (e.g., `?q=keyword`).
 
 All endpoints support standard RESTful operations (GET, POST, PUT, DELETE) where applicable, especially for `news` and `events`. Query parameters can be used for filtering, sorting, and pagination (e.g., `?_sort=date&_order=desc&_limit=10&_page=1`).
 
-![theme-change-button](./public/screenshots/theme-change-button.png)![theme-change-code](./public/screenshots/theme-change-code.png)
+## Video Link
 
+https://youtu.be/sgAA_ETqmwY
+
+## Screenshots
+
+![theme-change-button](./public/screenshots/theme-change-button.png)![theme-change-code](./public/screenshots/theme-change-code.png)
 
 ![swiper-section](./public/screenshots/swiper-section.png) ![swiper-section-code](./public/screenshots/swiper-section-code.png)
 
